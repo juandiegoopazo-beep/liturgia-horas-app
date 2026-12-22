@@ -3,10 +3,15 @@ import { useParams } from 'react-router-dom'
 import { POSTURA_LABEL, VERSIONES } from '../data/catalogos'
 import { buscarDia, buscarHora, buscarSemana, obtenerOficio } from '../data/api'
 import NoEncontrado from './NoEncontrado'
+import VisorLetra from '../components/VisorLetra'
+import AcordeModal from '../components/AcordeModal'
 
 const CLAVE_VERSION = 'liturgia.version'
 
 function leerVersion() {
+  // ?v=acordes / ?v=coro en la URL tiene prioridad (enlaces compartidos)
+  const deUrl = new URLSearchParams(window.location.search).get('v')
+  if (VERSIONES.some((v) => v.slug === deUrl)) return deUrl
   try {
     return localStorage.getItem(CLAVE_VERSION) || 'coro'
   } catch {
@@ -21,6 +26,7 @@ export default function Oficio() {
   const hora = buscarHora(params.hora)
 
   const [version, setVersion] = useState(leerVersion)
+  const [acordeAbierto, setAcordeAbierto] = useState(null)
   const clave = `${params.semana}/${params.dia}/${params.hora}`
   const [resultado, setResultado] = useState({ clave: null, oficio: null, error: null })
   // Si el resultado guardado es de otra ruta, estamos cargando la nueva
@@ -93,14 +99,18 @@ export default function Oficio() {
                     <em>Ant.</em> {p.antifona}
                   </p>
                 )}
-                <pre className={`texto texto-${version}`}>
-                  {p.contenido[version] ?? 'Sin contenido para esta versión.'}
-                </pre>
+                <VisorLetra
+                  lineas={p.contenido[version]}
+                  conAcordes={version === 'acordes'}
+                  onAcorde={setAcordeAbierto}
+                />
               </li>
             ))}
           </ol>
         </>
       )}
+
+      <AcordeModal acorde={acordeAbierto} onCerrar={() => setAcordeAbierto(null)} />
     </>
   )
 }

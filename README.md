@@ -37,12 +37,17 @@ Migraciones en `supabase/migrations/`:
 1. `…_esquema_inicial.sql` — tablas, vista, RLS (lectura pública).
 2. `…_catalogos.sql` — semanas, días, horas, tipos de parte y versiones.
 3. `…_permisos_lectura.sql` — `GRANT SELECT` para `anon`/`authenticated`.
+4. `…_contenido_estructurado.sql` — líneas, acordes y anotaciones (**aún no aplicada**).
 
 ```
 semana_salterio (I–IV) ─┐
 dia_semana (dom–sáb)  ──┼─> oficio ──< oficio_parte >── parte_liturgica (postura por defecto)
 hora_liturgica        ──┘                  │
                                      contenido_parte >── version (coro / acordes)
+                                           │
+                                     contenido_linea ──< contenido_linea_acorde >── acorde
+                                           │
+                                           └──< anotacion
 ```
 
 - **oficio**: una hora concreta. `semana_id`/`dia_id` son `NULL` cuando no aplican
@@ -51,6 +56,13 @@ hora_liturgica        ──┘                  │
   la postura por defecto del tipo de parte.
 - **contenido_parte**: el texto de cada parte en cada versión.
 - **oficio_parte_detalle** (vista): partes con postura ya resuelta.
+- **contenido_linea**: cada línea de letra en texto plano (`''` = separador de estrofa).
+- **contenido_linea_acorde**: acorde ubicado en un índice de carácter de la línea.
+- **acorde**: catálogo único (`Sol`, `Re7`…) con digitación/explicación/medios opcionales.
+- **anotacion**: notas sobre una línea (explicación, referencia bíblica, enlace).
+
+Para escribir contenido con acordes se usa el formato `[Sol]Oh Dios, tú eres mi [Re]Dios`
+(`parsearCifrado` en `src/lib/cifrado.js` lo convierte a líneas + posiciones).
 
 Aplicar migraciones con la CLI de Supabase:
 
