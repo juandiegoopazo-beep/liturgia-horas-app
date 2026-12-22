@@ -1,0 +1,66 @@
+# Liturgia de las Horas · Verano de Misión País
+
+PWA para organizar y mostrar la Liturgia de las Horas (edición Movimiento
+Apostólico Manquehue) en las actividades de Verano de Misión País.
+
+**Stack:** React + Vite · Supabase · Netlify · PWA (vite-plugin-pwa)
+
+## Desarrollo
+
+```bash
+npm install
+cp .env.example .env.local   # completar con URL y anon key de Supabase (opcional)
+npm run dev
+```
+
+Sin variables de Supabase la app funciona con **datos de ejemplo** (`src/data/mock.js`).
+Con Supabase configurado, si un oficio todavía no tiene contenido cargado también
+muestra el ejemplo (con un aviso).
+
+| Script            | Qué hace                                        |
+| ----------------- | ----------------------------------------------- |
+| `npm run dev`     | Servidor de desarrollo                          |
+| `npm run build`   | Build de producción (incluye service worker)    |
+| `npm run preview` | Sirve el build localmente                       |
+| `npm run lint`    | oxlint                                          |
+| `npm run icons`   | Regenera íconos PWA desde `public/favicon.svg`  |
+
+## Navegación
+
+`/` → Semana → `/semana/:semana` → Día → `/semana/:semana/:dia` → Hora →
+`/semana/:semana/:dia/:hora` (oficio, con selector **Coro / Acordes**).
+
+## Modelo de datos (Supabase)
+
+Migraciones en `supabase/migrations/`:
+
+1. `…_esquema_inicial.sql` — tablas, vista, RLS (lectura pública).
+2. `…_catalogos.sql` — semanas, días, horas, tipos de parte y versiones.
+3. `…_permisos_lectura.sql` — `GRANT SELECT` para `anon`/`authenticated`.
+
+```
+semana_salterio (I–IV) ─┐
+dia_semana (dom–sáb)  ──┼─> oficio ──< oficio_parte >── parte_liturgica (postura por defecto)
+hora_liturgica        ──┘                  │
+                                     contenido_parte >── version (coro / acordes)
+```
+
+- **oficio**: una hora concreta. `semana_id`/`dia_id` son `NULL` cuando no aplican
+  (Completas → ciclo semanal sin semana; Oficio de difuntos → sin semana ni día).
+- **oficio_parte**: partes en orden; `postura` (`de_pie` / `sentado`) sobrescribe
+  la postura por defecto del tipo de parte.
+- **contenido_parte**: el texto de cada parte en cada versión.
+- **oficio_parte_detalle** (vista): partes con postura ya resuelta.
+
+Aplicar migraciones con la CLI de Supabase:
+
+```bash
+npx supabase link --project-ref <ref>
+npx supabase db push
+```
+
+## Deploy (Netlify)
+
+`netlify.toml` ya define build (`npm run build` → `dist`) y el redirect SPA.
+En Netlify: *Add new site → Import from Git* → elegir este repo, y agregar
+`VITE_SUPABASE_URL` y `VITE_SUPABASE_ANON_KEY` en *Environment variables*.
