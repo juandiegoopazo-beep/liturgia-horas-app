@@ -29,13 +29,9 @@ export async function obtenerOficio({ semana, dia, hora }) {
     .eq('oficio_id', oficio.id)
   if (e1) throw e1
 
-  const { data: contenidos, error: e2 } = await supabase
-    .from('contenido_parte')
-    .select(
-      `id, oficio_parte_id, version:version_id ( slug ),
-       contenido_linea ( id, contenido_parte_id, orden, texto,
-         contenido_linea_acorde ( contenido_linea_id, posicion, acorde_id, acorde ( * ) ) )`,
-    )
+  const { data: lineas, error: e2 } = await supabase
+    .from('contenido_linea')
+    .select('id, oficio_parte_id, orden, texto, contenido_linea_acorde ( contenido_linea_id, posicion, orden, acorde_id, acorde ( * ) )')
     .in(
       'oficio_parte_id',
       partes.map((p) => p.id),
@@ -43,7 +39,6 @@ export async function obtenerOficio({ semana, dia, hora }) {
   if (e2) throw e2
 
   // Aplana la respuesta anidada en filas de tablas y arma igual que el ejemplo
-  const lineas = contenidos.flatMap((c) => c.contenido_linea)
   const ubicaciones = lineas.flatMap((l) => l.contenido_linea_acorde)
   const acordes = [...new Map(ubicaciones.map((u) => [u.acorde.id, u.acorde])).values()]
 
@@ -52,7 +47,6 @@ export async function obtenerOficio({ semana, dia, hora }) {
     esEjemplo: false,
     partes: armarContenido({
       oficio_parte: partes,
-      contenido_parte: contenidos.map((c) => ({ id: c.id, oficio_parte_id: c.oficio_parte_id, version: c.version.slug })),
       contenido_linea: lineas,
       contenido_linea_acorde: ubicaciones,
       acorde: acordes,

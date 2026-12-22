@@ -37,14 +37,12 @@ Migraciones en `supabase/migrations/`:
 1. `…_esquema_inicial.sql` — tablas, vista, RLS (lectura pública).
 2. `…_catalogos.sql` — semanas, días, horas, tipos de parte y versiones.
 3. `…_permisos_lectura.sql` — `GRANT SELECT` para `anon`/`authenticated`.
-4. `…_contenido_estructurado.sql` — líneas, acordes y anotaciones (**aún no aplicada**).
+4. `…_contenido_estructurado.sql` — elimina `contenido_parte`; líneas, acordes y anotaciones (**aún no aplicada**).
 
 ```
 semana_salterio (I–IV) ─┐
 dia_semana (dom–sáb)  ──┼─> oficio ──< oficio_parte >── parte_liturgica (postura por defecto)
 hora_liturgica        ──┘                  │
-                                     contenido_parte >── version (coro / acordes)
-                                           │
                                      contenido_linea ──< contenido_linea_acorde >── acorde
                                            │
                                            └──< anotacion
@@ -54,15 +52,17 @@ hora_liturgica        ──┘                  │
   (Completas → ciclo semanal sin semana; Oficio de difuntos → sin semana ni día).
 - **oficio_parte**: partes en orden; `postura` (`de_pie` / `sentado`) sobrescribe
   la postura por defecto del tipo de parte.
-- **contenido_parte**: el texto de cada parte en cada versión.
 - **oficio_parte_detalle** (vista): partes con postura ya resuelta.
 - **contenido_linea**: cada línea de letra en texto plano (`''` = separador de estrofa).
-- **contenido_linea_acorde**: acorde ubicado en un índice de carácter de la línea.
+  Es la misma para las dos vistas: *coro* muestra solo el texto, *acordes* agrega el cifrado.
+- **contenido_linea_acorde**: acorde sobre la palabra `posicion` (índice de palabra desde 0;
+  `posicion` = cantidad de palabras → al final de la línea). `orden` para varios acordes en una palabra.
 - **acorde**: catálogo único (`Sol`, `Re7`…) con digitación/explicación/medios opcionales.
 - **anotacion**: notas sobre una línea (explicación, referencia bíblica, enlace).
 
 Para escribir contenido con acordes se usa el formato `[Sol]Oh Dios, tú eres mi [Re]Dios`
-(`parsearCifrado` en `src/lib/cifrado.js` lo convierte a líneas + posiciones).
+(`parsearCifrado` en `src/lib/cifrado.js` lo convierte a texto + índices de palabra; avisa si
+un acorde estaba a mitad de palabra).
 
 Aplicar migraciones con la CLI de Supabase:
 

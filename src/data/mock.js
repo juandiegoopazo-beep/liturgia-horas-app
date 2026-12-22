@@ -2,9 +2,10 @@
 // No es contenido real de los PDF: los acordes son inventados y los textos
 // son solo fragmentos ilustrativos. Se reemplazará con la Semana I real.
 //
-// Se construyen como FILAS de las tablas de Supabase (contenido_parte,
+// Se construyen como FILAS de las tablas de Supabase (oficio_parte,
 // contenido_linea, acorde, contenido_linea_acorde) y luego se arman con
 // el mismo código que se usa para los datos reales (armarContenido).
+// Las líneas son las mismas para coro y acordes.
 
 import { parsearCifrado } from '../lib/cifrado'
 import { PARTES } from './catalogos'
@@ -14,13 +15,13 @@ const parte = (slug) => PARTES.find((p) => p.slug === slug)
 
 // ---------------------------------------------------------------------
 // Laudes · Domingo · Semana I (ejemplo detallado)
-// Cada línea en formato "[Acorde]texto". La versión coro usa el mismo
-// texto sin acordes.
+// Cada línea en formato "[Acorde]texto": el acorde va sobre la palabra
+// que le sigue. La vista coro muestra el mismo texto sin acordes.
 // ---------------------------------------------------------------------
 const LAUDES_DOMINGO_I = [
   {
     parte: 'invocacion',
-    lineas: ['[Re]V. Señor, ábreme los [La]labios.', '[Sol]R. Y mi boca proclamará tu a[La]la[Re]banza.'],
+    lineas: ['[Re]V. Señor, ábreme los [La]labios.', '[Sol]R. Y mi boca proclamará tu [La]ala[Re]banza.'],
   },
   {
     parte: 'himno',
@@ -30,7 +31,7 @@ const LAUDES_DOMINGO_I = [
       '[Sol]tal como viene en el PDF de [La]Semana [Re]I.',
       '',
       '[Re]Cada estrofa se separa con una [Sim]línea en blanco',
-      '[Sol]y cada acorde queda sobre su [La7]síla[Re]ba.',
+      '[Sol]y cada acorde queda sobre su [La7]palabra.[Re]',
     ],
   },
   {
@@ -38,12 +39,12 @@ const LAUDES_DOMINGO_I = [
     titulo: 'Salmo 62, 2-9',
     antifona: 'Oh Dios, tú eres mi Dios, por ti madrugo.',
     lineas: [
-      '[Re]Oh Dios, tú eres mi Dios, por ti ma[Fa#m]drugo,',
+      '[Re]Oh Dios, tú eres mi Dios, por ti [Fa#m]madrugo,',
       '[Sol]mi alma está sedienta de [La]ti;',
       '[Re]mi carne tiene ansia de [Sim]ti,',
-      '[Sol]como tierra reseca, a[La7]gostada, sin [Re]agua.',
+      '[Sol]como tierra reseca, [La7]agostada, sin [Re]agua.',
       '',
-      '[Re]¡Cómo te contemplaba en el santu[Fa#m]ario',
+      '[Re]¡Cómo te contemplaba en el [Fa#m]santuario',
       '[Sol]viendo tu fuerza y tu [La]gloria!',
     ],
   },
@@ -57,10 +58,10 @@ const LAUDES_DOMINGO_I = [
     titulo: 'Cántico de Zacarías (Benedictus)',
     antifona: 'Antífona del Benedictus (ejemplo).',
     lineas: [
-      '[Re]Bendito sea el Señor, Dios de Is[La]rael,',
+      '[Re]Bendito sea el Señor, Dios de [La]Israel,',
       '[Sol]porque ha visitado y redimido a su [Re]pueblo,',
-      '[Re]suscitándonos una fuerza de salva[Sim]ción',
-      '[Sol]en la casa de David, su [La7]sier[Re]vo.',
+      '[Re]suscitándonos una fuerza de [Sim]salvación',
+      '[Sol]en la casa de David, [La7]su [Re]siervo.',
     ],
   },
   {
@@ -68,7 +69,7 @@ const LAUDES_DOMINGO_I = [
     lineas: [
       'Aquí irán las intenciones de las preces (ejemplo).',
       '',
-      'R. [Re]Te rogamos, [La]óye[Re]nos.',
+      'R. [Re]Te rogamos, [La]óyenos.[Re]',
     ],
   },
   {
@@ -80,9 +81,8 @@ const LAUDES_DOMINGO_I = [
 /** Convierte la definición de arriba en filas de las tablas. */
 export function filasEjemplo(definicion = LAUDES_DOMINGO_I) {
   const acordes = new Map() // nombre -> fila acorde
-  const filas = { oficio_parte: [], contenido_parte: [], contenido_linea: [], contenido_linea_acorde: [], acorde: [] }
-  let idCP = 0
-  let idL = 0
+  const filas = { oficio_parte: [], contenido_linea: [], contenido_linea_acorde: [], acorde: [] }
+  let idLinea = 0
 
   definicion.forEach((def, i) => {
     const p = parte(def.parte)
@@ -97,24 +97,19 @@ export function filasEjemplo(definicion = LAUDES_DOMINGO_I) {
       postura: p.postura_default,
     })
 
-    for (const version of ['coro', 'acordes']) {
-      const cpId = ++idCP
-      filas.contenido_parte.push({ id: cpId, oficio_parte_id: opId, version })
-      def.lineas.forEach((cruda, j) => {
-        const { texto, acordes: ac } = parsearCifrado(cruda)
-        const lId = ++idL
-        filas.contenido_linea.push({ id: lId, contenido_parte_id: cpId, orden: j + 1, texto })
-        if (version !== 'acordes') return // coro: solo la letra
-        for (const { posicion, nombre } of ac) {
-          if (!acordes.has(nombre)) {
-            const fila = { id: acordes.size + 1, nombre, digitacion: null, explicacion: null, audio_url: null, video_url: null }
-            acordes.set(nombre, fila)
-            filas.acorde.push(fila)
-          }
-          filas.contenido_linea_acorde.push({ contenido_linea_id: lId, posicion, acorde_id: acordes.get(nombre).id })
+    def.lineas.forEach((cruda, j) => {
+      const { texto, acordes: ac } = parsearCifrado(cruda)
+      const lId = ++idLinea
+      filas.contenido_linea.push({ id: lId, oficio_parte_id: opId, orden: j + 1, texto })
+      for (const { posicion, orden, nombre } of ac) {
+        if (!acordes.has(nombre)) {
+          const fila = { id: acordes.size + 1, nombre, digitacion: null, explicacion: null, audio_url: null, video_url: null }
+          acordes.set(nombre, fila)
+          filas.acorde.push(fila)
         }
-      })
-    }
+        filas.contenido_linea_acorde.push({ contenido_linea_id: lId, posicion, orden, acorde_id: acordes.get(nombre).id })
+      }
+    })
   })
   return filas
 }

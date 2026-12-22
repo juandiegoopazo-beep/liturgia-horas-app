@@ -2,34 +2,38 @@
 // tablas (sirve igual para los datos de Supabase y para los de ejemplo).
 //
 // Resultado por parte:
-//   { ...oficio_parte, contenido: { coro: Linea[], acordes: Linea[] } }
-//   Linea = { id, orden, texto, acordes: [{ posicion, acorde: {id, nombre, ...} }] }
+//   { ...oficio_parte, lineas: Linea[] }   (las mismas para coro y acordes)
+//   Linea = { id, orden, texto, acordes: [{ posicion, orden, acorde: {id, nombre, ...} }] }
 
-export function armarContenido({ oficio_parte, contenido_parte, contenido_linea, contenido_linea_acorde, acorde }) {
+export function armarContenido({ oficio_parte, contenido_linea, contenido_linea_acorde, acorde }) {
   const acordePorId = new Map(acorde.map((a) => [a.id, a]))
 
-  const acordesPorLinea = new Map()
-  for (const cla of contenido_linea_acorde) {
-    const lista = acordesPorLinea.get(cla.contenido_linea_id) ?? []
-    lista.push({ posicion: cla.posicion, acorde: acordePorId.get(cla.acorde_id) })
-    acordesPorLinea.set(cla.contenido_linea_id, lista)
-  }
+  const acordesPorLinea = agrupar(contenido_linea_acorde, 'contenido_linea_id')
+  const lineasPorParte = agrupar(contenido_linea, 'oficio_parte_id')
 
-  const lineasPorContenido = new Map()
-  for (const l of contenido_linea) {
-    const lista = lineasPorContenido.get(l.contenido_parte_id) ?? []
-    lista.push({ ...l, acordes: (acordesPorLinea.get(l.id) ?? []).sort((a, b) => a.posicion - b.posicion) })
-    lineasPorContenido.set(l.contenido_parte_id, lista)
-  }
+  const armarLinea = (l) => ({
+    id: l.id,
+    orden: l.orden,
+    texto: l.texto,
+    acordes: (acordesPorLinea.get(l.id) ?? [])
+      .map((cla) => ({ posicion: cla.posicion, orden: cla.orden, acorde: acordePorId.get(cla.acorde_id) }))
+      .sort((a, b) => a.posicion - b.posicion || a.orden - b.orden),
+  })
 
   return [...oficio_parte]
     .sort((a, b) => a.orden - b.orden)
     .map((op) => ({
       ...op,
-      contenido: Object.fromEntries(
-        contenido_parte
-          .filter((cp) => cp.oficio_parte_id === op.id)
-          .map((cp) => [cp.version, (lineasPorContenido.get(cp.id) ?? []).sort((a, b) => a.orden - b.orden)]),
-      ),
+      lineas: (lineasPorParte.get(op.id) ?? []).sort((a, b) => a.orden - b.orden).map(armarLinea),
     }))
+}
+
+function agrupar(filas, clave) {
+  const mapa = new Map()
+  for (const f of filas) {
+    const lista = mapa.get(f[clave]) ?? []
+    lista.push(f)
+    mapa.set(f[clave], lista)
+  }
+  return mapa
 }

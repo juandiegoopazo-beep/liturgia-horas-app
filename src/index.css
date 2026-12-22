@@ -176,31 +176,35 @@ ul.lista, ul.grilla, ol.partes { list-style: none; margin: 0; padding: 0; }
 .linea { margin: 0; }
 .linea-blanco { height: 0.9em; }
 
-/* Cifrado: cada trozo es una columna [acorde / sílaba]; las palabras no se cortan */
-.letra-acordes .linea-cifrada { display: flex; flex-wrap: wrap; align-items: flex-end; margin-top: 4px; }
-.palabra, .espacio { display: inline-flex; white-space: pre; }
-.trozo { display: inline-flex; flex-direction: column; }
+/* Cifrado: cada palabra es una columna [acordes / palabra]; las líneas
+   largas pasan a la siguiente entre palabras */
+.linea-cifrada { display: flex; flex-wrap: wrap; align-items: flex-end; column-gap: 0.28em; margin-top: 4px; }
+.palabra { display: inline-flex; flex-direction: column; }
 .acorde-ancla { display: block; position: relative; height: 1.15rem; }
-.acorde {
-  /* por defecto flota sobre la sílaba sin empujar la letra */
+.acordes {
+  /* por defecto los acordes flotan sobre la palabra sin empujar la letra */
   position: absolute;
   left: 0;
   top: 0;
+  display: flex;
+  gap: 0.35em;
+  white-space: nowrap;
+}
+/* si chocarían con el acorde de la palabra siguiente, ocupan su ancho real */
+.palabra.reservar .acordes { position: static; padding-right: 0.3em; }
+.acorde {
   font: 700 0.8rem/1.15rem var(--sans);
   color: var(--acento);
   background: none;
   border: 0;
-  padding: 0 0.2em 0 0;
+  padding: 0;
   margin: 0;
   cursor: pointer;
-  white-space: nowrap;
   border-radius: 4px;
   -webkit-tap-highlight-color: transparent;
 }
-/* si choca con el acorde siguiente, ocupa su ancho real */
-.trozo.reservar .acorde { position: static; display: block; padding-right: 0.35em; }
 .acorde:hover, .acorde:focus-visible { text-decoration: underline; outline: none; }
-.silaba { white-space: pre; }
+.texto-palabra { white-space: pre; min-height: 1.5em; }
 
 .modal {
   border: 1px solid var(--borde);

@@ -3,79 +3,85 @@
 // Formato de entrada "en línea" (estilo ChordPro), cómodo para escribir y
 // para cargar después el contenido de los PDF:
 //     "[Sol]Oh Dios, tú eres mi [Re]Dios"
-// se convierte en el formato de la base de datos:
-//     { texto: 'Oh Dios, tú eres mi Dios', acordes: [{ posicion: 0, nombre: 'Sol' }, { posicion: 20, nombre: 'Re' }] }
+// se convierte al formato de la base de datos, con posición = ÍNDICE DE PALABRA:
+//     { texto: 'Oh Dios, tú eres mi Dios',
+//       acordes: [{ posicion: 0, orden: 0, nombre: 'Sol' }, { posicion: 5, orden: 0, nombre: 'Re' }] }
 
-/** "[Sol]Oh [Re]Dios" → { texto, acordes: [{ posicion, nombre }] } */
+/** Palabras de una línea (separadas por espacios). */
+export const palabrasDe = (texto) => texto.split(/\s+/).filter(Boolean)
+
+/**
+ * "[Sol]Oh [Re]Dios" → { texto, acordes: [{ posicion, orden, nombre }], avisos: string[] }
+ *
+ * - Un acorde antes de una palabra (o en el espacio previo) va sobre esa palabra.
+ * - Un acorde después de la última palabra queda "al final" (posicion = cantidad de palabras).
+ * - Un acorde a mitad de palabra se mueve al inicio de esa palabra y se informa en `avisos`.
+ * - Varios acordes sobre la misma palabra se numeran con `orden` (0, 1, …).
+ * - El texto se normaliza a un solo espacio entre palabras.
+ */
 export function parsearCifrado(linea) {
-  const acordes = []
+  // 1) separa acordes del texto, recordando la posición de carácter de cada uno
+  const marcas = []
   let texto = ''
-  const re = /\[([^\]]+)\]/g
   let ultimo = 0
+  const re = /\[([^\]]+)\]/g
   let m
   while ((m = re.exec(linea))) {
     texto += linea.slice(ultimo, m.index)
-    acordes.push({ posicion: texto.length, nombre: m[1].trim() })
+    marcas.push({ nombre: m[1].trim(), car: texto.length })
     ultimo = re.lastIndex
   }
   texto += linea.slice(ultimo)
-  return { texto, acordes }
+
+  // 2) ubica cada acorde en una palabra
+  const palabras = [...texto.matchAll(/\S+/g)].map((p) => ({ ini: p.index, fin: p.index + p[0].length, txt: p[0] }))
+  const acordes = []
+  const avisos = []
+  const usados = new Map()
+  for (const { nombre, car } of marcas) {
+    let posicion = palabras.findIndex((p) => p.fin > car)
+    if (posicion === -1) posicion = palabras.length
+    else if (car > palabras[posicion].ini) {
+      avisos.push(`«${nombre}» estaba a mitad de «${palabras[posicion].txt}»; se ubicó al inicio de la palabra.`)
+    }
+    const orden = usados.get(posicion) ?? 0
+    usados.set(posicion, orden + 1)
+    acordes.push({ posicion, orden, nombre })
+  }
+
+  return { texto: palabras.map((p) => p.txt).join(' '), acordes, avisos }
+}
+
+/** Inverso de parsearCifrado: { texto, acordes } → "[Sol]Oh [Re]Dios" (útil para editar). */
+export function serializarCifrado(texto, acordes = []) {
+  const grupos = agruparPorPalabra(texto, acordes.map((a) => ({ ...a, acorde: a.acorde ?? { nombre: a.nombre } })))
+  return grupos
+    .map((g) => g.acordes.map((a) => `[${a.nombre}]`).join('') + g.texto)
+    .join(' ')
+    .trimEnd()
 }
 
 /**
- * Divide una línea en palabras y cada palabra en trozos que empiezan donde
- * hay un acorde. Así el acorde queda sobre la letra exacta y la línea puede
- * hacer salto de línea entre palabras (nunca dentro de una palabra) en pantallas chicas.
+ * Agrupa una línea por palabra para mostrarla con cifrado.
  *
  * @param {string} texto
- * @param {{ posicion: number, acorde: object }[]} acordes
- * @returns {{ trozos: { texto: string, acorde: object|null }[], espacio: boolean }[]}
+ * @param {{ posicion: number, orden?: number, acorde: { nombre: string } }[]} acordes
+ * @returns {{ texto: string, acordes: object[], reservar: boolean }[]}
+ *   reservar = el acorde no cabe sobre su palabra y chocaría con el siguiente,
+ *   así que la palabra debe ocupar el ancho del acorde.
  */
-export function segmentarLinea(texto, acordes = []) {
-  const orden = [...acordes].sort((a, b) => a.posicion - b.posicion)
-  const largo = Math.max(texto.length, ...orden.map((a) => a.posicion))
-  const t = texto.padEnd(largo, ' ')
+export function agruparPorPalabra(texto, acordes = []) {
+  const palabras = palabrasDe(texto)
+  const n = Math.max(palabras.length, ...acordes.map((a) => a.posicion + 1))
+  const grupos = Array.from({ length: n }, (_, i) => ({ texto: palabras[i] ?? '', acordes: [], reservar: false }))
 
-  // 1) Trozos: cortes en cada posición de acorde
-  // El acorde "flota" sobre la letra sin empujarla, salvo que choque con el
-  // siguiente acorde: ahí reserva su ancho (estimado en caracteres).
-  const porPosicion = new Map(
-    orden.map((a, i) => {
-      const siguiente = orden[i + 1]?.posicion ?? Infinity
-      const reservar = siguiente - a.posicion < (a.acorde?.nombre?.length ?? 0) + 1
-      return [a.posicion, { ...a.acorde, reservar }]
-    }),
-  )
-  const cortes = [...new Set([0, ...porPosicion.keys(), t.length])].sort((a, b) => a - b)
-  const trozos = []
-  for (let i = 0; i < cortes.length - 1; i++) {
-    trozos.push({ texto: t.slice(cortes[i], cortes[i + 1]), acorde: porPosicion.get(cortes[i]) ?? null })
-  }
-  // acorde al final de la línea (posicion === largo del texto)
-  if (porPosicion.has(t.length)) trozos.push({ texto: '', acorde: porPosicion.get(t.length) })
+  const ordenados = [...acordes].sort((a, b) => a.posicion - b.posicion || (a.orden ?? 0) - (b.orden ?? 0))
+  for (const a of ordenados) grupos[a.posicion].acordes.push(a.acorde)
 
-  // 2) Palabras: agrupa trozos, separando en los espacios
-  const palabras = []
-  let actual = { trozos: [], espacio: false }
-  const cerrar = () => {
-    if (actual.trozos.length) palabras.push(actual)
-    actual = { trozos: [], espacio: false }
-  }
-  for (const trozo of trozos) {
-    const partes = trozo.texto.split(/(\s+)/).filter((p) => p !== '')
-    if (!partes.length) partes.push('') // trozo vacío con acorde (fin de línea)
-    let acorde = trozo.acorde
-    for (const parte of partes) {
-      if (/^\s+$/.test(parte)) {
-        cerrar()
-        // espacio (con acorde si el acorde cayó justo en el espacio)
-        palabras.push({ trozos: [{ texto: ' '.repeat(parte.length), acorde }], espacio: true })
-      } else {
-        actual.trozos.push({ texto: parte, acorde })
-      }
-      acorde = null
-    }
-  }
-  cerrar()
-  return palabras
+  grupos.forEach((g, i) => {
+    if (!g.acordes.length || !grupos[i + 1]?.acordes.length) return
+    const anchoAcordes = g.acordes.reduce((s, a) => s + a.nombre.length + 1, 0) // estimado en caracteres
+    g.reservar = anchoAcordes > g.texto.length + 1
+  })
+  return grupos
 }

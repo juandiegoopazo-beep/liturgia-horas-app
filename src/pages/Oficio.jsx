@@ -100,7 +100,7 @@ export default function Oficio() {
                   </p>
                 )}
                 <VisorLetra
-                  lineas={p.contenido[version]}
+                  lineas={p.lineas}
                   conAcordes={version === 'acordes'}
                   onAcorde={setAcordeAbierto}
                 />
