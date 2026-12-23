@@ -1,0 +1,203 @@
+"""
+Mapa de Domingo I: qué líneas de cada borrador OCR forman cada parte.
+
+- "coro": rangos de líneas del borrador del coro (letra canónica).
+- "variantes": cada una con su nombre/tonalidad, melodía inicial y rangos
+  del borrador de acordes. Los acordes de cada variante se alinean después
+  contra la letra del coro (las diferencias quedan en la lista de revisión).
+- Los rangos son "pNNN.LL-pNNN.LL" (inclusive) de los borradores generados
+  por borrador.py; las páginas son del PDF.
+
+Este mapa solo genera el PRIMER borrador de los archivos de contenido
+(contenido/semana-1/domingo/*.txt). Las correcciones se hacen después a
+mano en esos archivos, revisando contra la imagen.
+"""
+
+GLORIA = "Gloria al Padre..."  # el coro la abrevia; se completa a mano con la versión del libro de acordes
+
+HORAS = [
+    {
+        "slug": "primeras-visperas",
+        "titulo": "I Vísperas · Domingo · Semana I",
+        "fuente": "coro: PDF pp. 9–15 (+ cánticos pp. 6, 8) · acordes: PDF pp. 3–14",
+        "partes": [
+            {"tipo": "invocacion", "titulo": "Invocación inicial", "postura": "de_pie",
+             "coro": ["p009.03-p009.09"],
+             "variantes": [
+                 {"nombre": "MiM", "melodia": "Mi Mi Re# Do# Mi", "acordes": ["p003.03-p003.07"]},
+                 {"nombre": "ReM", "melodia": "Re Re Do# Si Re", "acordes": ["p003.10-p003.13"]},
+             ]},
+            {"tipo": "himno", "titulo": "Himno", "postura": "de_pie",
+             "coro": ["p010.01-p011.04"],
+             "variantes": [{"nombre": "Mim", "acordes": ["p004.01-p004.29"]}]},
+            {"tipo": "salmo", "titulo": "Salmo 140, 1-9 · Oración ante el peligro", "postura": "sentado",
+             "coro": ["p011.06-p012.05"],
+             "variantes": [
+                 {"nombre": "Fam (sin cejillo)", "acordes": ["p005.03-p005.30"]},
+                 {"nombre": "Mim (con cejillo I)", "acordes": ["p006.02-p006.29"]},
+             ]},
+            {"tipo": "salmo", "titulo": "Salmo 141 · Oración del hombre abandonado: tú eres mi refugio", "postura": "sentado",
+             "coro": ["p012.06-p013.06"],
+             "variantes": [
+                 {"nombre": "Fam (sin cejillo)", "acordes": ["p007.02-p007.32"]},
+                 {"nombre": "Mim (con cejillo I)", "acordes": ["p008.02-p008.32"]},
+             ]},
+            {"tipo": "salmo", "titulo": "Cántico Flp 2, 6-11 · Cristo, siervo de Dios, en su misterio pascual", "postura": "sentado",
+             "coro": ["p013.07-p013.30"],
+             "variantes": [{"nombre": "La", "acordes": ["p009.01-p009.21"]}]},
+            {"tipo": "lectura", "titulo": "Lectura breve · Rm 11, 33-36", "postura": "sentado",
+             "coro": ["p014.00-p014.06"], "variantes": []},
+            {"tipo": "responsorio-breve", "titulo": "Responsorio breve", "postura": "sentado",
+             "coro": ["p014.07-p014.17"],
+             "variantes": [
+                 {"nombre": "Sol (más alto)", "acordes": ["p010.03-p010.08"]},
+                 {"nombre": "Fa (más bajo)", "acordes": ["p010.13-p010.18"]},
+             ]},
+            {"tipo": "cantico-evangelico", "titulo": "Cántico evangélico · Magníficat (Lc 1, 46-55)", "postura": "de_pie",
+             "coro": ["p014.18-p014.19", "p008.00-p008.99"],
+             "variantes": [{"nombre": "Mim", "acordes": ["p011.07-p011.27"]}]},
+            {"tipo": "preces", "titulo": "Preces", "postura": "de_pie",
+             "coro": ["p014.20-p015.12"], "variantes": []},
+            {"tipo": "padre-nuestro", "titulo": "Padre Nuestro", "postura": "de_pie",
+             "coro": ["p015.13-p015.13"], "variantes": []},
+            {"tipo": "oracion-final", "titulo": "Oración final", "postura": "de_pie",
+             "coro": ["p015.23-p015.23", "p015.30-p015.40"], "variantes": []},
+        ],
+    },
+    {
+        "slug": "laudes",
+        "titulo": "Laudes · Domingo · Semana I",
+        "fuente": "coro: PDF pp. 16–23 (+ cánticos pp. 3, 5) · acordes: PDF pp. 15–28",
+        "partes": [
+            {"tipo": "invocacion", "titulo": "Invocación inicial · Señor, abre mis labios", "postura": "de_pie",
+             "coro": ["p016.02-p016.04"],
+             "variantes": [
+                 {"nombre": "MiM", "melodia": "Mi Mi Re# Do# Mi", "acordes": ["p015.02-p015.03"]},
+                 {"nombre": "ReM", "melodia": "Re Re Do# Si Re", "acordes": ["p015.05-p015.06"]},
+             ]},
+            {"tipo": "invitatorio", "titulo": "Invitatorio · Salmo 94", "postura": "de_pie",
+             "coro": ["p016.05-p017.10"],
+             "variantes": [{"nombre": "Do", "acordes": ["p015.09-p015.09", "p016.01-p016.30"]}]},
+            {"tipo": "invocacion", "titulo": "Invocación inicial · Dios mío, ven en mi auxilio", "postura": "de_pie",
+             "coro": ["p017.11-p017.16"],
+             "variantes": [
+                 {"nombre": "MiM", "melodia": "Mi Mi Re# Do# Mi", "acordes": ["p017.02-p017.03", "p017.16-p017.16", "p017.04-p017.06"]},
+                 {"nombre": "ReM", "melodia": "Re Re Do# Si Re", "acordes": ["p017.09-p017.10", "p017.17-p017.17", "p017.11-p017.13"]},
+             ]},
+            {"tipo": "himno", "titulo": "Himno", "postura": "de_pie",
+             "coro": ["p017.17-p018.20"],
+             "variantes": [{"nombre": "Sol", "acordes": ["p018.01-p018.26"]}]},
+            {"tipo": "salmo", "titulo": "Salmo 62, 2-9 · El alma sedienta de Dios", "postura": "sentado",
+             "coro": ["p018.21-p019.16"],
+             "variantes": [{"nombre": "Do", "acordes": ["p019.02-p019.27"]}]},
+            {"tipo": "salmo", "titulo": "Cántico Dn 3, 57-88. 56 · Toda la creación alabe al Señor", "postura": "sentado",
+             "coro": ["p019.17-p021.03"],
+             "variantes": [{"nombre": "Rem", "acordes": ["p020.02-p021.14"]}]},
+            {"tipo": "salmo", "titulo": "Salmo 149 · Alegría de los santos", "postura": "sentado",
+             "coro": ["p021.04-p021.28"],
+             "variantes": [
+                 {"nombre": "Dom (sin cejillo)", "acordes": ["p022.02-p022.27"]},
+                 {"nombre": "Sim (con cejillo I)", "acordes": ["p023.02-p023.27"]},
+             ]},
+            {"tipo": "lectura", "titulo": "Lectura breve · Ap 7, 10. 12", "postura": "sentado",
+             "coro": ["p022.00-p022.05"], "variantes": []},
+            {"tipo": "responsorio-breve", "titulo": "Responsorio breve", "postura": "sentado",
+             "coro": ["p022.06-p022.17"],
+             "variantes": [{"nombre": "Fa", "acordes": ["p024.06-p024.11"]}]},
+            {"tipo": "cantico-evangelico", "titulo": "Cántico evangélico · Benedictus (Lc 1, 68-79)", "postura": "de_pie",
+             "coro": ["p022.18-p022.19", "p005.00-p005.99"],
+             "variantes": [{"nombre": "Sol", "acordes": ["p025.01-p025.33"]}]},
+            {"tipo": "preces", "titulo": "Preces · Kyrie eleison", "postura": "de_pie",
+             "coro": ["p022.20-p022.21"], "variantes": []},
+            {"tipo": "padre-nuestro", "titulo": "Padre Nuestro", "postura": "de_pie",
+             "coro": ["p023.00-p023.00"], "variantes": []},
+            {"tipo": "oracion-final", "titulo": "Oración final", "postura": "de_pie",
+             "coro": ["p023.14-p023.14", "p023.21-p023.31"], "variantes": []},
+        ],
+    },
+    {
+        "slug": "hora-intermedia",
+        "titulo": "Hora Intermedia · Domingo · Semana I",
+        "fuente": "coro: PDF pp. 24–28 · acordes: PDF pp. 29–34",
+        "partes": [
+            {"tipo": "invocacion", "titulo": "Invocación inicial", "postura": "de_pie",
+             "coro": ["p024.02-p024.07"],
+             "variantes": [
+                 {"nombre": "MiM", "melodia": "Mi Mi Re# Do# Mi", "acordes": ["p029.02-p029.04"]},
+                 {"nombre": "ReM", "melodia": "Re Re Do# Si Re", "acordes": ["p029.06-p029.06", "p029.08-p029.09"]},
+             ]},
+            {"tipo": "himno", "titulo": "Himno", "postura": "de_pie",
+             "coro": ["p024.08-p024.16"],
+             "variantes": [
+                 {"nombre": "Sim (tono más bajo, cejillo I o II)", "acordes": ["p029.12-p029.15", "p029.21-p029.22", "p029.25-p029.26"]},
+                 {"nombre": "Rem (tono más alto)", "acordes": ["p029.17-p029.20", "p029.27-p029.28", "p029.32-p029.33"]},
+             ]},
+            {"tipo": "salmo", "titulo": "Salmo 117 (I) · Himno de acción de gracias después de la victoria", "postura": "sentado",
+             "coro": ["p024.17-p025.25"],
+             "variantes": [{"nombre": "Do", "acordes": ["p030.00-p030.26"]}]},
+            {"tipo": "salmo", "titulo": "Salmo 117 (II)", "postura": "sentado",
+             "coro": ["p025.26-p026.17"],
+             "variantes": [{"nombre": "Do", "acordes": ["p031.02-p031.25"]}]},
+            {"tipo": "salmo", "titulo": "Salmo 117 (III)", "postura": "sentado",
+             "coro": ["p026.18-p027.15"],
+             "variantes": [{"nombre": "Do", "acordes": ["p032.02-p032.29"]}]},
+            {"tipo": "lectura", "titulo": "Lectura breve · Ga 6, 8", "postura": "sentado",
+             "coro": ["p027.16-p027.20"], "variantes": []},
+            {"tipo": "responsorio-breve", "titulo": "Responsorio breve", "postura": "sentado",
+             "coro": ["p027.21-p027.23"],
+             "variantes": [{"nombre": "Do", "acordes": ["p033.05-p033.06"]}]},
+            {"tipo": "padre-nuestro", "titulo": "Padre Nuestro", "postura": "de_pie",
+             "coro": ["p027.24-p027.24"], "variantes": []},
+            {"tipo": "oracion-final", "titulo": "Oración final", "postura": "de_pie",
+             "coro": ["p028.00-p028.12"], "variantes": []},
+        ],
+    },
+    {
+        "slug": "visperas",
+        "titulo": "II Vísperas · Domingo · Semana I",
+        "fuente": "coro: PDF pp. 29–36 (+ cánticos pp. 6, 8) · acordes: PDF pp. 35–51",
+        "partes": [
+            {"tipo": "invocacion", "titulo": "Invocación inicial", "postura": "de_pie",
+             "coro": ["p029.02-p029.07"],
+             "variantes": [
+                 {"nombre": "MiM", "melodia": "Mi Mi Re# Do# Mi", "acordes": ["p035.03-p035.07"]},
+                 {"nombre": "ReM", "melodia": "Re Re Do# Si Re", "acordes": ["p035.11-p035.14"]},
+             ]},
+            {"tipo": "himno", "titulo": "Himno", "postura": "de_pie",
+             "coro": ["p029.08-p030.03"],
+             "variantes": [{"nombre": "Mim", "acordes": ["p036.01-p036.16"]}]},
+            {"tipo": "salmo", "titulo": "Salmo 109, 1-5. 7 · El Mesías, rey y sacerdote", "postura": "sentado",
+             "coro": ["p030.04-p030.12", "p031.00-p031.02"],
+             "variantes": [
+                 {"nombre": "Mi (más alto)", "acordes": ["p037.02-p037.02", "p039.00-p039.00"]},
+                 {"nombre": "Re (con cejillo I o II, más bajo)", "acordes": ["p040.02-p040.02", "p041.00-p041.00"]},
+             ]},
+            {"tipo": "salmo", "titulo": "Salmo 113 A · Israel librado de Egipto; las maravillas del Éxodo", "postura": "sentado",
+             "coro": ["p031.03-p032.13"],
+             "variantes": [{"nombre": "Re", "acordes": ["p042.01-p042.24"]}]},
+            {"tipo": "salmo", "titulo": "Cántico Cf. Ap 19, 1-2. 5-7 · Las bodas del Cordero", "postura": "sentado",
+             "coro": ["p032.14-p033.01", "p034.00-p034.00"],
+             "variantes": [{"nombre": "Sol", "acordes": ["p043.01-p043.01", "p045.00-p045.00"]}]},
+            {"tipo": "salmo", "titulo": "Cántico en Cuaresma: 1 Pe 2, 21b-24 · Pasión voluntaria de Cristo, siervo de Dios", "postura": "sentado",
+             "coro": ["p036.07-p036.27"],
+             "variantes": [
+                 {"nombre": "Fam (sin cejillo)", "acordes": ["p050.07-p050.23"]},
+                 {"nombre": "Mim (con cejillo I)", "acordes": ["p051.07-p051.23"]},
+             ]},
+            {"tipo": "lectura", "titulo": "Lectura breve · 2 Corintios", "postura": "sentado",
+             "coro": ["p034.01-p034.06"], "variantes": []},
+            {"tipo": "responsorio-breve", "titulo": "Responsorio breve", "postura": "sentado",
+             "coro": ["p034.07-p034.07", "p034.39-p034.44"],
+             "variantes": [{"nombre": "Mim", "acordes": ["p046.25-p046.30"]}]},
+            {"tipo": "cantico-evangelico", "titulo": "Cántico evangélico · Magníficat (Lc 1, 46-55)", "postura": "de_pie",
+             "coro": ["p034.45-p034.46", "p008.00-p008.99"],
+             "variantes": [{"nombre": "Mim", "acordes": ["p047.07-p047.27"]}]},
+            {"tipo": "preces", "titulo": "Preces", "postura": "de_pie",
+             "coro": ["p034.47-p035.16"], "variantes": []},
+            {"tipo": "padre-nuestro", "titulo": "Padre Nuestro", "postura": "de_pie",
+             "coro": ["p035.17-p035.17"], "variantes": []},
+            {"tipo": "oracion-final", "titulo": "Oración final", "postura": "de_pie",
+             "coro": ["p035.24-p035.24", "p035.29-p036.06"], "variantes": []},
+        ],
+    },
+]

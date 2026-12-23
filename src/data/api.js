@@ -1,6 +1,6 @@
 import { supabase } from '../lib/supabase'
 import { DIAS, HORAS, SEMANAS } from './catalogos'
-import { armarContenido } from './armar'
+import { armarContenido, filasDesdeImportacion } from './armar'
 import { oficioMock } from './mock'
 
 export const buscarSemana = (id) => SEMANAS.find((s) => String(s.id) === String(id))
@@ -8,11 +8,28 @@ export const buscarDia = (slug) => DIAS.find((d) => d.slug === slug)
 export const buscarHora = (slug) => HORAS.find((h) => h.slug === slug)
 
 /**
- * Obtiene un oficio (semana + día + hora) con sus partes, líneas y acordes.
+ * Vista previa local (solo en desarrollo): con ?previa en la URL se lee el JSON
+ * del importador desde public/previa/<dia>.json, antes de cargarlo a Supabase.
+ */
+async function oficioPrevia({ dia, hora }) {
+  const r = await fetch(`/previa/${dia.slug}.json`)
+  if (!r.ok) return null
+  const { horas } = await r.json()
+  const h = horas.find((x) => x.slug === hora.slug)
+  if (!h) return null
+  return { id: null, esEjemplo: false, esPrevia: true, partes: armarContenido(filasDesdeImportacion(h)) }
+}
+
+/**
+ * Obtiene un oficio (semana + día + hora) con sus partes, líneas, variantes y acordes.
  * Si Supabase no está configurado o aún no hay contenido cargado,
  * devuelve datos de ejemplo.
  */
 export async function obtenerOficio({ semana, dia, hora }) {
+  if (import.meta.env.DEV && new URLSearchParams(window.location.search).has('previa')) {
+    const previa = await oficioPrevia({ dia, hora })
+    if (previa) return previa
+  }
   if (!supabase) return oficioMock({ semana, dia, hora })
 
   let q = supabase.from('oficio').select('id, titulo, notas').eq('hora_id', hora.id)
@@ -28,15 +45,19 @@ export async function obtenerOficio({ semana, dia, hora }) {
     .select('*')
     .eq('oficio_id', oficio.id)
   if (e1) throw e1
+  const ids = partes.map((p) => p.id)
 
-  const { data: lineas, error: e2 } = await supabase
-    .from('contenido_linea')
-    .select('id, oficio_parte_id, orden, texto, contenido_linea_acorde ( contenido_linea_id, posicion, orden, acorde_id, acorde ( * ) )')
-    .in(
-      'oficio_parte_id',
-      partes.map((p) => p.id),
-    )
+  const [{ data: lineas, error: e2 }, { data: variantes, error: e3 }] = await Promise.all([
+    supabase
+      .from('contenido_linea')
+      .select(
+        'id, oficio_parte_id, orden, texto, contenido_linea_acorde ( contenido_linea_id, variante_id, posicion, desplazamiento, orden, opcional, acorde_id, acorde ( * ) )',
+      )
+      .in('oficio_parte_id', ids),
+    supabase.from('variante_cifrado').select('id, oficio_parte_id, orden, nombre, melodia, nota').in('oficio_parte_id', ids),
+  ])
   if (e2) throw e2
+  if (e3) throw e3
 
   // Aplana la respuesta anidada en filas de tablas y arma igual que el ejemplo
   const ubicaciones = lineas.flatMap((l) => l.contenido_linea_acorde)
@@ -50,6 +71,7 @@ export async function obtenerOficio({ semana, dia, hora }) {
       contenido_linea: lineas,
       contenido_linea_acorde: ubicaciones,
       acorde: acordes,
+      variante_cifrado: variantes,
     }),
   }
 }

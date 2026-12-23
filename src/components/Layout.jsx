@@ -1,5 +1,6 @@
 import { Link, Outlet, useParams } from 'react-router-dom'
 import { buscarDia, buscarHora, buscarSemana } from '../data/api'
+import { nombreHora } from '../data/catalogos'
 
 function Migas() {
   const { semana, dia, hora } = useParams()
@@ -12,7 +13,7 @@ function Migas() {
     { to: '/', label: 'Inicio' },
     { to: `/semana/${s.id}`, label: `Semana ${s.nombre}` },
     d && { to: `/semana/${s.id}/${d.slug}`, label: d.nombre },
-    h && { to: null, label: h.nombre },
+    h && { to: null, label: nombreHora(h, d) },
   ].filter(Boolean)
 
   return (

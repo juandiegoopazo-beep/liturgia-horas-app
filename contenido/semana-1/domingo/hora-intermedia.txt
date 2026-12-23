@@ -1,0 +1,320 @@
+# Hora Intermedia · Domingo · Semana I
+# Fuente: coro: PDF pp. 24–28 · acordes: PDF pp. 29–34
+# Formato: ver scripts/importar/LEEME.md
+
+== invocacion | Invocación inicial | de_pie
+rubrica: (Señal de la cruz)
+# letra revisada; origen OCR coro: p024
+V. Dios mío, ven en mi auxilio.
+R. Señor, date prisa en socorrerme.
+Gloria al Padre, y al Hijo, y al Espíritu Santo.
+Como era en el principio, ahora y siempre
+por los siglos de los siglos. Amén. (Aleluya)
+-- variante: MiM | melodia: Mi Mi Re# Do# Mi
+V. D[Mi]ios mío, ven en mi a[Do#m]uxilio.  #p029.02
+R. Señ[Mi]or, date [La]prisa en socor[Mi]rerme. Gloria al Padre, y al Hijo, y al Espíritu S[Do#m]an to.  #p029.03
+~
+Como [La]era en el principio, a[Si]hora y [Mi]siempre  #p029.04 #v
+por los siglos de los s[La]iglos. Am[Mi]én. [Do#m]Ale lu [Si]u [Mi]ya.  #p029.04 #v
+-- variante: ReM | melodia: Re Re Do# Si Re
+V. [Re]Dios mío, ven en mi aux[Sim]ilio.  #p029.06
+R. Señ[Re]or, date [Sol]prisa en socorr[Re]erme. Gloria al Padre, y al Hijo, y al Espíritu S[Sim]anto.  #p029.08
+~
+Como [Sol]era en el principio, [La]ahora y siem[Re]pre  #p029.09 #v
+por los siglos de los [Sol]siglos. A[Re]mén. Al[Sim]e lu [La]u [Re]ya.  #p029.09 #v
+
+== himno | Himno | de_pie
+rubrica: La primera estrofa está solo en partitura en ambos libros: letra transcrita de las sílabas (sus acordes están sobre el pentagrama y no se cargaron).
+# letra revisada; origen OCR coro: p024
+Tú que riges potente el universo,
+la alternancia de tiempos y sucesos;
+de ti viene el fulgor de la mañana
+y tú das plenitud al mediodía.
+~
+Líbranos del ardor de la discordia,
+del calor de este fuego pernicioso,
+da salud a los cuerpos fatigados
+y la paz verdadera a nuestras almas.
+~
+Gloria a ti, Padre Santo Omnipotente,
+y a Jesús Redentor del Universo,
+al Espíritu, vida de los hombres,
+que en todo lugar reináis y tiempo.
+-- variante: Sim (tono más bajo, cejillo I o II)
+[Sim]Líbranos del ar[Mim]dor de la dis[Sim]cordia,  #p029.12
+~
+del ca[Mi]lor de este fuego perni[Sim]cioso,  #p029.13
+~
+da sa[Sol]lud a los cuerpos fati[La]gados  #p029.14
+~
+y la [Sol]paz verda[Fa#m]dera a nuestras [Sim]almas.  #p029.15
+[Sim]Gloria a ti, Padre [Mim]Santo Omnipot[Sim]ente,  #p029.21
+y a Je[Mi]sús, Redentor del Un[Sim]iverso  #p029.22 #v
+al Es[Sol]píritu, vida de los h[La]ombres,  #p029.25
+~
+que e[Sol]n todo [Fa#m]lugar reináis y [Sim]tiempo.  #p029.26
+-- variante: Rem (tono más alto)
+[Rem]Líbranos del [Solm]ardor de la [Rem]discordia,  #p029.17
+~
+del c[Sol]alor de este fuego p[Rem]ernicioso,  #p029.18
+~
+da s[Sib]alud a los cuerpo[Do]s fatigados  #p029.19
+~
+y la [Sib]paz ver[Lam]dadera a nuestr[Rem]as almas.  #p029.20
+#! «Sib» cae en el espacio entre «la» y «paz»
+[Rem]Gloria a ti, Padr[Solm]e Santo Omnip[Rem]otente,  #p029.27
+y a Je[Sol]sús, Redentor del [Rem]Universo  #p029.28 #v
+al Es[Sib]píritu, vida de [Do]los hombres,  #p029.32
+~
+que e[Sib]n todo [Lam]lugar reiná[Rem]is y tiempo.  #p029.33
+#! acorde sin línea debajo: «Mi» en (1554,2068)
+#! acorde sin línea debajo: «Sim» en (1983,2068)
+#! acorde sin línea debajo: «Fa#m» en (2177,2074)
+#! acorde sin línea debajo: «Sim» en (2292,2074)
+#! acorde sin línea debajo: «Sol» en (1518,3293)
+#! acorde sin línea debajo: «Rem» en (1925,3302)
+#! acorde sin línea debajo: «Lam» en (2199,3299)
+#! acorde sin línea debajo: «Rem» en (2296,3307)
+
+== salmo | Salmo 117 (I) · Himno de acción de gracias después de la victoria | sentado
+rubrica: Jesús es la piedra que desechasteis vosotros, los arquitectos, y que se ha convertido en piedra angular. (Hch 4, 11). No se repite la antífona (en la Hora Intermedia, ni después del primer ni del segundo salmo).
+# letra revisada; origen OCR coro: p024, p025
+Ant. Es bueno refugiarse en el Señor, * porque es eterna su misericordia. Aleluya.
+~
+Dad gracias al Señor porque es bueno,
+porque es eterna su misericordia.
+~
+Diga la casa de Israel:
+eterna es su misericordia.
+~
+Diga la casa de Aarón:
+eterna es su misericordia.
+~
+Digan los fieles del Señor:
+eterna es su misericordia.
+~
+En el peligro grité al Señor:
+y me escuchó, poniéndome a salvo.
+~
+El Señor está conmigo: no temo;
+¿qué podrá hacerme el hombre?
+El Señor está conmigo y me auxilia,
+veré la derrota de mis adversarios.
+~
+Mejor es refugiarse en el Señor
+que fiarse de los hombres,
+mejor es refugiarse en el Señor
+que confiar en los magnates.
+~
+# doxología completada desde acordes (el coro dice «Gloria al Padre...»)
+Gloria al Padre y al Hijo
+y al Espíritu Santo,
+como era en el principio, ahora y siempre,
+por los siglos de los siglos. Amén.
+-- variante: Do
+Ant. [Do]Es bueno refugiarse en el Se[Lam]ñor, * [(Mim)]porque es eterna [Fa]su miseri[Do]cordia. [Fa]Ale [Do]luya.  #p030.00
+PRIMERO  #p030.01
+SALMO 117 HIMNO DE ACCIÓN DE GRACIAS DESPUES DE LA VICTORIA  #p030.02
+Jesús es la piedra que desechasteis vosotros, los arquitectos; y que se ha convertido en piedra angular. (Hch 4, 11)  #p030.03
+I  #p030.04
+[Do]Dad gracias al Señor porque es bu[Mim]eno,  #p030.05
+[Rem]porque es eterna su mis[(Sol)]ericord[Do]ia.  #p030.06
+~
+[Do]Diga la casa de [Mim]Israel:  #p030.07
+[Fa]eterna es su miseri[Do]cordia.  #p030.08 #v
+[Lam]Diga la casa de Aar[Fa]ón:  #p030.09
+[Rem]eterna es su mis[(Sol)]ericor[Do]dia.  #p030.10 #v
+~
+[Do]Digan los fieles del Se[Mim]ñor:  #p030.11 #v
+[Rem]eterna es su mi[(Sol)]serico[Do]rdia.  #p030.12 #v
+~
+[Do]En el peligro grité al S[Mim]eñor:  #p030.13
+[Rem]y me escuchó, poniénd[(Sol)]ome a [Do]salvo.  #p030.14
+[Do]El Señor está conmigo: no [Mim]temo;  #p030.15
+[Fa]¿qué podrá hacerme el h[Do]ombre?  #p030.16
+[Lam]El Señor está conmigo y me aux[Fa]ilia,  #p030.17
+[Rem]veré la derrota de mis [(Sol)]advers[Do]arios.  #p030.18
+~
+[Do]Mejor es refugiarse en el Se[Mim]ñor  #p030.19
+[Fa]que fiarse de los h[Do]ombres,  #p030.20
+[Lam]mejor es refugiarse en el Señ[Fa]or  #p030.21
+[Rem]que confiar en [(Sol)]los magn[Do]ates.  #p030.22
+~
+[Do]Gloria al Padre y al [Mim]Hijo  #p030.23
+[Fa]y al Espíritu S[Do]anto,  #p030.24
+[Lam]como era en el principio, ahora y si[Fa]empre,  #p030.25
+[Rem]por los siglos de los si[(Sol)]glos. A[Do]mén.  #p030.26
+
+== salmo | Salmo 117 (II) | sentado
+rubrica: No se repite la antífona.
+# letra revisada; origen OCR coro: p025, p026
+Todos los pueblos me rodeaban,
+en el nombre del Señor los rechacé;
+me rodeaban cerrando el cerco,
+en el nombre del Señor los rechacé;
+me rodeaban como avispas,
+ardiendo como fuego en las zarzas,
+en el nombre del Señor los rechacé.
+~
+Empujaban y empujaban para derribarme,
+pero el Señor me ayudó;
+el Señor es mi fuerza y mi energía,
+él es mi salvación.
+~
+Escuchad: hay cantos de victoria
+en las tiendas de los justos:
++“La diestra del Señor es poderosa, +
+la diestra del Señor es excelsa,
+la diestra del Señor es poderosa.”
+~
+No he de morir, viviré
+para contar las hazañas del Señor.
+Me castigó, me castigó el Señor,
+pero no me entregó a la muerte.
+~
+# doxología completada desde acordes (el coro dice «Gloria al Padre...»)
+Gloria al Padre y al Hijo
+y al Espíritu Santo,
+como era en el principio, ahora y siempre,
+por los siglos de los siglos. Amén.
+-- variante: Do
+[Do]Todos los pueblos me ro[Mim]deaban,  #p031.02
+[Fa]en el nombre del Señor los recha[Do]cé;  #p031.03
+[Lam]me rodeaban cerrando el [Fa]cerco,  #p031.04
+[Rem]en el nombre del Señor los [(Sol)]rechac[Do]é;  #p031.05
+~
+[Do]me rodeaban como a[Mim]vispas,  #p031.06
+[Fa]ardiendo como fuego en las [Do]zarzas,  #p031.07
+[Rem]en el nombre del Señor los [(Sol)]rechac[Do]é.  #p031.08
+~
+[Do]Empujaban y empujaban para derr[Mim]ibarme,  #p031.09
+[Fa]pero el Señor me ayud[Do]ó;  #p031.10
+[Lam]el Señor es mi fuerza y mi energ[Fa]ía,  #p031.11
+[Rem]él es mi [(Sol)]salvaci[Do][Do]ón.  #p031.12
+~
+[Do]Escuchad: hay cantos de vi[Mim]ctoria  #p031.13
+[Fa]en las tiendas de los ju[Do]stos:  #p031.14
++“[Lam]La diestra del Señor es poderosa, +  #p031.15
+la diestra del Señor es exc[Fa]elsa,  #p031.16
+[Rem]la diestra del Señor e[(Sol)]s poder[Do][Do]osa.”  #p031.17
+[Do]No he de morir, viv[Mim]iré  #p031.18
+[Fa]para contar las hazañas del Se[Do]ñor.  #p031.19
+[Lam]Me castigó, me castigó el Se[Fa]ñor,  #p031.20
+[Rem]pero no me entreg[(Sol)]ó a la [Do]muerte.  #p031.21
+~
+[Do]Gloria al Padre y al [Mim]Hijo  #p031.22
+[Fa]y al Espíritu [Do]Santo,  #p031.23
+[Lam]como era en el principio, ahora y [Fa]siempre,  #p031.24
+[Rem]por los siglos de los [(Sol)]siglos. A[Do]mén.  #p031.25
+
+== salmo | Salmo 117 (III) | sentado
+rubrica:
+# letra revisada; origen OCR coro: p026, p027
+Abridme las puertas del triunfo,
+y entraré para dar gracias al Señor.
+Ésta es la puerta del Señor:
+los vencedores entrarán por ella.
+~
+Te doy gracias porque me escuchaste
+y fuiste mi salvación.
+La piedra que desecharon los arquitectos
+es ahora la piedra angular.
+~
+Es el Señor quien lo ha hecho,
+ha sido un milagro patente.
+Éste es el día en que actuó el Señor:
+sea nuestra alegría y nuestro gozo.
+~
+Señor, danos la salvación;
+Señor, danos prosperidad.
+~
++ Bendito el que viene en nombre del Señor, +
+os bendecimos desde la casa del Señor;
+el Señor es Dios: él nos ilumina.
+~
+Ordenad una procesión con ramos
+hasta los ángulos del altar.
+~
+Tú eres mi Dios, te doy gracias;
+Dios mío, yo te ensalzo.
+~
+Dad gracias al Señor porque es bueno,
+porque es eterna su misericordia.
+~
+# doxología completada desde acordes (el coro dice «Gloria al Padre...»)
+Gloria al Padre y al Hijo
+y al Espíritu Santo,
+como era en el principio, ahora y siempre,
+por los siglos de los siglos. Amén.
+~
+Ant. Es bueno refugiarse en el Señor, * porque es eterna su misericordia. Aleluya.
+-- variante: Do
+[Do]Abridme las puertas del t[Mim]riunfo,  #p032.02
+[Rem]y entraré para dar gracia[(Sol)]s al Señ[Do]or.  #p032.03
+~
+[Do]Esta es la puerta del Se[Mim]ñor:  #p032.04
+[Fa]los vencedores entrarán por [Do]ella.  #p032.05
+[Lam]Te doy gracias porque me escuc[Fa]haste  #p032.06
+[Rem]y fuiste mi [(Sol)]salvaci[Do]ón.  #p032.07
+~
+[Do]La piedra que desecharon los arquit[Mim]ectos  #p032.08
+[Fa]es ahora la piedra angul[Do]ar.  #p032.09
+[Lam]Es el Señor quien lo ha h[Fa]echo,  #p032.10 #v
+[Rem]ha sido un mila[(Sol)]gro pat[Do]ente.  #p032.11
+[Do]Este es el día en que actuó el Se[Mim]ñor:  #p032.12
+[Fa]sea nuestra alegría y nuestro [Do]gozo.  #p032.13
+[Lam]Señor, danos la salvac[Fa]ión;  #p032.14
+[Rem]Señor, danos pros[(Sol)]perida[Do]d.  #p032.15
++ [Do]Bendito el que viene en nombre del Señor, +  #p032.16
+os bendecimos desde la casa del Se[Mim]ñor;  #p032.17
+[Fa]el Señor es Dios: él nos il[Do]umina.  #p032.18
+[Lam]Ordenad una procesión con [Fa]ramos  #p032.19
+[Rem]hasta los ángulo[(Sol)]s del al[Do]tar.  #p032.20
+~
+[Do]Tú eres mi Dios, te doy [Mim]gracias;  #p032.21
+[Fa]Dios mío, yo te ens[Do]alzo.  #p032.22
+[Lam]Dad gracias al Señor porque es [Fa]bueno,  #p032.23
+[Rem]porque es eterna su m[(Sol)]iseric[Do]ordia.  #p032.24
+~
+[Do]Gloria al Padre y al [Mim]Hijo  #p032.25
+#! «Mim» cae en el espacio entre «al» y «Hijo»
+[Fa]y al Espíritu [Do]Santo,  #p032.26
+[Lam]como era en el principio, ahora y s[Fa]iempre,  #p032.27
+[Rem]por los siglos de los si[(Sol)]glos. Am[Do]én.  #p032.28 #v
+Ant. [Do]Es bueno refugiarse en el Se[Lam]ñor, * [Fa]porque es eterna su miseri[Do]cordia. [Fa]Ale [Do]luya.  #p032.29
+
+== lectura | Lectura breve · Ga 6, 8 | sentado
+rubrica: De la carta de san Pablo a los Gálatas 6,8
+# letra revisada; origen OCR coro: p027
+Lo que uno siembre, eso cosechará. El que siembre en su carne, de la carne cosechará corrupción; el que siembre en el Espíritu, del Espíritu cosechará vida eterna.
+
+== responsorio-breve | Responsorio breve | sentado
+rubrica: (Sentados; de pie para el Gloria)
+# letra revisada; origen OCR coro: p027
+V. Tu palabra, Señor, es eterna.
+R. Tu fidelidad de generación en generación.
+-- variante: Do
+V. [Do]Tu palabra, Señor, es e[Lam]terna.  #p033.05
+~
+R. [Rem]Tu fidelidad de generación en g[(Sol)]enerac[Do]ión.  #p033.06 #v
+
+== padre-nuestro | Padre Nuestro | de_pie
+rubrica: Solo en partitura en ambos libros: letra transcrita de las sílabas. En el libro de acordes hay dos versiones (MIM y REM) cuyos acordes están sobre el pentagrama y no se cargaron.
+# letra revisada; origen OCR coro: p027
+Padre nuestro que estás en el cielo, santificado sea tu nombre, venga a nosotros tu reino,
+hágase tu voluntad en la tierra como en el cielo. Danos hoy nuestro pan de cada día,
+perdona nuestras ofensas, como también nosotros perdonamos a los que nos ofenden;
+no nos dejes caer en la tentación, y líbranos del mal.
+
+== oracion-final | Oración final | de_pie
+rubrica: La oración conclusiva se toma del domingo correspondiente. En caso de no contar con ella, se sugiere la siguiente. «Oremos» y «Amén» se cantan (solo en partitura).
+# letra revisada; origen OCR coro: p028
+Oremos.
+Señor Dios, que unes en un mismo sentir los corazones de los que te aman, impulsa a tu pueblo a amar lo que pides y a desear lo que prometes, para que, en medio de la inestabilidad de las cosas humanas, estén firmemente anclados nuestros corazones en el deseo de la verdadera felicidad. Por Cristo nuestro Señor.
+Amén.
+~
+V. Bendigamos al Señor.
+R. Demos gracias a Dios.
+~
+V. El Señor está con nosotros.
+R. Y con nuestros hermanos ausentes.

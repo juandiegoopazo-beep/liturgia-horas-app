@@ -29,23 +29,33 @@ export default function VisorLetra({ lineas, conAcordes, onAcorde }) {
 }
 
 function LineaConAcordes({ linea, onAcorde }) {
-  const grupos = agruparPorPalabra(linea.texto, linea.acordes)
+  const palabras = agruparPorPalabra(linea.texto, linea.acordes)
   return (
     <p className="linea linea-cifrada">
-      {grupos.map((g, i) => (
-        <span key={i} className={`palabra${g.reservar ? ' reservar' : ''}`}>
-          <span className="acorde-ancla">
-            {g.acordes.length > 0 && (
-              <span className="acordes">
-                {g.acordes.map((a, j) => (
-                  <button key={j} type="button" className="acorde" onClick={() => onAcorde?.(a)}>
-                    {a.nombre}
-                  </button>
-                ))}
+      {palabras.map((p, i) => (
+        <span key={i} className="palabra">
+          {p.trozos.map((t, k) => (
+            <span key={k} className={`trozo${t.reservar ? ' reservar' : ''}`}>
+              <span className="acorde-ancla">
+                {t.acordes.length > 0 && (
+                  <span className="acordes">
+                    {t.acordes.map((a, j) => (
+                      <button
+                        key={j}
+                        type="button"
+                        className={`acorde${a.opcional ? ' opcional' : ''}`}
+                        title={a.opcional ? 'Acorde opcional' : undefined}
+                        onClick={() => onAcorde?.(a)}
+                      >
+                        {a.opcional ? `(${a.nombre})` : a.nombre}
+                      </button>
+                    ))}
+                  </span>
+                )}
               </span>
-            )}
-          </span>
-          <span className="texto-palabra">{g.texto}</span>
+              <span className="texto-palabra">{t.texto}</span>
+            </span>
+          ))}
         </span>
       ))}
     </p>

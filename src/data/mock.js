@@ -78,10 +78,10 @@ const LAUDES_DOMINGO_I = [
   },
 ]
 
-/** Convierte la definición de arriba en filas de las tablas. */
+/** Convierte la definición de arriba en filas de las tablas (una variante de cifrado por parte). */
 export function filasEjemplo(definicion = LAUDES_DOMINGO_I) {
   const acordes = new Map() // nombre -> fila acorde
-  const filas = { oficio_parte: [], contenido_linea: [], contenido_linea_acorde: [], acorde: [] }
+  const filas = { oficio_parte: [], contenido_linea: [], contenido_linea_acorde: [], acorde: [], variante_cifrado: [] }
   let idLinea = 0
 
   definicion.forEach((def, i) => {
@@ -95,21 +95,29 @@ export function filasEjemplo(definicion = LAUDES_DOMINGO_I) {
       titulo: def.titulo ?? p.nombre,
       antifona: def.antifona ?? null,
       postura: p.postura_default,
+      rubrica: null,
     })
+    const varId = opId
+    let conAcordes = false
 
     def.lineas.forEach((cruda, j) => {
       const { texto, acordes: ac } = parsearCifrado(cruda)
       const lId = ++idLinea
       filas.contenido_linea.push({ id: lId, oficio_parte_id: opId, orden: j + 1, texto })
-      for (const { posicion, orden, nombre } of ac) {
+      for (const { posicion, desplazamiento, orden, nombre, opcional } of ac) {
+        conAcordes = true
         if (!acordes.has(nombre)) {
           const fila = { id: acordes.size + 1, nombre, digitacion: null, explicacion: null, audio_url: null, video_url: null }
           acordes.set(nombre, fila)
           filas.acorde.push(fila)
         }
-        filas.contenido_linea_acorde.push({ contenido_linea_id: lId, posicion, orden, acorde_id: acordes.get(nombre).id })
+        filas.contenido_linea_acorde.push({
+          contenido_linea_id: lId, variante_id: varId, posicion, desplazamiento, orden, opcional,
+          acorde_id: acordes.get(nombre).id,
+        })
       }
     })
+    if (conAcordes) filas.variante_cifrado.push({ id: varId, oficio_parte_id: opId, orden: 1, nombre: 'Ejemplo', melodia: null, nota: null })
   })
   return filas
 }

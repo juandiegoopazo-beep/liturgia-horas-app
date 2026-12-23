@@ -2,29 +2,40 @@
 // tablas (sirve igual para los datos de Supabase y para los de ejemplo).
 //
 // Resultado por parte:
-//   { ...oficio_parte, lineas: Linea[] }   (las mismas para coro y acordes)
-//   Linea = { id, orden, texto, acordes: [{ posicion, orden, acorde: {id, nombre, ...} }] }
+//   { ...oficio_parte, variantes: Variante[], lineas: Linea[] }
+//   Variante = { id, orden, nombre, melodia, nota }
+//   Linea    = { id, orden, texto, acordes: { [variante_id]: Acorde[] } }   (la letra es la misma para coro y acordes)
+//   Acorde   = { posicion, desplazamiento, orden, opcional, acorde: { id, nombre, ... } }
 
-export function armarContenido({ oficio_parte, contenido_linea, contenido_linea_acorde, acorde }) {
+export function armarContenido({ oficio_parte, contenido_linea, contenido_linea_acorde, acorde, variante_cifrado = [] }) {
   const acordePorId = new Map(acorde.map((a) => [a.id, a]))
-
   const acordesPorLinea = agrupar(contenido_linea_acorde, 'contenido_linea_id')
   const lineasPorParte = agrupar(contenido_linea, 'oficio_parte_id')
+  const variantesPorParte = agrupar(variante_cifrado, 'oficio_parte_id')
 
-  const armarLinea = (l) => ({
-    id: l.id,
-    orden: l.orden,
-    texto: l.texto,
-    acordes: (acordesPorLinea.get(l.id) ?? [])
-      .map((cla) => ({ posicion: cla.posicion, orden: cla.orden, acorde: acordePorId.get(cla.acorde_id) }))
-      .sort((a, b) => a.posicion - b.posicion || a.orden - b.orden),
-  })
+  const armarLinea = (l) => {
+    const porVariante = {}
+    for (const cla of acordesPorLinea.get(l.id) ?? []) {
+      ;(porVariante[cla.variante_id] ??= []).push({
+        posicion: cla.posicion,
+        desplazamiento: cla.desplazamiento ?? 0,
+        orden: cla.orden ?? 0,
+        opcional: cla.opcional ?? false,
+        acorde: acordePorId.get(cla.acorde_id),
+      })
+    }
+    for (const lista of Object.values(porVariante)) {
+      lista.sort((a, b) => a.posicion - b.posicion || a.desplazamiento - b.desplazamiento || a.orden - b.orden)
+    }
+    return { id: l.id, orden: l.orden, texto: l.texto, acordes: porVariante }
+  }
 
   return [...oficio_parte]
     .sort((a, b) => a.orden - b.orden)
     .map((op) => ({
       ...op,
-      lineas: (lineasPorParte.get(op.id) ?? []).sort((a, b) => a.orden - b.orden).map(armarLinea),
+      variantes: [...(variantesPorParte.get(op.id) ?? [])].sort((a, b) => a.orden - b.orden),
+      lineas: [...(lineasPorParte.get(op.id) ?? [])].sort((a, b) => a.orden - b.orden).map(armarLinea),
     }))
 }
 
@@ -36,4 +47,43 @@ function agrupar(filas, clave) {
     mapa.set(f[clave], lista)
   }
   return mapa
+}
+
+/**
+ * Convierte el JSON del importador (scripts/importar/importar.mjs) de una hora
+ * en filas de tablas, para la vista previa local antes de cargar a Supabase.
+ */
+export function filasDesdeImportacion(hora, { POSTURA = {} } = {}) {
+  const filas = { oficio_parte: [], contenido_linea: [], contenido_linea_acorde: [], acorde: [], variante_cifrado: [] }
+  const acordes = new Map()
+  let idLinea = 0
+  let idVar = 0
+  hora.partes.forEach((p, i) => {
+    const opId = i + 1
+    filas.oficio_parte.push({
+      id: opId, orden: i + 1, parte_slug: p.tipo, titulo: p.titulo, antifona: null,
+      postura: p.postura ?? POSTURA[p.tipo], rubrica: p.rubrica,
+    })
+    const ids = p.lineas.map((texto, k) => {
+      const id = ++idLinea
+      filas.contenido_linea.push({ id, oficio_parte_id: opId, orden: k + 1, texto })
+      return id
+    })
+    p.variantes.forEach((v, k) => {
+      const vid = ++idVar
+      filas.variante_cifrado.push({ id: vid, oficio_parte_id: opId, orden: k + 1, nombre: v.nombre, melodia: v.melodia, nota: v.nota })
+      for (const a of v.acordes) {
+        if (!acordes.has(a.nombre)) {
+          const fila = { id: acordes.size + 1, nombre: a.nombre }
+          acordes.set(a.nombre, fila)
+          filas.acorde.push(fila)
+        }
+        filas.contenido_linea_acorde.push({
+          contenido_linea_id: ids[a.linea], variante_id: vid, posicion: a.posicion,
+          desplazamiento: a.desplazamiento, orden: a.orden, opcional: a.opcional, acorde_id: acordes.get(a.nombre).id,
+        })
+      }
+    })
+  })
+  return filas
 }

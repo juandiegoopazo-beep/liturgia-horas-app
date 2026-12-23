@@ -1,5 +1,5 @@
 import { Link, useParams } from 'react-router-dom'
-import { HORAS } from '../data/catalogos'
+import { horasDelDia, nombreHora } from '../data/catalogos'
 import { buscarDia, buscarSemana } from '../data/api'
 import NoEncontrado from './NoEncontrado'
 
@@ -20,10 +20,10 @@ export default function Horas() {
         {dia.nombre} <span className="tenue">· Semana {semana.nombre}</span>
       </h1>
       <ul className="lista">
-        {HORAS.map((h) => (
+        {horasDelDia(dia).map((h) => (
           <li key={h.id}>
             <Link to={`/semana/${semana.id}/${dia.slug}/${h.slug}`} className="tarjeta fila">
-              <span>{h.nombre}</span>
+              <span>{nombreHora(h, dia)}</span>
               {NOTA[h.slug] && <span className="tenue chico">{NOTA[h.slug]}</span>}
             </Link>
           </li>

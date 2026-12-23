@@ -34,3 +34,12 @@ dev-dist
 # Supabase CLI
 supabase/.temp
 supabase/.branches
+
+# PDFs fuente (material del Movimiento; repo público)
+fuente_pdf/
+
+# Vista previa local del importador
+public/previa/
+
+# Python
+__pycache__/

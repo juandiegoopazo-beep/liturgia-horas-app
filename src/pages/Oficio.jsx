@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { useParams } from 'react-router-dom'
-import { POSTURA_LABEL, VERSIONES } from '../data/catalogos'
+import { POSTURA_LABEL, VERSIONES, nombreHora } from '../data/catalogos'
 import { buscarDia, buscarHora, buscarSemana, obtenerOficio } from '../data/api'
 import NoEncontrado from './NoEncontrado'
 import VisorLetra from '../components/VisorLetra'
@@ -43,7 +43,7 @@ export default function Oficio() {
     }
   }, [clave, semana, dia, hora])
 
-  if (!semana || !dia || !hora) return <NoEncontrado />
+  if (!semana || !dia || !hora || (hora.solo_dia != null && hora.solo_dia !== dia.id)) return <NoEncontrado />
 
   const cambiarVersion = (v) => {
     setVersion(v)
@@ -61,7 +61,7 @@ export default function Oficio() {
   return (
     <>
       <h1>
-        {hora.nombre} <span className="tenue">· {subtitulo}</span>
+        {nombreHora(hora, dia)} <span className="tenue">· {subtitulo}</span>
       </h1>
 
       <div className="selector-version" role="radiogroup" aria-label="Versión">
@@ -87,24 +87,12 @@ export default function Oficio() {
           {estado.oficio.esEjemplo && (
             <p className="aviso">Datos de ejemplo: el contenido real aún no está cargado.</p>
           )}
+          {estado.oficio.esPrevia && (
+            <p className="aviso">Vista previa local: contenido importado, todavía no cargado en la base.</p>
+          )}
           <ol className="partes">
             {estado.oficio.partes.map((p) => (
-              <li key={p.id} className={`parte parte-${p.parte_slug}`}>
-                <div className="parte-cabecera">
-                  <h2>{p.titulo}</h2>
-                  <span className={`postura postura-${p.postura}`}>{POSTURA_LABEL[p.postura]}</span>
-                </div>
-                {p.antifona && (
-                  <p className="antifona">
-                    <em>Ant.</em> {p.antifona}
-                  </p>
-                )}
-                <VisorLetra
-                  lineas={p.lineas}
-                  conAcordes={version === 'acordes'}
-                  onAcorde={setAcordeAbierto}
-                />
-              </li>
+              <Parte key={p.id} parte={p} conAcordes={version === 'acordes'} onAcorde={setAcordeAbierto} />
             ))}
           </ol>
         </>
@@ -112,5 +100,45 @@ export default function Oficio() {
 
       <AcordeModal acorde={acordeAbierto} onCerrar={() => setAcordeAbierto(null)} />
     </>
+  )
+}
+
+function Parte({ parte: p, conAcordes, onAcorde }) {
+  const [varianteId, setVarianteId] = useState(p.variantes[0]?.id ?? null)
+  const variante = p.variantes.find((v) => v.id === varianteId)
+  const lineas = p.lineas.map((l) => ({ ...l, acordes: conAcordes && varianteId != null ? l.acordes[varianteId] ?? [] : [] }))
+
+  return (
+    <li className={`parte parte-${p.parte_slug}`}>
+      <div className="parte-cabecera">
+        <h2>{p.titulo}</h2>
+        <span className={`postura postura-${p.postura}`}>{POSTURA_LABEL[p.postura]}</span>
+      </div>
+      {p.rubrica && <p className="rubrica">{p.rubrica}</p>}
+      {p.antifona && (
+        <p className="antifona">
+          <em>Ant.</em> {p.antifona}
+        </p>
+      )}
+      {conAcordes && p.variantes.length > 1 && (
+        <div className="variantes" role="radiogroup" aria-label="Tonalidad">
+          {p.variantes.map((v) => (
+            <button
+              key={v.id}
+              type="button"
+              role="radio"
+              aria-checked={v.id === varianteId}
+              className={v.id === varianteId ? 'activo' : ''}
+              onClick={() => setVarianteId(v.id)}
+            >
+              {v.nombre}
+            </button>
+          ))}
+        </div>
+      )}
+      {conAcordes && variante?.melodia && <p className="melodia">Melodía: {variante.melodia}</p>}
+      {conAcordes && p.variantes.length === 1 && variante && <p className="melodia">Tonalidad: {variante.nombre}</p>}
+      <VisorLetra lineas={lineas} conAcordes={conAcordes} onAcorde={onAcorde} />
+    </li>
   )
 }

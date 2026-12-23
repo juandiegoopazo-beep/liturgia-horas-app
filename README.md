@@ -37,7 +37,9 @@ Migraciones en `supabase/migrations/`:
 1. `…_esquema_inicial.sql` — tablas, vista, RLS (lectura pública).
 2. `…_catalogos.sql` — semanas, días, horas, tipos de parte y versiones.
 3. `…_permisos_lectura.sql` — `GRANT SELECT` para `anon`/`authenticated`.
-4. `…_contenido_estructurado.sql` — elimina `contenido_parte`; líneas, acordes y anotaciones (**aún no aplicada**).
+4. `…_contenido_estructurado.sql` — elimina `contenido_parte`; líneas, acordes y anotaciones.
+5. `…_variantes_y_rubricas.sql` — I Vísperas, tipos de parte (invitatorio, responsorio breve, Padre Nuestro),
+   `oficio_parte.rubrica`, `variante_cifrado` (tonalidades/cejillo) y `desplazamiento`/`opcional` en los acordes.
 
 ```
 semana_salterio (I–IV) ─┐
@@ -55,8 +57,9 @@ hora_liturgica        ──┘                  │
 - **oficio_parte_detalle** (vista): partes con postura ya resuelta.
 - **contenido_linea**: cada línea de letra en texto plano (`''` = separador de estrofa).
   Es la misma para las dos vistas: *coro* muestra solo el texto, *acordes* agrega el cifrado.
-- **contenido_linea_acorde**: acorde sobre la palabra `posicion` (índice de palabra desde 0;
-  `posicion` = cantidad de palabras → al final de la línea). `orden` para varios acordes en una palabra.
+- **variante_cifrado**: cifrados alternativos de una parte (p. ej. invocación en MiM y ReM, salmo con o sin cejillo).
+- **contenido_linea_acorde**: acorde de una variante sobre la palabra `posicion` (índice desde 0) y la sílaba
+  `desplazamiento` (caracteres desde el inicio de la palabra); `opcional` = entre paréntesis en el libro.
 - **acorde**: catálogo único (`Sol`, `Re7`…) con digitación/explicación/medios opcionales.
 - **anotacion**: notas sobre una línea (explicación, referencia bíblica, enlace).
 
@@ -76,3 +79,9 @@ npx supabase db push
 `netlify.toml` ya define build (`npm run build` → `dist`) y el redirect SPA.
 En Netlify: *Add new site → Import from Git* → elegir este repo, y agregar
 `VITE_SUPABASE_URL` y `VITE_SUPABASE_ANON_KEY` en *Environment variables*.
+
+## Contenido
+
+Cargado: **Domingo I** (I Vísperas, Laudes, Hora Intermedia, II Vísperas).
+Fuente y proceso: `contenido/` y `scripts/importar/LEEME.md`; casos para revisar en
+`contenido/semana-1/domingo-revision.md`.

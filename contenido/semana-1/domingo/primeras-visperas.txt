@@ -1,0 +1,537 @@
+# I Vísperas · Domingo · Semana I
+# Fuente: coro: PDF pp. 9–15 (+ cánticos pp. 6, 8) · acordes: PDF pp. 3–14
+# Formato: ver scripts/importar/LEEME.md
+
+== invocacion | Invocación inicial | de_pie
+rubrica: (Señal de la cruz)
+# letra revisada; origen OCR coro: p009
+V. Dios mío, ven en mi auxilio.
+R. Señor, date prisa en socorrerme.
+Gloria al Padre, y al Hijo, y al Espíritu Santo.
+Como era en el principio, ahora y siempre
+por los siglos de los siglos. Amén. (Aleluya)
+-- variante: MiM | melodia: Mi Mi Re# Do# Mi
+V. Dio[Mi]s mío, ven en mi [Do#m]auxilio.  #p003.03
+R. [Mi]Señor, date [La]prisa en soco[Mi]rrerme. Gloria al Padre, y al Hijo, y al Espírit[Do#m]u Santo.  #p003.04
+Como er[La]a en el principio, ah[Si]ora y s[Mi]iempre  #p003.05
+~
+por los siglos de los [La]siglos. A[Mi]mén. [Do#m]Ale lu [Si]u [Mi]ya  #p003.06 #v
+-- variante: ReM | melodia: Re Re Do# Si Re
+V. D[Re]ios mío, ven en mi aux[Sim]ilio.  #p003.10
+R. [Re]Señor, date [Sol]prisa en soco[Re]rrerme. Gloria al Padre, y al Hijo, y al Espírit[Sim]u Santo.  #p003.11
+Como er[Sol]a en el principio, [La]ahora y s[Re]iempre  #p003.12
+~
+por los siglos de los [Sol]siglos. Am[Re]én. [Sim]Alelu [La]u [Re]ya  #p003.13
+#! acorde sin línea debajo: «Si» en (1242,865)
+#! acorde sin línea debajo: «Mi» en (1324,866)
+
+== himno | Himno | de_pie
+rubrica: La primera estrofa está solo en partitura en ambos libros: letra transcrita de las sílabas (sus acordes están sobre el pentagrama y no se cargaron).
+# letra revisada; origen OCR coro: p010, p011
+Oh Creador de todo cuanto existe,
+Tú que guías los tiempos y sus signos:
+la semana que hoy su curso acaba
+vuelve a la eternidad de donde vino.
+~
+De luz y gloria al día lo revistes
+con el brillo del sol resplandeciente
+y apacientas en el jardín del sueño
+al hombre hacia la noche y el silencio.
+~
+Oh Dios eterno, a ti solo adoramos
+y de tu eternidad himno entonamos;
+a ti, Señor, hoy día devolvemos
+el tiempo recibido de tu mano.
+~
+A ti con todo el ser pertenecemos
+con la sangre de Cristo nos compraste;
+haz que siempre en la vida con pureza
+y amor filial podamos alabarte.
+~
+Y cuando en torno nuestro se oscurezca
+nuestra luz, nuestro guía sé tú mismo;
+que ninguna luz falsa nos engañe
+haciéndonos errar en el camino.
+~
+De ti también, Jesús, hoy suplicamos
+el perdón y la gracia a tus creyentes;
+nuestra fe y esperanza permanezcan
+en el quieto descanso de tu muerte.
+~
+Desde la Cruz tu mano nos bendiga
+y acompañe a lo largo del camino,
+y al final escuchemos tu saludo:
+“La paz sea contigo, peregrino”
+~
+Al Creador y Padre omnipotente,
+al Señor de los tiempos, Jesucristo,
+y al que en todo momento nos consuela,
+la gloria y alabanza por los siglos.
+Amén.
+-- variante: Mim
+[Mim]De luz y gloria [Lam]al día lo re[Si]vistes  #p004.01
+[Sim]con el [Mim]brillo del [Lam]sol resp[(Si)]lande[Mim]ciente  #p004.02
+y apa[Sol]cientas en [Re]el jardín del [Mim]sueño  #p004.03
+al [Do]hombre hacia la [Lam]noch[(Sim)]e y el si[Mim]lencio.  #p004.04 #v
+~
+[Mim]Oh Dios eterno, a [Lam]ti solo ado[Si]ramos  #p004.05 #v
+[Sim]y de tu e[Mim]ternida[Lam]d himno [(Si)]ento[Mim]namos;  #p004.06
+a ti, [Sol]Señor, hoy [Re]día devol[Mim]vemos  #p004.07
+el [Do]tiempo reci[Lam]bido [(Sim)]de tu ma[Mim]no.  #p004.08
+~
+[Mim]A ti con todo el ser [Lam]pertene[Si]cemos  #p004.09 #v
+[Sim]con la [Mim]sangre de [Lam]Cristo [(Si)]nos comp[Mim]raste;  #p004.10
+haz que [Sol]siempre en la [Re]vida con pu[Mim]reza  #p004.11
+y a[Do]mor filial po[Lam]damo[(Sim)]s ala-ba[Mim]rte.  #p004.12
+~
+[Sim]A- [Mim]mén.  #p004.13
+[Mim]Y cuando en torno [Lam]nuestro se oscu[Si]rezca  #p004.14
+[Sim]nuestra [Mim]luz, nuestro [Lam]guía [(Si)]sé tú [Mim]mismo;  #p004.15
+#! «Mim» cae en el espacio entre «nuestra» y «luz,»
+#! «(Si)» cae en el espacio entre «guía» y «sé»
+que ni[Sol]nguna luz f[Re]alsa nos en[Mim]gañe  #p004.16
+ha[Do]ciéndonos er[Lam]rar e[(Sim)]n el cam[Mim]ino.  #p004.17
+[Mim]De ti también, [Lam]Jesús, hoy supl[Si]icamos  #p004.18
+[Sim]el perd[Mim]ón y la g[Lam]racia a [(Si)]tus cre[Mim]yentes;  #p004.19
+nuestra [Sol]fe y espe[Re]ranza perma[Mim]nezcan  #p004.20
+en [Do]el quieto desc[Lam]anso [(Sim)]de tu [Mim]muerte.  #p004.21
+~
+[Mim]Desde la Cruz tu [Lam]mano nos ben[Si]diga  #p004.22 #v
+[Sim]y acompa[Mim]ñe a lo l[Lam]argo [(Si)]del c[Mim]amino,  #p004.23
+y al [Sol]final escuc[Re]hemos tu sa[Mim]ludo:  #p004.24
+“L[Do]a paz sea co[Lam]ntigo, [(Sim)]peregr[Mim]ino”  #p004.25
+#! «(Sim)» cae en el espacio entre «contigo,» y «peregrino”»
+~
+[Mim]Al Creador y [Lam]Padre omnipot[Si]ente,  #p004.26
+[Sim]al Se[Mim]ñor de los [Lam]tiempos[(Si)], Jesuc[Mim]risto,  #p004.27
+y al que e[Sol]n todo mom[Re]ento nos cons[Mim]uela,  #p004.28
+la [Do]gloria y ala[Lam]banza [(Sim)]por los [Mim]siglos.  #p004.29 #v
+
+== salmo | Salmo 140, 1-9 · Oración ante el peligro | sentado
+rubrica: El humo del incienso subió a la presencia de Dios, de mano del ángel, en representación de las oraciones de los santos. (Ap 8, 4)
+# letra revisada; origen OCR coro: p011, p012
+Ant. Suba mi oración, Señor, * como incienso en tu presencia.
+~
+Señor, te estoy llamando, ven de prisa,
+escucha mi voz cuándo te llamo.
+Suba mi oración como incienso en tu presencia,
+el alzar de mis manos, como ofrenda de la tarde
+~
+Coloca, Señor, una guardia en mi boca,
+un centinela a la puerta de mis labios;
+no dejes inclinarse mi corazón a la maldad,
+a cometer crímenes y delitos;
+~
+1 ni que con los hombres malvados,
+4 participe en banquetes.
+~
+1 Que el justo me golpee, que el bueno me reprenda,
+2 pero que el ungiento del impío no perfume mi cabeza;
+4 yo opondré mi oración a su malicia.
+~
+Sus jefes cayeron despeñados,
+aunque escucharon mis palabras amables;
+como una piedra de molino, rota por tierra,
+están esparcidos nuestros huesos a la boca de la tumba.
+~
+Señor, mis ojos están vueltos a ti,
+en ti me refugio, no me dejes indefenso;
+guárdame del lazo que me han tendido,
+de la trampa de los malhechores.
+~
+# doxología completada desde acordes (el coro dice «Gloria al Padre...»)
+Gloria al Padre y al Hijo
+y al Espíritu Santo.
+Como era en el principio, ahora y siempre,
+Por los siglos de los siglos. Amén.
+~
+Ant. Suba mi oración, Señor, * como incienso en tu presencia.
+-- variante: Fam (sin cejillo)
+Ant. [Fam]Suba mi oración, Se[Dom]ñor, * [Fam]como incienso [(Dom)]en tu pre[Fam]sencia.  #p005.03
+~
+Salmo 140, 1-9 ORACIÓN ANTE EL PELIGRO El humo del incienso subió a la presencia de Dios, de mano del  #p005.04
+ángel, en representación de las oraciones de los santos. (Ap 8, 4)  #p005.05
+[Fam]Señor, te estoy llamando, ven de [Dom]prisa,  #p005.06
+[Fam]escucha mi voz cuándo te [Dom]llamo.  #p005.07
+Suba mi oración como incienso en tu pres[Fam]encia,  #p005.08
+el alzar de mis manos, como ofrenda de la [Sib]tarde  #p005.09
+~
+[Fam]Coloca, Señor, una guardia en mi [Dom]boca,  #p005.10
+[Fam]un centinela a la puerta de mis [Dom]labios;  #p005.11
+no dejes inclinarse mi corazón a la mal[Fam]dad,  #p005.12
+a cometer crímenes y del[Sib]itos;  #p005.13
+~
+1 [Fam]ni que con los hombres malv[Dom]ados,  #p005.14
+4 [Fam]participe en banq[Sib]uetes.  #p005.15
+~
+1 [Fam]Que el justo me golpee, que el bueno me repren[Dom]da,  #p005.16
+#! «Fam» cae en el espacio entre «1» y «Que»
+2 [Fam]pero que el ungiento del impío no perfume mi [Dom]cabeza;  #p005.17
+4 [Fam]yo opondré mi oración a su [Sib]malicia.  #p005.18
+#! «Fam» cae en el espacio entre «4» y «yo»
+[Fam]Sus jefes cayeron despe[Dom]ñados,  #p005.19
+[Fam]aunque escucharon mis palabras amab[Dom]les;  #p005.20
+como una piedra de molino, rota por t[Fam]ierra,  #p005.21
+están esparcidos nuestros huesos a la boca de la [Sib]tumba.  #p005.22
+~
+[Fam]Señor, mis ojos están vueltos a [Dom]ti,  #p005.23 #v
+[Fam]en ti me refugio, no me dejes indef[Dom]enso;  #p005.24
+guárdame del lazo que me han tend[Fam]ido,  #p005.25
+de la trampa de los malhec[Sib]hores.  #p005.26
+~
+[Fam]Gloria al Padre y al [Dom]Hijo  #p005.27
+[Fam]y al Espíritu [Dom]Santo.  #p005.28
+Como era en el principio, ahora y [Fam]siempre,  #p005.29
+Por los siglos de los siglos. A[Sib]mén.  #p005.30
+-- variante: Mim (con cejillo I)
+Ant. [Mim]Suba mi oración, Señ[Re]or, * [Do]como incienso en [(Re)]tu pres[Mim]encia.  #p006.02
+~
+Salmo 140, 1-9 ORACIÓN ANTE EL PELIGRO El humo del incienso subió a la presencia de Dios, de mano del  #p006.03
+ángel, en representación de las oraciones de los santos. (Ap 8, 4)  #p006.04
+[Mim]Señor, te estoy llamando, ven de [Sim]prisa,  #p006.05
+[Mim]escucha mi voz cuándo te [Sim]llamo.  #p006.06
+Suba mi oración como incienso en tu pre[Mim]sencia,  #p006.07
+el alzar de mis manos, como ofrenda de la [La]tarde  #p006.08
+~
+[Mim]Coloca, Señor, una guardia en mi [Sim]boca,  #p006.09
+[Mim]un centinela a la puerta de mis [Sim]labios;  #p006.10
+no dejes inclinarse mi corazón a la mal[Mim]dad,  #p006.11
+a cometer crímenes y del[La]itos;  #p006.12
+~
+1 [Mim]ni que con los hombres mal[Sim]vados,  #p006.13
+4 [Mim]participe en banq[La]uetes.  #p006.14
+~
+1 [Mim]Que el justo me golpee, que el bueno me r[Sim]eprenda,  #p006.15
+2 [Mim]pero que el ungiento del impío no perfume mi c[Sim]abeza;  #p006.16
+4 [Mim]yo opondré mi oración a su mal[La]icia.  #p006.17
+[Mim]Sus jefes cayeron despe[Sim]ñados,  #p006.18
+[Mim]aunque escucharon mis palabras a[Sim]mables;  #p006.19
+como una piedra de molino, rota por [Mim]tierra,  #p006.20
+están esparcidos nuestros huesos a la boca de la [La]tumba.  #p006.21
+[Mim]Señor, mis ojos están vueltos a [Sim]ti,  #p006.22 #v
+[Mim]en ti me refugio, no me dejes inde[Sim]fenso;  #p006.23
+guárdame del lazo que me han ten[Mim]dido,  #p006.24
+de la trampa de los malhec[La]hores.  #p006.25
+~
+[Mim]Gloria al Padre y al [Sim]Hijo  #p006.26
+[Mim]y al Espíritu [Sim]Santo.  #p006.27
+Como era en el principio, ahora y [Mim]siempre,  #p006.28
+Por los siglos de los siglos. A[La]mén.  #p006.29
+
+== salmo | Salmo 141 · Oración del hombre abandonado: tú eres mi refugio | sentado
+rubrica: Todo lo que describe el salmo se realizó en el Señor durante su pasión. (S. Hilario)
+# letra revisada; origen OCR coro: p012, p013
+Ant. Tú eres mi refugio y mi heredad, Señor, * en el país de la vida.
+~
+1 A voz en grito clamo al Señor,
+2 a voz en grito suplico al Señor;
++ desahogo ante él mis afanes, +
+3 expongo ante él mi angustia,
+4 mientras me va faltando el aliento.
+~
+1 Pero tú conoces mis senderos,
+2 y que en el camino por donde avanzo
+4 me han escondido una trampa.
+~
+Me vuelvo a la derecha y miro:
+nadie me hace caso;
+no tengo adónde huir,
+nadie mira por mi vida.
+~
+1 A ti grito, Señor;
+2 te digo: “Tú eres mi refugio
+4 y mi heredad en el país de la vida”.
+~
+Atiende a mis clamores,
+que estoy agotado;
+líbrame de mis perseguidores,
+que son más fuertes que yo.
+~
+Sácame de la prisión,
+y daré gracias a tu nombre
+me rodearán los justos
+cuando me devuelvas tu favor.
+~
+# doxología completada desde acordes (el coro dice «Gloria al Padre...»)
+Gloria al Padre y al Hijo
+y al Espíritu Santo.
+Como era en el principio, ahora y siempre,
+por los siglos de los siglos. Amén.
+~
+Ant. Tú eres mi refugio y mi heredad, Señor, * en el país de la vida.
+-- variante: Fam (sin cejillo)
+Ant. [Fam]Tu eres mi refugio y mi heredad, Se[Dom]ñor, * [Fam]en el paí[(Dom)]s de la [Fam]vida  #p007.02
+~
+Salmo 141, ORACIÓN DEL HOMBRE ABANDONADO: TÚ ERES MI REFUGIO  #p007.03
+Todo lo que describe el salmo se realizó en el Señor durante su pasión. (S. Hilario)  #p007.04
+1 [Fam]A voz en grito clamo al Se[Dom]ñor,  #p007.05
+2 [Fam]a voz en grito suplico al S[Dom]eñor;  #p007.06 #v
+#! «Fam» cae en el espacio entre «2» y «avoz»
+[(Dom)]+ desahogo ante él mis afanes, +  #p007.07
+3 expongo ante él mi an[Fam]gustia,  #p007.08
+4 mientras me va faltando el a[Sib]liento.  #p007.09
+~
+1 [Fam]Pero tú conoces mis send[Dom]eros,  #p007.10
+2 [Fam]y que en el camino por donde a[Dom]vanzo  #p007.11
+[Fam]4 me han escondido una [Sib]trampa.  #p007.12
+~
+[Fam]Me vuelvo a la derecha y [Dom]miro:  #p007.13
+[Fam]nadie me hace c[Dom]aso;  #p007.14
+no tengo adónde [Fam]huir,  #p007.15
+nadie mira por mi [Sib]vida.  #p007.16
+[Fam]1 A ti grito, [Dom]Señor;  #p007.17 #v
+[Fam]2 te digo: “Tú eres mi [Dom]refugio  #p007.18
+[Fam]4 y mi heredad en el país de la [Sib]vida”.  #p007.19
+~
+[Fam]Atiende a mis cla[Dom]mores,  #p007.20
+[Fam]que estoy agot[Dom]ado;  #p007.21
+líbrame de mis perseguido[Fam]res,  #p007.22
+que son más fuertes que y[Sib]o.  #p007.23
+~
+[Fam]Sácame de la prisi[Dom]ón,  #p007.24
+[Fam]y daré gracias a tu [Dom]nombre  #p007.25
+me rodearán los [Fam]justos  #p007.26
+cuando me devuelvas tu [Sib]favor.  #p007.27
+~
+[Fam]Gloria al Padre y al [Dom]Hijo  #p007.28
+[Fam]y al Espíritu [Dom]Santo.  #p007.29
+Como era en el principio, ahora y [Fam]siempre,  #p007.30 #v
+por los siglos de los siglos. A[Sib]mén  #p007.31
+~
+Ant. [Fam]Tu eres mi refugio y mi heredad, Se[Dom]ñor, * [Fam]en el paí[(Dom)]s de la [Fam]vida.  #p007.32
+-- variante: Mim (con cejillo I)
+Ant. [Mim]Tú eres mi refugio y mi heredad, Señ[Re]or, * [Do]en el país [(Re)]de la [Mim]vida.  #p008.02 #v
+~
+Todo lo que describe el salmo se realizó en el Señor durante su pasión. (S. Hilario)  #p008.03
+1 [Mim]A voz en grito clamo al Se[Sim]ñor,  #p008.04
+2 [Mim]a voz en grito suplico al S[Sim]eñor;  #p008.05
+#! «Mim» cae en el espacio entre «2» y «a»
+[(Sim)]+ desahogo ante él mis afanes, +  #p008.06
+3 expongo ante él mi [Mim]angustia,  #p008.07
+4 mientras me va faltando e[La]l aliento.  #p008.08
+~
+1 [Mim]Pero tú conoces mis send[Sim]eros,  #p008.09
+#! «Mim» cae en el espacio entre «1» y «Pero»
+2 [Mim]y que en el camino por donde a[Sim]vanzo  #p008.10
+4[Mim] me han escondido una [La]trampa.  #p008.11
+~
+[Mim]Me vuelvo a la derecha y [Sim]miro:  #p008.12
+[Mim]nadie me hace c[Sim]aso;  #p008.13
+no tengo adónde [Mim]huir,  #p008.14
+nadie mira por mi [La]vida.  #p008.15
+~
+1 [Mim]A ti grito, Se[Sim]ñor;  #p008.16 #v
+2 [Mim]te digo: “Tú eres mi re[Sim]fugio  #p008.17
+4 [Mim]y mi heredad en el país de la [La]vida”.  #p008.18 #v
+[Mim]Atiende a mis cla[Sim]mores,  #p008.19
+[Mim]que estoy agota[Sim]do;  #p008.20
+líbrame de mis perseguid[Mim]ores,  #p008.21 #v
+que son más fuertes que [La]yo.  #p008.22
+~
+[Mim]Sácame de la prisió[Sim]n,  #p008.23
+[Mim]y daré gracias a tu [Sim]nombre  #p008.24
+me rodearán los [Mim]justos  #p008.25
+cuando me devuelvas tu [La]favor.  #p008.26 #v
+~
+[Mim]Gloria al Padre y al [Sim]Hijo  #p008.27
+[Mim]y al Espíritu [Sim]Santo.  #p008.28
+Como era en el principio, ahora y [Mim]siempre,  #p008.29
+por los siglos de los siglos. A[La]mén.  #p008.30
+~
+Ant. [Mim]Tú eres mi refugio y mi heredad, Se[Re]ñor, [Do]* en el país [(Re)]de la [Mim]vida.  #p008.31 #v
+
+== salmo | Cántico Flp 2, 6-11 · Cristo, siervo de Dios, en su misterio pascual | sentado
+rubrica:
+# letra revisada; origen OCR coro: p013
+Ant. El Señor Jesús se rebajó; * por eso Dios lo levantó sobre todo por los siglos de los siglos.
+~
+Cristo, a pesar de su condición divina,
+no hizo alarde de su categoría de Dios;
+al contrario, se anonadó a sí mismo,
+y tomó la condición de esclavo
+pasando por uno de tantos.
+~
+1 Y así, actuando como un hombre cualquiera,
+2 se rebajó hasta someterse incluso a la muerte
+3 y una muerte de cruz.
+~
+1 Por eso Dios lo levantó sobre todo
+2 y le concedió el Nombre sobre todo nombre”;
+3 de modo que al nombre de Jesús toda rodilla se doble
+4 en el cielo, en la tierra, en el abismo
++ y toda lengua proclame: +
+5 Jesucristo es Señor, para gloria de Dios Padre.
+~
+# doxología completada desde acordes (el coro dice «Gloria al Padre...»)
+1 Gloria al Padre y al Hijo y al Espíritu Santo,
+2 como era en el principio ahora y siempre,
+3 por los siglos de los siglos. Amén.
+~
+Ant. El Señor Jesús se rebajó; * por eso Dios lo levantó sobre todo por los siglos de los siglos.
+-- variante: La
+Ant. [La]El Señor Jesús se reba[Re]jó; * [Sim]por eso Dios lo levantó sobre todo por los siglos de los [Mi]siglos.  #p009.01
+~
+Cántico Flp 2, 6-11 CRISTO, SIERVO DE DIOS, EN SU MISTERIO PASCUAL  #p009.02
+[La]Cristo, a pesar de su condición div[Mi]ina,  #p009.03
+[Do#m]no hizo alarde de su categoría de [Fa#m]Dios;  #p009.04
+[Re]al contrario, se anonadó a sí m[Mi]ismo,  #p009.05
+[La]y tomó la condición de es[Re]clavo  #p009.06
+[Sim]pasando por uno de t[Mi]antos.  #p009.07
+~
+1 [La]Y así, actuando como un hombre cual[Mi]quiera,  #p009.08
+2 [Do#m]se rebajó hasta someterse incluso a l[Fa#m]a muerte  #p009.09
+3 [Re]y una muerte de [Mi]cruz.  #p009.10
+1 [La]Por eso Dios lo levantó sobre [Mi]todo  #p009.11
+2 [Do#m]y le concedió el “Nombre-sobre-todo[Fa#m]-  #p009.12
+nombre”;  #p009.13
+3 [Re]de modo que al nombre de Jesús toda rodilla se [Mi]doble  #p009.14
+4 [La]en el cielo, en la tierra, en el a[Re]bismo  #p009.15 #v
++ [Sim]y toda lengua proclame: +  #p009.16
+5 Jesucristo es Señor, para gloria de Dio[Mi]s Padre.  #p009.17 #v
+~
+1 [La]Gloria al Padre y al Hijo y al Espíri[Mi]tu Santo,  #p009.18
+2 [Do#m]como era en el principio ahora y [Fa#m]siempre,  #p009.19
+3 [Re]por los siglos de los siglos. A[Mi]mén.  #p009.20
+Ant. [La]El Señor Jesús se reba[Re]jó; * [Sim]por eso Dios lo levantó sobre todo por los siglos de los [Mi]siglos.  #p009.21
+
+== lectura | Lectura breve · Rm 11, 33-36 | sentado
+rubrica: De la carta de san Pablo a los Romanos 11, 33-36
+# letra revisada; origen OCR coro: p014
+¡Qué abismo de riqueza es la sabiduría y ciencia de Dios! ¡Qué insoldables son sus juicios y qué irrastreables sus caminos! ¿Quién ha conocido jamás la mente del Señor? ¿Quién ha sido su consejero? ¿Quién le ha dado primero, para que él le devuelva? Él es origen, camino y término de todo. A él la gloria por los siglos. Amén.
+
+== responsorio-breve | Responsorio breve | sentado
+rubrica: (Sentados; de pie y con inclinación para el Gloria)
+# letra revisada; origen OCR coro: p014
+V. Cuántas son / tus obras, Señor.
+R. Cuántas son / tus obras, Señor.
+V. Y todas las hiciste con sabiduría.
+R. tus obras, Señor.
+V. Gloria al Padre, y al Hijo, / y al Espíritu Santo.
+R. Cuántas son / tus obras, Señor.
+-- variante: Sol (más alto)
+V. [Do]Cuántas [Re]son tus [Do]obras, Se[Sol]ñor.  #p010.03
+R. [Do]Cuántas [Re]son tu[Do]s obras, Se[Sol]ñor.  #p010.04
+V. [Mim]Y todas las hiciste con [Do]sabidu[Re]ría  #p010.05
+R. tus [Do]obras, Se[Sol]ñor.  #p010.06
+V. [Do]Gloria al Padre y al [Re]Hijo, y al [Do]Espíritu [Sol]Santo  #p010.07
+#! «Do» cae en el espacio entre «al» y «Espíritu»
+R. [Do]Cuántas [Re]son tus [Do]obras, Se[Sol]ñor.  #p010.08
+-- variante: Fa (más bajo)
+V. [Sib]Cuántas [Do]son tu[Sib]s obras, Señ[Fa]or.  #p010.13
+R. [Sib]Cuántas [Do]son tus [Sib]obras, Se[Fa]ñor.  #p010.14
+V. [Rem]Y todas las hiciste con [Sib]sabidur[Do]ía  #p010.15
+R. tu[Sib]s obras, Señ[Fa]or.  #p010.16
+V. [Sib]Gloria al Padre y al [Do]Hijo, y al [Sib]Espíritu [Fa]Santo.  #p010.17
+R. [Sib]Cuántas [Do]son tus [Sib]obras, Se[Fa]ñor.  #p010.18
+
+== cantico-evangelico | Cántico evangélico · Magníficat (Lc 1, 46-55) | de_pie
+rubrica: (De pie, vueltos hacia el altar; señal de la cruz al comenzar). La antífona se toma del domingo correspondiente; en caso de no contar con ella, se sugiere la de aquí (solo en partitura: letra transcrita).
+# letra revisada; origen OCR coro: p008, p014
+Ant. Donde están dos o tres reunidos en mi nombre, allí estoy yo en medio de ellos. Aleluya.
+~
+Proclama mi alma la grandeza del Señor,
+se alegra mi espíritu en Dios mi salvador;
+porque ha mirado la humillación de su esclava.
+~
+1 Desde ahora me felicitarán todas las generaciones
+3 porque el Poderoso ha hecho obras grandes por mí:
+Su nombre es santo
+y su misericordia llega a sus fieles
+de generación en generación.
+~
+Él hace proezas con su brazo:
+dispersa a los soberbios de corazón,
+derriba del trono a los poderosos
+~
+enaltece a los humildes,
+a los hambrientos los colma de bienes
+y a los ricos los despide vacíos.
+~
+1 Auxilia a Israel su siervo,
+3 acordándose de su misericordia
+1 -como lo había prometido a nuestros padres-
+3 en favor de Abraham y su descendencia por siempre.
+~
+# doxología completada desde acordes (el coro dice «Gloria al Padre...»)
+Gloria al Padre y al Hijo, y al Espíritu Santo,
+Como era en el principio, ahora y siempre,
+por los siglos de los siglos. Amén.
+~
+Ant. Donde están dos o tres reunidos en mi nombre, allí estoy yo en medio de ellos. Aleluya.
+-- variante: Mim
+[Mim]Proclama mi alma la grandeza del Señor,  #p011.07
+[Do]se alegra mi espíritu en Dios mi salva[Sol]dor;  #p011.08
+[Re]porque ha mirado la humillación de su es[Mim]clava.  #p011.09
+~
+[Mim]Desde ahora me felicitarán todas las genera[Sim]ciones  #p011.10
+[Re]porque el Poderoso ha hecho obras grandes po[Mim]r mí:  #p011.11
+~
+[Mim]Su nombre es santo  #p011.12
+[Do]y su misericordia llega a sus f[Sol]ieles  #p011.13
+[Re]de generación en generac[Mim]ión.  #p011.14
+~
+[Mim]El hace proezas con su brazo:  #p011.15
+[Do]dispersa a los soberbios de cora[Sol]zón,  #p011.16
+[Re]derriba del trono a los poder[Mim]osos  #p011.17
+[Mim]enaltece a los humildes,  #p011.18
+[Do]a los hambrientos los colma de [Sol]bienes  #p011.19
+[Re]y a los ricos los despide va[Mim]cíos.  #p011.20
+~
+[Mim]Auxilia a Israel su sie[Sim]rvo,  #p011.21 #v
+[Re]acordándose de su miseric[Mim]ordia  #p011.22
+[Mim]-como lo había prometido a nuestros pa[Sim]dres-  #p011.23
+[Re]en favor de Abraham y su descendencia por s[Mim]iempre.  #p011.24
+~
+[Mim]Gloria al Padre y al Hijo, y al Espíritu Santo,  #p011.25
+[Do]Como era en el principio, ahora y [Sol]siempre,  #p011.26
+[Re]por los siglos de los siglos. A[Mim]mén.  #p011.27
+
+== preces | Preces | de_pie
+rubrica:
+# letra revisada; origen OCR coro: p014, p015
+Glorifiquemos a Dios, Padre, Hijo y Espíritu Santo, y supliquémosle diciendo:
+Escucha a tu pueblo, Señor.
+~
+Padre todopoderoso, haz que abunde en la tierra la justicia
+—y que tu pueblo se alegre en la paz.
+~
+Que todos los pueblos entren a formar parte en tu reino
+—y que el pueblo judío sea salvado.
+~
+Que los esposos cumplan tu voluntad, vivan en concordia
+—y que sean siempre fieles en su mutuo amor.
+~
+Recompensa, Señor, a nuestros bienhechores
+—y concédeles la vida eterna.
+~
+Por el Papa N., por nuestro obispo N. y sus intenciones. (Si no hay otra petición por ellos)
+~
+Bendice y santifica al Movimiento Manquehue, a los monasterios de la Congregación Benedictina Inglesa y a todos los que en el mundo sirven según la Regla de san Benito.
+~
+(Se pueden añadir algunas intenciones libres.)
+~
+Acoge con amor a los que han muerto víctimas del odio, la violencia y la guerra
+—y dales un descanso eterno.
+~
+Movidos por el Espíritu Santo, dirijamos al Padre la oración que Cristo nos enseñó:
+
+== padre-nuestro | Padre Nuestro | de_pie
+rubrica: Solo en partitura en ambos libros: letra transcrita de las sílabas. En el libro de acordes hay dos versiones (MIM y REM) cuyos acordes están sobre el pentagrama y no se cargaron.
+# letra revisada; origen OCR coro: p015
+Padre nuestro que estás en el cielo, santificado sea tu nombre, venga a nosotros tu reino,
+hágase tu voluntad en la tierra como en el cielo. Danos hoy nuestro pan de cada día,
+perdona nuestras ofensas, como también nosotros perdonamos a los que nos ofenden;
+no nos dejes caer en la tentación, y líbranos del mal.
+
+== oracion-final | Oración final | de_pie
+rubrica: La oración conclusiva se toma del domingo correspondiente. En caso de no contar con ella, se sugiere la siguiente. «Oremos» y «Amén» se cantan (solo en partitura).
+# letra revisada; origen OCR coro: p015
+Oremos.
+Señor Dios, que unes en un mismo sentir los corazones de los que te aman, impulsa a tu pueblo a amar lo que pides y a desear lo que prometes, para que, en medio de la inestabilidad de las cosas humanas, estén firmemente anclados nuestros corazones en el deseo de la verdadera felicidad. Por Cristo nuestro Señor.
+Amén.
+~
+V. Bendigamos al Señor.
+R. Demos gracias a Dios.
+~
+V. El Señor está con nosotros.
+R. Y con nuestros hermanos ausentes.

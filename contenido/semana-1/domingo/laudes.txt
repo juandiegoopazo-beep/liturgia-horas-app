@@ -1,0 +1,644 @@
+# Laudes · Domingo · Semana I
+# Fuente: coro: PDF pp. 16–23 (+ cánticos pp. 3, 5) · acordes: PDF pp. 15–28
+# Formato: ver scripts/importar/LEEME.md
+
+== invocacion | Invocación inicial · Señor, abre mis labios | de_pie
+rubrica: (Señal de la cruz sobre los labios)
+# letra revisada; origen OCR coro: p016
+V. Señor, abre mis labios
+R. Y mi boca proclamará tu alabanza.
+-- variante: MiM | melodia: Mi Mi Re# Do# Mi
+V. [Mi]Señor, abre mis [Do#m]labios  #p015.02
+R. Y mi [Mi]boca proclamar[La]á tu alab[Mi]anza.  #p015.03
+-- variante: ReM | melodia: Re Re Do# Si Re
+V. Se[Re]ñor, abre mis [Sim]labios  #p015.05
+R. Y mi [Re]boca proclam[Sol]ará tu ala[Re]banza.  #p015.06
+
+== invitatorio | Invitatorio · Salmo 94 | de_pie
+rubrica:
+# letra revisada; origen OCR coro: p016, p017
+Ant. Venid, aclamemos al Señor, * demos vítores a la Roca que nos salva. Aleluya.
+~
+Venid, aclamemos al Señor,
+demos vítores a la Roca que nos salva;
+entremos a su presencia dándole gracias,
+aclamándolo con cantos.
+~
+Porque el Señor es un Dios grande,
+soberano de todos los dioses:
+tiene en su mano las simas de la tierra,
+son suyas las cumbres de los montes.
+~
+1 Suyo es el mar, porque él lo hizo,
+4 la tierra firme que modelaron sus manos.
+~
+Venid, postrémonos por tierra,
+bendiciendo al Señor, creador nuestro.
+Porque él es nuestro Dios.
+y nosotros su pueblo, el rebaño que él guía.
+~
+1 Ojalá escuchéis hoy su voz:
+2 "No endurezcáis el corazón como en Meribá,
+4 como el día de Masá en el desierto:
+~
+1 cuando vuestros padres me pusieron a prueba,
+4 y dudaron de mí, aunque habían visto mis obras.
+~
+1 Durante cuarenta años
+4 aquella generación me repugnó, y dije:
+~
+'Es un pueblo de corazón extraviado,
+que no reconoce mi camino;
+por eso he jurado en mi cólera
+que no entrarán en mi descanso' ".
+~
+# doxología completada desde acordes (el coro dice «Gloria al Padre...»)
+Gloria al Padre y al Hijo,
+y al Espíritu Santo.
+Como era en el principio ahora y siempre,
+por los siglos de los siglos. Amén.
+~
+Ant. Venid, aclamemos al Señor, * demos vítores a la Roca que nos salva. Aleluya.
+-- variante: Do
+Ant. Venid, aclamemos al Señor, * demos vítores a la Roca que nos salva. Aleluya.  #p015.09
+[Do]Venid, aclamemos al Señ[Lam]or,  #p016.01
+[Do]demos vítores a la [Re]Roca que nos [Sol]salva;  #p016.02
+[Mim]entremos a su presencia dándole graci[Fa]as,  #p016.03
+[Do]aclamándolo con c[Sol]antos.  #p016.04
+~
+[Do]Porque el Señor es un Dios [Lam]grande,  #p016.05
+[Do]soberano de tod[Re]os los [Sol]dioses:  #p016.06
+[Mim]tiene en su mano las simas de la [Fa]tierra,  #p016.07
+[Do]son suyas las cumbres de los m[Sol]ontes.  #p016.08
+~
+1 [Do]Suyo es el mar, porque él lo [Lam]hizo,  #p016.09
+4 [Do]la tierra firme que modelaron sus m[Sol]anos.  #p016.10
+~
+[Do]Venid, postrémonos por [Lam]tierra,  #p016.11
+[Do]bendiciendo al Señor, cre[Re]ador n[Sol]uestro.  #p016.12
+[Mim]Porque él es nuestro [Fa]Dios.  #p016.13
+[Do]y nosotros su pueblo, el rebaño que él [Sol]guía.  #p016.14
+1 [Do]Ojalá escuchéis hoy su [Lam]voz:  #p016.15
+2 [Do]"No endurezcáis el corazón como en [Re]Meri[Sol]bá,  #p016.16
+4 [Do]como el día de Masá en el desi[Sol]erto:  #p016.17
+~
+1 [Do]cuando vuestros padres me pusieron a p[Lam]rueba,  #p016.18
+4 [Do]y dudaron de mí, aunque habían visto mis [Sol]obras.  #p016.19 #v
+~
+1 [Do]Durante cuarenta [Lam]años  #p016.20
+4 [Do]aquella generación me repugnó, y [Sol]dije:  #p016.21
+~
+[Do]'Es un pueblo de corazón extra[Lam]viado,  #p016.22 #v
+[Do]que no reconoce [Re]mi cam[Sol]ino;  #p016.23
+[Mim]por eso he jurado en mi [Fa]cólera  #p016.24
+[Do]que no entrarán en mi des[Sol]canso' ".  #p016.25 #v
+~
+[Do]Gloria al Padre y al [Lam]Hijo,  #p016.26
+[Do]y al Espír[Re]itu [Sol]Santo.  #p016.27
+[Mim]Como era en el principio ahora y s[Fa]iempre,  #p016.28
+[Do]por los siglos de los siglos. A[Sol]mén.  #p016.29
+~
+Ant. Venid, aclamemos al Señor, * demos vítores a la Roca que nos salva. Aleluya.  #p016.30
+
+== invocacion | Invocación inicial · Dios mío, ven en mi auxilio | de_pie
+rubrica: (Señal de la cruz)
+# letra revisada; origen OCR coro: p017
+V. Dios mío, ven en mi auxilio.
+R. Señor, date prisa en socorrerme.
+Gloria al Padre, y al Hijo, y al Espíritu Santo.
+Como era en el principio, ahora y siempre
+por los siglos de los siglos. Amén. (Aleluya)
+-- variante: MiM | melodia: Mi Mi Re# Do# Mi
+V. D[Mi]ios mío, ven en mi au[Do#m]xilio.  #p017.02
+~
+R. Señ[Mi]or, date pr[La]isa en soco[Mi]rrerme.  #p017.03
+Gloria al Padre, y al Hijo, y al Espíritu [Do#m]Santo.  #p017.16 #v
+Como [La]era en el principio, a[Si]hora y s[Mi]iempre  #p017.04 #v
+~
+por los siglos de los [La]siglos. Am[Mi]én. Al[Do#m]e lu [Si]u [Mi]ya  #p017.05 #v
+-- variante: ReM | melodia: Re Re Do# Si Re
+V. D[Re]ios mío, ven en mi aux[Sim]ilio.  #p017.09
+~
+R. Señ[Re]or, date [Sol]prisa en soco[Re]rrerme.  #p017.10
+Gloria al Padre, y al Hijo, y al Espíritu [Sim]Santo.  #p017.17 #v
+Como [Sol]era en el principio, a[La]hora y s[Re]iempre  #p017.11
+~
+por los siglos de los [Sol]siglos. Am[Re]én. Al[Sim]e lu [La]u [Re]ya  #p017.12 #v
+#! «La» cae en el espacio entre «inicio de línea» y «u»
+
+== himno | Himno | de_pie
+rubrica: La primera estrofa está solo en partitura en ambos libros: letra transcrita de las sílabas (sus acordes están sobre el pentagrama y no se cargaron).
+# letra revisada; origen OCR coro: p017, p018
+Ya la aurora del día resplandece,
+la luz santa del día del Señor,
+consagrado, Jesús, por el misterio
+de la gloria de tu Resurrección.
+~
+Resucita, Señor, junto contigo
+nuestras almas para la eterna vida
+de la muerte segunda liberados
+nuestros cuerpos también para ti vivan.
+~
+Cuando vengas en gloria sobre nubes,
+a tu encuentro salgamos, Jesucristo,
+y reinemos de todo pueblo y lengua
+vencedores, contigo por los siglos.
+~
+Nuestro cuerpo mortal se transfigure,
+contemplando la gloria de tu rostro,
+y veamos en él a Dios el Padre,
+pues tú eres su resplandor glorioso.
+~
+Sea nuestro cantar en este día,
+una sola alabanza de tu Nombre,
+y vivamos con paz y acción de gracias
+por tu inmensa bondad hacia los hombres.
+~
+Hoy nos llamas, Jesús, hacia tu mesa,
+para darnos el Pan de tu Palabra,
+y formados por ella como hermanos,
+admitirnos al signo de tu Alianza.
+~
+A ti damos la gloria, Jesucristo,
+que de entre los muertos resurgiste,
+a tu Padre y al Espíritu Santo,
+por los siglos y siglos infinitos.
+Amén.
+-- variante: Sol
+Resu[Sol]cita, Se[Do]ñor, junto con[Re]tigo  #p018.01
+nuestras a[Mim]lmas para [Lam]la eterna vid[Re]a  #p018.02
+#! «Lam» cae en el espacio entre «para» y «la»
+de la [Sol]muerte se[Do]gunda libe[Re]rados  #p018.03
+nuestros [Do]cuerpos tamb[Lam]ién para ti vi[Re]van.  #p018.04
+~
+Cuando [Sol]vengas en [Do]gloria sobre [Re]nubes,  #p018.05
+a tu [Mim]encuentro [Lam]salgamos, Jesucr[Re]isto,  #p018.06
+y re[Sol]inemos de [Do]todo pueblo y [Re]lengua  #p018.07
+venced[Do]ores, cont[Lam]igo por los [Re]siglos..  #p018.08
+~
+Nuestro [Sol]cuerpo mort[Do]al se transfi[Re]gure,  #p018.09
+contemp[Mim]lando la g[Lam]loria de tu r[Re]ostro,  #p018.10
+y vea[Sol]mos en [Do]él a Dios el [Re]Padre,  #p018.11 #v
+pues tú [Do]eres su [Lam]resplandor glorio[Re]so.  #p018.12
+~
+16  #p018.13
+Sea nu[Sol]estro cant[Do]ar en este [Re]día,  #p018.14
+una so[Mim]la ala[Lam]banza de tu Nomb[Re]re,  #p018.15
+y v[Sol]ivamos con [Do]paz y acción de g[Re]racias  #p018.16
+por tu [Do]inmensa [Lam]bondad hacia los hombr[Re]es.  #p018.17
+~
+Hoy nos [Sol]llamas, Jes[Do]ús, hacia tu m[Re]esa,  #p018.18
+para d[Mim]arnos el [Lam]Pan de tu Palab[Re]ra,  #p018.19
+y fo[Sol]rmados por [Do]ella como herm[Re]anos,  #p018.20
+admi[Do]tirnos al [Lam]signo de tu Alian[Re]za.  #p018.21
+~
+A ti [Sol]damos la [Do]gloria, Jesucr[Re]isto,  #p018.22
+que de [Mim]entre los [Lam]muertos resurgis[Re]te,  #p018.23
+a tu [Sol]Padre y al [Do]Espíritu [Re]Santo,  #p018.24
+por los [Do]siglos y [Lam]siglos infinit[Re]os.  #p018.25
+[Sol]A aa- [Do]mé -[Sol]én.  #p018.26
+#! acorde sin línea debajo: «Sol» en (658,1694)
+#! acorde sin línea debajo: «Sol» en (1884,1694)
+#! acorde sin línea debajo: «Sol» en (1992,2264)
+#! acorde sin línea debajo: «Sol» en (795,2294)
+#! acorde sin línea debajo: «Sol» en (1832,2834)
+#! acorde sin línea debajo: «Sol» en (807,2894)
+
+== salmo | Salmo 62, 2-9 · El alma sedienta de Dios | sentado
+rubrica: Madruga por Dios todo el que rechaza las obras de las tinieblas.
+# letra revisada; origen OCR coro: p018, p019
+Ant. Por ti madrugo, Dios mío, * para contemplar tu fuerza y tu gloria. Aleluya. (No en Cuaresma)
+~
+¡Oh Dios!, tú eres mi Dios, por ti madrugo,
+mi alma está sedienta de ti;
+mi carne tiene ansia de ti,
+como tierra reseca, agostada, sin agua.
+~
+¡Cómo te contemplaba en el santuario
+viendo tu fuerza y tu gloria!
+Tu gracia vale más que la vida,
+te alabarán mis labios.
+~
+Toda mi vida te bendeciré
+y alzaré las manos invocándote.
+Me saciaré de manjares exquisitos,
+y mis labios te alabarán jubilosos.
+~
+En el lecho me acuerdo de ti
+y velando medito en ti,
+porque fuiste mi auxilio,
+y a la sombra de tus alas canto con júbilo;
+~
+1 mi alma está unida a ti
+4 y tu diestra me sostiene.
+~
+Gloria al Padre y al Hijo,
+Y al Espíritu Santo.
+Como era en el principio, ahora y siempre.
+Por los siglos de los siglos. Amén.
+~
+Ant. Por ti madrugo, Dios mío, * para contemplar tu fuerza y tu gloria. Aleluya.
+-- variante: Do
+Ant. [Do]Por ti madrugo, Dios [Sol]mío, * [Rem]para contemplar tu fuerza y tu gl[Sol]oria. [Fa]Alel[Sol]uya. (No en Cuaresma)  #p019.02
+SALMO 62, 2-9 EL ALMA SEDIENTA DE DIOS  #p019.03
+Madruga por Dios todo el que rechaza las obras de las tinieblas.  #p019.04
+[Do]¡Oh Dios!, tú eres mi Dios, por ti madrugo,  #p019.05
+[Lam]mi alma está sedienta d[Sol]e ti;  #p019.06
+[Mim]mi carne tiene ansia d[Fa]e ti,  #p019.07
+[Rem]como tierra reseca, agostada, sin a[Sol]gua.  #p019.08
+~
+[Do]¡Cómo te contemplaba en el santuario  #p019.09
+[Lam]viendo tu fuerza y tu [Sol]gloria!  #p019.10
+[Mim]Tu gracia vale más que la [Fa]vida,  #p019.11
+[Rem]te alabarán mis [Sol]labios.  #p019.12
+~
+[Do]Toda mi vida te bendeciré  #p019.13
+[Lam]y alzaré las manos invo[Sol]cándote.  #p019.14
+[Mim]Me saciaré de manjares exquis[Fa]itos,  #p019.15 #v
+[Rem]y mis labios te alabarán jub[Sol]ilosos.  #p019.16
+[Do]En el lecho me acuerdo de ti  #p019.17
+[Lam]y velando medito en [Sol]ti,  #p019.18
+[Mim]porque fuiste mi au[Fa]xilio,  #p019.19
+[Rem]y a la sombra de tus alas canto con [Sol]júbilo;  #p019.20
+~
+1 [Do]mi alma está unida a ti  #p019.21 #v
+4 [Rem]y tu diestra me sos[Sol]tiene.  #p019.22
+~
+[Do]Gloria al Padre y al Hijo,  #p019.23
+[Lam]Y al Espíritu [Sol]Santo.  #p019.24
+[Mim]Como era en el principio, ahora y [Fa]siempre.  #p019.25
+[Rem]Por los siglos de los siglos. A[Sol]mén.  #p019.26
+Ant. [Do]Por ti madrugo, Dios [Sol]mío, * [Rem]para contemplar tu fuerza y tu glo[Sol]ria. [Fa]Alelu[Sol]ya.  #p019.27
+
+== salmo | Cántico Dn 3, 57-88. 56 · Toda la creación alabe al Señor | sentado
+rubrica: Alabad al Señor, sus siervos todos. (Ap 19, 5)
+# letra revisada; origen OCR coro: p019, p020, p021
+Ant. En medio de las llamas, los tres jóvenes, unánimes, cantaban: * “Bendito sea el Señor.” Aleluya.
+~
+Creaturas todas del Señor, bendecid al Señor,
+ensalzadlo con himnos por los siglos.
+~
+Ángeles del Señor, bendecid al Señor;
+cielos, bendecid al Señor.
+~
+Aguas del espacio, bendecid al Señor;
+ejércitos del Señor, bendecid al Señor.
+~
+Sol y luna, bendecid al Señor;
+astros del cielo, bendecid al Señor.
+~
+Lluvia y rocío, bendecid al Señor;
+vientos todos, bendecid al Señor.
+~
+Fuego y calor, bendecid al Señor;
+fríos y heladas, bendecid al Señor.
+~
+Rocíos y nevadas, bendecid al Señor;
+témpanos y hielos, bendecid al Señor.
+~
+Hijos de los hombres, bendecid al Señor;
+bendiga Israel al Señor.
+~
+Sacerdotes del Señor, bendecid al Señor;
+siervos del Señor, bendecid al Señor.
+~
+Almas y espíritus justos, bendecid al Señor;
+santos y humildes de corazón, bendecid al Señor.
+~
+Ananías, Azarías y Misael, bendecid al Señor,
+ensalzadlo con himnos por los siglos.
+~
+Bendigamos al Padre, al Hijo y al Espíritu Santo,
+ensalcémoslo con himnos por los siglos.
+~
+Bendito el Señor en la bóveda del cielo,
+alabado y glorioso y ensalzado por los siglos.
+~
+Escarchas y nieves, bendecid al Señor;
+noche y día, bendecid al Señor.
+~
+Luz y tinieblas, bendecid al Señor;
+rayos y nubes, bendecid al Señor.
+~
+Bendiga la tierra al Señor,
+ensálcelo con himnos por los siglos.
+~
+Montes y cumbres, bendecid al Señor;
+cuanto germina en la tierra, bendiga al Señor.
+~
+Manantiales, bendecid al Señor;
+mares y ríos, bendecid al Señor.
+~
+Cetáceos y peces, bendecid al Señor;
+aves del cielo, bendecid al Señor.
+~
+Fieras y ganados, bendecid al Señor,
+ensalzadlo con himnos por los siglos.
+~
+Ant. En medio de las llamas, los tres jóvenes, unánimes, cantaban: * “Bendito sea el Señor.” Aleluya.
+-- variante: Rem
+Ant. [Rem]En medio de las llamas, los tres jóvenes, unánimes, cantaban: * “B[Lam]endito sea el Señ[Rem]or.” [Lam]Ale [Rem]luya.  #p020.02 #v
+Alabad al Señor, sus siervos todos. ( Ap 17, 5)  #p020.04
+~
+[Rem]Creaturas todas del Señor, bend[Lam]ecid al Se[Rem]ñor,  #p020.05
+ensalzadlo con himnos por los sig[Sol]los.  #p020.06
+~
+[Rem]Ángeles del Señor, bende[Lam]cid al Se[Rem]ñor;  #p020.07
+cielos, bendecid al Se[Sol]ñor.  #p020.08
+~
+[Rem]Aguas del espacio, bende[Lam]cid al S[Rem]eñor;  #p020.09
+ejércitos del Señor, bendecid al Se[Sol]ñor.  #p020.10
+~
+[Rem]Sol y luna, bendec[Lam]id al Señ[Rem]or;  #p020.11
+astros del cielo, bendecid al Se[Sol]ñor.  #p020.12
+~
+[Rem]Lluvia y rocío, bende[Lam]cid al Se[Rem]ñor;  #p020.13
+vientos todos, bendecid al S[Sol]eñor.  #p020.14 #v
+~
+[Rem]Fuego y calor, bendec[Lam]id al Se[Rem]ñor;  #p020.15
+fríos y heladas, bendecid al S[Sol]eñor.  #p020.16
+~
+[Rem]Rocíos y nevadas, bendec[Lam]id al Se[Rem]ñor;  #p020.17
+témpanos y hielos, bendecid al Señ[Sol]or.  #p020.18
+~
+18  #p020.19
+[Rem]Escarchas y nieves, bende[Lam]cid al Se[Rem]ñor;  #p020.20
+noche y día, bendecid al Se[Sol]ñor.  #p020.21
+~
+[Rem]Luz y tinieblas, bende[Lam]cid al Se[Rem]ñor;  #p020.22
+rayos y nubes, bendecid al Se[Sol]ñor.  #p020.23
+~
+[Rem]Bendiga la t[Lam]ierra al Se[Rem]ñor,  #p020.24
+ensálcelo con himnos por los si[Sol]glos.  #p020.25
+~
+[Rem]Montes y cumbres, bende[Lam]cid al Se[Rem]ñor;  #p020.26
+cuanto germina en la tierra, bendiga al Se[Sol]ñor.  #p020.27
+~
+[Rem]Manantiales, bende[Lam]cid al Se[Rem]ñor;  #p020.28
+mares y ríos, bendecid al Se[Sol]ñor.  #p020.29
+~
+[Rem]Cetáceos y peces, bende[Lam]cid al Se[Rem]ñor;  #p020.30 #v
+aves del cielo, bendecid al Se[Sol]ñor.  #p020.31
+~
+[Rem]Fieras y ganados, bende[Lam]cid al Se[Rem]ñor,  #p020.32
+ensalzadlo con himnos por los s[Sol]iglos.  #p020.33
+Domingo | Laudes  #p021.00
+[Rem]Hijos de los hombres, bendec[Lam]id al Se[Rem]ñor;  #p021.01
+bendiga Israel al Se[Sol]ñor.  #p021.02
+~
+[Rem]Sacerdotes del Señor, bende[Lam]cid al Se[Rem]ñor;  #p021.03
+siervos del Señor, bendecid al Se[Sol]ñor.  #p021.04
+~
+[Rem]Almas y espíritus justos, bende[Lam]cid al Se[Rem]ñor;  #p021.05
+santos y humildes de corazón, bendecid [Sol]al Señor.  #p021.06 #v
+~
+[Rem]Ananías, Azarías y Misael, bendec[Lam]id al Se[Rem]ñor,  #p021.07
+ensalzadlo con himnos por los [Sol]siglos.  #p021.08 #v
+~
+[Rem]Bendigamos al Padre, al Hijo y al Esp[Lam]íritu [Rem]Santo,  #p021.09
+ensalcémoslo con himnos por los s[Sol]iglos.  #p021.10
+~
+[Rem]Bendito el Señor en la [Lam]bóveda del [Rem]cielo,  #p021.11
+alabado y glorioso y ensalzado por los [Sol]siglos.  #p021.12
+Ant. [Rem]En medio de las llamas, los tres jóvenes, unánimes, cantaban: * “[Lam]Bendito sea el S[Rem]eñor.” [Lam]Ale-l[Rem]uya.  #p021.13 #v
+
+== salmo | Salmo 149 · Alegría de los santos | sentado
+rubrica: Los hijos de la Iglesia, nuevo pueblo de Dios, se alegran en su Rey, Cristo, el Señor. (Hesiquio)
+# letra revisada; origen OCR coro: p021
+Ant. Que el pueblo de Dios * se alegre por su Rey. Aleluya.
+~
+Cantad al Señor un cántico nuevo,
+resuene su alabanza en la asamblea de los fieles;
+que se alegre Israel por su Creador,
+los hijos de Sion por su Rey.
+~
+Alabad su nombre con danzas,
+cantadle con tambores y cítaras;
+porque el Señor ama a su pueblo
+y adorna con la victoria a los humildes.
+~
+Que los fieles festejen su gloria
+y canten jubilosos en filas:
+con vítores a Dios en la boca
+y espadas de dos filos en las manos:
+~
+para tomar venganza de los pueblos
+y aplicar el castigo a las naciones,
+sujetando a los reyes con argollas,
+a los nobles con esposas de hierro.
+~
+1 Ejecutar la sentencia dictada
+4 es un honor para todos sus fieles.
+~
+# doxología completada desde acordes (el coro dice «Gloria al Padre...»)
+Gloria al Padre, y al Hijo
+y al Espíritu Santo.
+Como era en el principio, ahora y siempre.
+Por los siglos de los siglos. Amén.
+~
+Ant. Que el pueblo de Dios * se alegre por su Rey. Aleluya.
+-- variante: Dom (sin cejillo)
+Ant. [Dom]Que el pueblo de Dios * [Solm]se alegre por su [Dom]Rey. [Solm]Ale l[Dom]uya.  #p022.02
+SALMO 149 ALEGRÍA DE LOS SANTOS  #p022.03
+Los hijos de la Iglesia, nuevo pueblo de Dios, se alegran en su Rey, Cristo, el Señor. (Hesiguio)  #p022.04
+[Dom]Cantad al Señor un cá[(Sib)]ntico [Dom]nuevo,  #p022.05
+[Solm]resuene su alabanza en la asamblea [Fa]de lo[Solm]s fieles;  #p022.06
+[Dom]que se alegre Israel por su Crea[Fam]dor,  #p022.07
+[Dom]los hijos de Sion [Sib]por su [Dom]Rey.  #p022.08
+~
+[Dom]Alabad su nom[(Sib)]bre con [Dom]danzas,  #p022.09
+[Solm]cantadle con tambo[Fa]res y [Solm]cítaras;  #p022.10
+[Dom]porque el Señor ama a su [Fam]pueblo  #p022.11
+[Dom]y adorna con la victoria a [Sib]los hu[Dom]mildes.  #p022.12 #v
+~
+[Dom]Que los fieles fest[(Sib)]ejen su [Dom]gloria  #p022.13
+[Solm]y canten jubilo[Fa]sos en [Solm]filas:  #p022.14
+[Dom]con vítores a Dios en la [Fam]boca  #p022.15
+[Dom]y espadas de dos filos [Sib]en las [Dom]manos:  #p022.16
+[Dom]para tomar venganz[(Sib)]a de los [Dom]pueblos  #p022.17
+[Solm]y aplicar el castigo a [Fa]las na[Solm]ciones,  #p022.18
+[Dom]sujetando a los reyes con ar[Fam]gollas,  #p022.19
+[Dom]a los nobles con espo[Sib]sas de [Dom]hierro.  #p022.20
+~
+1 [Dom]Ejecutar la sente[(Sib)]ncia di[Dom]ctada  #p022.21
+4 [Dom]es un honor para to[Sib]dos sus [Dom]fieles.  #p022.22
+~
+[Dom]Gloria al Pa[(Sib)]dre, y a[Dom]l Hijo  #p022.23
+[Solm]y al Esp[Fa]íritu [Solm]Santo.  #p022.24
+[Dom]Como era en el principio, ahora y [Fam]siempre.  #p022.25
+[Dom]Por los siglos de los si[Sib]glos. [Dom]Amén.  #p022.26
+Ant. [Dom]Que el pueblo de Dios * [Solm]se alegre por su [Dom]Rey. [Solm]Ale l[Dom]uya.  #p022.27
+-- variante: Sim (con cejillo I)
+Ant. Q[Sim]ue el pueblo de Dios * s[Fa#m]e alegre por [Sim]su Rey[Fa#m]. A[(Mim)]le luya[Sim].  #p023.02
+Salmo 149 ALEGRÍA DE LOS SANTOS  #p023.03
+Los hijos de la Iglesia, nuevo pueblo de Dios, se alegran en su rey, Cristo, el Señor. (Hesiquio)  #p023.04
+[Sim]Cantad al Señor un cánt[(La)]ico n[Sim]uevo,  #p023.05
+[Fa#m]resuene su alabanza en la asamblea [Mi]de los [Fa#m]fieles;  #p023.06
+[Sim]que se alegre Israel por su Crea[Mim]dor,  #p023.07
+[Sim]los hijos de Sión [La]por su [Sim]Rey.  #p023.08
+~
+[Sim]Alabad su nom[(La)]bre con d[Sim]anzas,  #p023.09
+[Fa#m]cantadle con tambo[Mi]res y [Fa#m]cítaras;  #p023.10
+[Sim]porque el Señor ama a su pu[Mim]eblo  #p023.11
+[Sim]y adorna con la victoria a [La]los hu[Sim]mildes  #p023.12
+~
+[Sim]Que los fieles feste[La]jen su g[Sim]loria  #p023.13
+[Fam]y canten jubilos[Mi]os en [Fa#m]filas:  #p023.14
+[Sim]con vítores a Dios en la [Mim]boca  #p023.15
+[Sim]y espadas de dos filos [La]en las [Sim]manos:  #p023.16
+[Sim]para tomar venganza de [La]los pue[Sim]blos  #p023.17
+[Fa#m]y aplicar el castigo a las [Mi]nacio[Fa#m]nes,  #p023.18
+[Sim]sujetando a los reyes con argo[Mim]llas,  #p023.19
+[Sim]a los nobles con espos[La]as de [Sim]hierro.  #p023.20
+~
+1 [Sim]Ejecutar la senten[La]cia di[Sim]ctada  #p023.21
+4 [Sim]es un honor para to[La]dos sus [Sim]fieles.  #p023.22
+~
+[Sim]Gloria al Padre, [La]y al H[Sim]ijo  #p023.23
+[Fa#m]y al Espír[Mi]itu Sa[Fa#m]nto.  #p023.24
+[Sim]Como era en el principio, ahora y siem[Mim]pre.  #p023.25
+[Sim]Por los siglos de los sig[La]los. A[Sim]mén.  #p023.26
+Ant. [Sim]Que el pueblo de Dios * [Fa#m]se alegre por su [Sim]Rey. [Fa#m]Ale [Sim]luya.  #p023.27
+#! «Fa#m» cae en el espacio entre «Rey.» y «Ale»
+
+== lectura | Lectura breve · Ap 7, 10. 12 | sentado
+rubrica: Del libro de la Apocalipsis 7, 10.12
+# letra revisada; origen OCR coro: p022
+¡La salvación es de nuestro Dios, que está sentado en el trono, y del Cordero! La bendición, y la gloria, y la sabiduría, y la acción de gracias, y el honor, el poder, y la fuerza, son de nuestro Dios por los siglos de los siglos. Amén.
+
+== responsorio-breve | Responsorio breve | sentado
+rubrica: (Sentados; de pie y con inclinación para el Gloria)
+# letra revisada; origen OCR coro: p022
+V. Cristo, Hijo de Dios vivo, / ten piedad de nosotros.
+R. Cristo, Hijo de Dios vivo, / ten piedad de nosotros.
+V. Tú que estás sentado a la derecha del Padre.
+R. ten piedad de nosotros.
+V. Gloria al Padre, y al Hijo, / y al Espíritu Santo.
+R. Cristo, Hijo de Dios vivo, / ten piedad de nosotros.
+-- variante: Fa
+V. [Fa]Cristo, Hijo de Dios [Rem]vivo, [Fa]ten pieda[(Sib)]d de nos[Do]otros.  #p024.06
+~
+R. [Fa]Cristo, Hijo de Dios [Rem]vivo, [Fa]ten pieda[(Sib)]d de no[Do]sotros.  #p024.07
+~
+V. [Fa]Tú que estás sen[Sib]tado a la der[Do]echa del [Fa]Padre.  #p024.08 #v
+~
+R. [Fa]ten pieda[(Sib)]d de nosotr[Do]os.  #p024.09
+~
+V. [Fa]Gloria al Padre y al [Rem]Hijo, [Fa]y al Esp[(Sib)]íritu [Do]Santo.  #p024.10
+~
+R. [Fa]Cristo, Hijo de Dios [Rem]vivo, [Fa]ten pieda[(Sib)]d de no[Do]sotros.  #p024.11
+
+== cantico-evangelico | Cántico evangélico · Benedictus (Lc 1, 68-79) | de_pie
+rubrica: (De pie, vueltos hacia el altar; señal de la cruz al comenzar). La antífona se toma del domingo de la semana del año correspondiente; en caso de no contar con ella, se sugiere la de aquí (solo en partitura: letra transcrita).
+# letra revisada; origen OCR coro: p005, p022
+Ant. Señor, ¿a quién vamos a acudir? Tú tienes palabras de vida eterna. Aleluya.
+~
+Bendito sea el Señor, Dios de Israel,
+porque ha visitado y redimido a su pueblo,
+suscitándonos una fuerza de salvación
+en la casa de David, su siervo,
+según lo había predicho desde antiguo
+por boca de sus santos profetas.
+~
+1 Es la salvación que nos libra de nuestros enemigos
+2 y de la mano de todos los que nos odian;
+1 ha realizado así la misericordia que tuvo
+con nuestros padres, +
+recordando su santa alianza
+2 y el juramento que juró a nuestro padre Abraham.
+~
+Para concedernos que, libres de temor,
+arrancados de la mano de los enemigos,
+le sirvamos con santidad y justicia,
+en su presencia, todos nuestros días.
+~
+1 Y a ti, niño, te llamarán profeta del Altísimo, +
+porque irás delante del Señor
+2 a preparar sus caminos,
+1 anunciando a su pueblo la salvación,
+2 el perdón de sus pecados.
+~
+Por la entrañable misericordia de nuestro Dios,
+nos visitará el sol que nace de lo alto,
+para iluminar a los que viven en tiniebla
+y en sombra de muerte,
+para guiar nuestros pasos
+por el camino de la paz.
+~
+# doxología completada desde acordes (el coro dice «Gloria al Padre...»)
+Gloria al Padre, y al Hijo,
+y al Espíritu Santo.
+Como era en el principio ahora y siempre,
+por los siglos de los siglos. Amén.
+~
+Ant. Señor, ¿a quién vamos a acudir? Tú tienes palabras de vida eterna. Aleluya.
+-- variante: Sol
+[Sol]Bendito sea el Señor, Dios de_ls[Mim]rael,  #p025.01
+porque ha visitado y r[Do]edimido a su [Sol]pueblo,  #p025.02
+suscitándonos una fuerza de salva[Mim]ción  #p025.03
+[Do]en la casa de David, su sierv[Sol]o,  #p025.04
+[Sol]según lo había predicho desde anti[Mim]guo  #p025.05
+[Do]por boca de sus santos profe[Sol]tas.  #p025.06
+~
+1 [Sol]Es la salvación que nos libra de nuestros e[Mim]nemigos  #p025.07 #v
+2 [Do]y de la mano de todos los que nos od[Sol]ian;  #p025.08
+1 [Sol]ha realizado así la misericordia que tuvo  #p025.09
+con nuestros padres, +  #p025.10
+recordando su santa [Mim]alianza  #p025.11
+2 y [Do]el juramento que juró a nuestro padre Abra[Sol]ham.  #p025.12
+~
+[Sol]Para concedernos que, libres de te[Mim]mor,  #p025.13
+[Do]arrancados de la mano de los enemi[Sol]gos,  #p025.14
+[Sol]le sirvamos con santidad y just[Mim]icia,  #p025.15
+[Do]en su presencia, todos nuestros [Sol]días.  #p025.16
+~
+23  #p025.17
+Domingo | Laudes  #p025.18
+~
+1 [Sol]Y a ti, niño, te llamarán profeta del Altísimo, +  #p025.19 #v
+porque irás delante del Se[Mim]ñor  #p025.20
+2 [Do]a preparar sus cami[Sol]nos,  #p025.21
+1 [Sol]anunciando a su pueblo la salva[Mim]ción,  #p025.22
+2 [Do]el perdón de sus peca[Sol]dos.  #p025.23
+~
+[Sol]Por la entrañable misericordia de nuestr[Mim]o Dios,  #p025.24
+[Do]nos visitará el sol que nace de lo [Sol]alto,  #p025.25
+[Sol]para iluminar a los que viven en tini[Mim]ebla  #p025.26
+[Do]y en sombra de muert[Sol]e,  #p025.27
+[Sol]para guiar nuestros p[Mim]asos  #p025.28
+[Do]por el camino de la [Sol]paz.  #p025.29
+~
+[Sol]Gloria al Padre, y al [Mim]Hijo,  #p025.30
+[Do]y al Espíritu San[Sol]to.  #p025.31
+[Sol]Como era en el principio ahora y sie[Mim]mpre,  #p025.32
+[Do]por los siglos de los siglos. A[Sol]mén.  #p025.33
+
+== preces | Preces · Kyrie eleison | de_pie
+rubrica: Kyrie y respuesta a las preces: solo en partitura en el libro de coro (letra transcrita).
+# letra revisada; origen OCR coro: p022
+Kyrie eleison.
+Christe eleison.
+Kyrie eleison.
+~
+Respuesta a las preces: Por tu victoria, sálvanos, Señor.
+
+== padre-nuestro | Padre Nuestro | de_pie
+rubrica: Solo en partitura en ambos libros: letra transcrita de las sílabas. En el libro de acordes hay dos versiones (MIM y REM) cuyos acordes están sobre el pentagrama y no se cargaron.
+# letra revisada; origen OCR coro: p023
+Padre nuestro que estás en el cielo, santificado sea tu nombre, venga a nosotros tu reino,
+hágase tu voluntad en la tierra como en el cielo. Danos hoy nuestro pan de cada día,
+perdona nuestras ofensas, como también nosotros perdonamos a los que nos ofenden;
+no nos dejes caer en la tentación, y líbranos del mal.
+
+== oracion-final | Oración final | de_pie
+rubrica: La oración conclusiva se toma del domingo correspondiente. En caso de no contar con ella, se sugiere la siguiente. «Oremos» y «Amén» se cantan (solo en partitura).
+# letra revisada; origen OCR coro: p023
+Oremos.
+Señor Dios, que unes en un mismo sentir los corazones de los que te aman, impulsa a tu pueblo a amar lo que pides y a desear lo que prometes, para que, en medio de la inestabilidad de las cosas humanas, estén firmemente anclados nuestros corazones en el deseo de la verdadera felicidad. Por Cristo nuestro Señor.
+Amén.
+~
+V. Bendigamos al Señor.
+R. Demos gracias a Dios.
+~
+V. El Señor está con nosotros.
+R. Y con nuestros hermanos ausentes.
