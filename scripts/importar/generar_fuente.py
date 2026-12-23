@@ -3,7 +3,7 @@ Genera el primer borrador de los archivos de contenido a partir del mapa y
 de los borradores OCR. Después esos archivos se corrigen a mano.
 
 Uso:
-  python -I scripts/importar/generar_fuente.py <borrador_coro.txt> <borrador_acordes.txt> <carpeta_salida>
+  python -I scripts/importar/generar_fuente.py <borrador_coro.txt> <borrador_acordes.txt> <carpeta_salida> --mapa semana1_lunes
 
 NO sobrescribe archivos existentes (para no perder correcciones manuales),
 salvo con --forzar.
@@ -13,8 +13,14 @@ import os
 import re
 import sys
 
+import importlib
+
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "mapas"))
-from semana1_domingo import HORAS  # noqa: E402
+
+
+def cargar_mapa():
+    nombre = sys.argv[sys.argv.index("--mapa") + 1] if "--mapa" in sys.argv else "semana1_domingo"
+    return importlib.import_module(nombre).HORAS
 
 
 def leer_borrador(ruta):
@@ -65,6 +71,7 @@ def formatear(sel):
 
 
 def main():
+    HORAS = cargar_mapa()
     coro, acordes = leer_borrador(sys.argv[1]), leer_borrador(sys.argv[2])
     salida = sys.argv[3]
     forzar = "--forzar" in sys.argv

@@ -1,0 +1,653 @@
+# Laudes · Lunes · Semana I
+# Fuente: coro: PDF pp. 37–43 (+ cánticos pp. 3, 5) · acordes: PDF pp. 52–65
+# Formato: ver scripts/importar/LEEME.md
+
+== invocacion | Invocación inicial · Señor, abre mis labios | de_pie
+rubrica: (Señal de la cruz sobre los labios)
+# letra revisada; origen OCR coro: p037
+V. Señor, abre mis labios
+R. Y mi boca proclamará tu alabanza.
+-- variante: MiM | melodia: Mi Mi Re# Do# Mi
+V. [Mi]Señor, abre mis [Do#m]labios  #p052.02
+R. Y mi [Mi]boca proclamar[La]á tu alab[Mi]anza.  #p052.03
+-- variante: ReM | melodia: Re Re Do# Si Re
+V. Se[Re]ñor, abre mis [Sim]labios  #p052.05
+R. Y mi [Re]boca proclam[Sol]ará tu al[Re]abanza.  #p052.06 #v
+
+== invitatorio | Invitatorio · Salmo 94 | de_pie
+rubrica: El coro no trae la doxología aquí; se agrega la del libro de acordes (mismo criterio que en los demás salmos).
+# letra revisada; origen OCR coro: p037, p038
+Ant. Entremos a la presencia del Señor * dándole gracias.
+~
+Venid, aclamemos al Señor,
+demos vítores a la Roca que nos salva;
+entremos a su presencia dándole gracias,
+aclamándolo con cantos.
+~
+Porque el Señor es un Dios grande,
+soberano de todos los dioses:
+tiene en su mano las simas de la tierra,
+son suyas las cumbres de los montes.
+~
+1 Suyo es el mar, porque él lo hizo,
+4 la tierra firme que modelaron sus manos.
+Venid, postrémonos por tierra,
+bendiciendo al Señor, creador nuestro.
+Porque él es nuestro Dios.
+y nosotros su pueblo, el rebaño que él guía.
+1 Ojalá escuchéis hoy su voz:
+2 "No endurezcáis el corazón como en Meribá,
+4 como el día de Masá en el desierto:
+1 cuando vuestros padres me pusieron a prueba,
+4 y dudaron de mí, aunque habían visto mis obras.
+1 Durante cuarenta años
+4 aquella generación me repugnó, y dije:
+'Es un pueblo de corazón extraviado,
+que no reconoce mi camino;
+por eso he jurado en mi cólera
+que no entrarán en mi descanso' ".
+~
+Gloria al Padre y al Hijo,
+y al Espíritu Santo.
+Como era en el principio ahora y siempre,
+por los siglos de los siglos. Amén.
+~
+Ant. Entremos a la presencia del Señor * dándole gracias.
+-- variante: Do
+Ant. Entremos a la presencia del Señor * dándole gracias.  #p052.08
+[Do]Venid, aclamemos al Se[Lam]ñor,  #p053.00
+[Do]demos vítores a la [Re]Roca que nos s[Sol]alva;  #p053.01
+[Mim]entremos a su presencia dándole g[Fa]racias,  #p053.02
+[Do]aclamándolo con c[Sol]antos.  #p053.03
+~
+[Do]Porque el Señor es un Dios [Lam]grande,  #p053.04
+[Do]soberano de tod[Re]os los [Sol]dioses:  #p053.05
+[Mim]tiene en su mano las simas de la t[Fa]ierra,  #p053.06
+[Do]son suyas las cumbres de los m[Sol]ontes.  #p053.07
+~
+1 [Do]Suyo es el mar, porque él lo [Lam]hizo,  #p053.08
+4 [Lam]la tierra firme que modelaron su[Sol]s manos.  #p053.09
+~
+[Do]Venid, postrémonos por [Lam]tierra,  #p053.10
+[Do]bendiciendo al Señor, cre[Re]ador n[Sol]uestro.  #p053.11
+[Mim]Porque él es nuestro [Fa]Dios.  #p053.12
+[Do]y nosotros su pueblo, el rebaño que él [Sol]guía.  #p053.13
+~
+Ant. E[Do]ntremos a la presencia del S[Sol]eñor * [Rem]dándole [Sol]gracias.  #p053.14 #v
+[Do]Ojalá escuchéis hoy su [Lam]voz:  #p053.21
+[Do]"No endurezcáis el corazón como en [Re]Mer[Sol]ibá,  #p053.22
+[Do]como el día de Masá en el des[Sol]ierto:  #p053.23
+~
+[Do]cuando vuestros padres me pusieron a [Lam]prueba,  #p053.24
+[Do]y dudaron de mí, aunque habían visto mi[Sol]s obras.  #p053.25 #v
+~
+[Do]Durante cuarenta a[Lam]ños  #p053.26
+[Do]aquella generación me repugnó, [Sol]y dije:  #p053.27
+~
+[Do]'Es un pueblo de corazón extra[Lam]viado,  #p053.28 #v
+[Do]que no reconoce [Re]mi ca[Sol]mino;  #p053.29
+[Mim]por eso he jurado en mi [Fa]cólera  #p053.30
+[Do]que no entrarán en mi des[Sol]canso' ".  #p053.31 #v
+~
+[Do]Gloria al Padre y al [Lam]Hijo,  #p053.32
+[Do]y al Espí[Re]ritu [Sol]Santo.  #p053.33
+[Mim]Como era en el principio ahora y s[Fa]iempre,  #p053.34
+[Do]por los siglos de los siglos. [Sol]Amén.  #p053.35
+
+== invocacion | Invocación inicial · Dios mío, ven en mi auxilio | de_pie
+rubrica: Si no es la primera oración del día. (Señal de la cruz)
+# letra revisada; origen OCR coro: p038
+V. Dios mío, ven en mi auxilio.
+R. Señor, date prisa en socorrerme.
+Gloria al Padre, y al Hijo, y al Espíritu Santo.
+Como era en el principio, ahora y siempre
+por los siglos de los siglos. Amén. (Aleluya)
+-- variante: MiM | melodia: Mi Mi Re# Do# Mi
+V. D[Mi]ios mío, ven en mi au[Do#m]xilio.  #p053.19
+R. Señ[Mi]or, date pr[La]isa en socorr[Mi]erme.  #p053.20
+Gloria al Padre, y al Hijo, y al Espíritu [Do#m]Santo.  #p053.36
+Como [La]era en el principio, a[Si]hora y s[Mi]iempre  #p053.37
+por los siglos de los [La]siglos. Am[Mi]én. Al[Do#m]e lu  #p053.38
+[Si]u [Mi]ya  #p053.39
+-- variante: ReM | melodia: Re Re Do# Si Re
+V. D[Re]ios mío, ven en mi aux[Sim]ilio.  #p054.02
+~
+R. Señ[Re]or, date [Sol]prisa en socor[Re]rerme.  #p054.03
+Como [Sol]era en el principio, a[La]hora y s[Re]iempre  #p054.04
+por los siglos de los [Sol]siglos. Am[Re]én. Al[Sim]e lu  #p054.05
+[La]u [Re]ya  #p054.06
+#! «La» cae en el espacio entre «inicio de línea» y «u»
+Gloria al Padre, y al Hijo, y al Espíritu [Sim]Santo.  #p054.18
+
+== himno | Himno | de_pie
+rubrica: La primera estrofa está solo en partitura en ambos libros: letra transcrita de las sílabas (sus acordes están sobre el pentagrama y no se cargaron).
+# letra revisada; origen OCR coro: p038, p039
+En el nombre del Padre, del Hijo y del Espíritu,
+salimos de la noche y estrenamos la aurora;
+saludamos el gozo de la luz que nos llega
+resucitada y resucitadora.
+~
+Tu mano acerca el fuego a la tierra sombría
+y el rostro de las cosas se alegra en tu presencia;
+silabeas el alba igual que una palabra;
+Tú pronuncias el mar como sentencia.
+~
+Regresa desde el sueño el hombre a su memoria,
+acude a su trabajo, madruga a sus dolores;
+le confías la tierra y a la tarde la encuentras
+rica de pan y amarga de sudores.
+~
+Y Tú te regocijas, oh Dios, y Tú prolongas
+en sus pequeñas manos tus manos poderosas;
+y estáis de cuerpo entero los dos así creando,
+los dos así velando por las cosas.
+~
+Bendita la mañana que trae la noticia
+de tu presencia joven, en gloria y poderío,
+la serena certeza con que el día proclama
+que el sepulcro de Cristo está vacío. Amén
+-- variante: Rem (cejillo I sugerido)
+Tu man[Rem]o acerca el fuego [Solm]a la tierra som[Lam]brí[Rem]-a  #p054.08
+y e[Rem]l rostro de las cosas se a[Lam]legra en tu pre[Rem]sencia;  #p054.09
+silabeas el [Sib]alba igual que una pa[Do]labra;  #p054.10
+Tú pronuncia[Sib]s el mar co[Do]mo sen[Rem]tencia.  #p054.11
+~
+Reg[Rem]resa desde el sueño el [Solm]hombre a su me[Lam]mo-r[Rem]ia  #p054.12
+[Rem]acude a su trabajo, mad[Lam]ruga a sus dol[Rem]ores;  #p054.13
+le confías la [Sib]tierra y a la tarde la encu[Do]entras  #p054.14
+rica de [Sib]pan y amar[Do]ga de sud[Rem]ores.  #p054.15
+[Rem]Y Tú te regocijas, oh [Solm]Dios, y Tú pro[Lam]lon-[Rem]gas  #p054.20
+en [Rem]sus pequeñas manos tus [Lam]manos poder[Rem]osas;  #p054.21
+y estáis de cuerpo en[Sib]tero los dos así cr[Do]eando,  #p054.22
+los dos a[Sib]sí velando [Do]por las [Rem]cosas.  #p054.23
+~
+[Rem]Bendita la mañana que [Solm]trae la [Lam]noti-c[Rem]ia  #p054.24
+[Rem]de tu presencia joven, en gl[Lam]oria y poder[Rem]ío,  #p054.25
+la serena cer[Sib]teza con que el día pro[Do]clama  #p054.26
+que el sepul[Sib]cro de Cristo es[Do]tá vac[Rem]ío. [Lam]A -m[Rem]én  #p054.27
+
+== salmo | Salmo 5 | sentado
+rubrica:
+# letra revisada; origen OCR coro: p039, p040
+Ant. A ti te suplico, Señor; * por la mañana escucharás mi voz.
+~
+Señor, escucha mis palabras,
+atiende a mis gemidos,
+haz caso de mis gritos de auxilio,
+Rey mío y Dios mío.
+~
+A ti te suplico, Señor;
+por la mañana escucharás mi voz,
+por la mañana te expongo mi causa,
+y me quedo aguardando.
+~
+1 Tú no eres un Dios que ame la maldad,
+2 ni el malvado es tu huésped,
+4 ni el arrogante se mantiene en tu presencia.
+Detestas a los malhechores,
+destruyes a los mentirosos;
+al hombre sanguinario y traicionero
+lo aborrece el Señor.
+~
+Pero yo, por tu gran bondad,
+entraré en tu casa,
+me postraré ante tu templo santo,
+con toda reverencia.
+1 Señor, guíame con tu justicia,
+2 porque tengo enemigos;
+4 alláname tu camino.
+~
+En su boca no hay sinceridad,
+su corazón es perverso;
+su garganta es un sepulcro abierto,
+mientras halagan con la lengua.
+~
+Que se alegren los que se acogen a ti,
+con júbilo eterno;
+protégelos, para que se llenen de gozo
+los que aman tu nombre.
+~
+1 Porque tú, Señor, bendices al justo,
+4 y como un escudo lo rodea tu favor
+~
+# doxología completada desde acordes (el coro dice «Gloria al Padre...»)
+Gloria al Padre y al Hijo,
+y al Espíritu Santo.
+Como era en el principio, ahora y siempre
+Por los siglos de los siglos. Amén
+~
+Ant. A ti te suplico, Señor; * por la mañana escucharás mi voz.
+-- variante: Dom (sin cejillo)
+Ant. [Dom]A ti te suplico, Señor; * [Solm]por la mañana escucharás mi [Dom]voz.  #p055.03
+[Dom]Señor, escucha mis pal[Sib]abras,  #p055.04
+[Dom]atiende a mis ge[Solm]midos,  #p055.05
+[Dom]haz caso de mis gritos de au[Fam]xilio,  #p055.06
+[Sol]Rey mío y Dios [Dom]mío.  #p055.07
+[Dom]A ti te suplico, Se[Sib]ñor;  #p055.08
+[Dom]por la mañana escucharás m[Solm]i voz,  #p055.09
+[Dom]por la mañana te expongo mi [Fam]causa,  #p055.10
+[Sol]y me quedo aguarda[Dom]ndo.  #p055.11
+1 [Dom]Tú no eres un Dios que ame la mal[Sib]dad,  #p055.12
+2 [Dom]ni el malvado es tu huéspe[Solm]d,  #p055.13
+4 [Sol]ni el arrogante se mantiene en tu p[Dom]resencia.  #p055.14 #v
+[Dom]Detestas a los malhecho[Sib]res,  #p055.16
+[Dom]destruyes a los mentir[Solm]osos;  #p055.17
+[Dom]al hombre sanguinario y traici[Fam]onero  #p055.18
+[Sol]lo aborrece el Se[Dom]ñor.  #p055.19
+[Dom]Pero yo, por tu gran bond[Sib]ad,  #p055.20
+[Dom]entraré en tu [Solm]casa,  #p055.21
+[Dom]me postraré ante tu templo [Fam]santo,  #p055.22
+con toda reverencia.  #p055.23
+53  #p055.24
+1 [Dom]Señor, guíame con tu just[Sib]icia,  #p055.25
+2 [Dom]porque tengo ene[Solm]migos;  #p055.26
+4 [Sol]alláname tu c[Dom]amino.  #p055.27
+~
+[Dom]En su boca no hay sinceri[Sib]dad,  #p055.28
+[Dom]su corazón es per[Solm]verso;  #p055.29
+[Dom]su garganta es un sepulcro a[Fam]bierto,  #p055.30
+[Sol]mientras halagan con la [Dom]lengua.  #p055.31
+~
+[Dom]Que se alegren los que se acogen a [Sib]ti,  #p055.32
+[Dom]con júbilo e[Solm]terno;  #p055.33
+[Dom]protégelos, para que se llenen de [Fam]gozo  #p055.34 #v
+[Sol]los que aman tu [Dom]nombre.  #p055.38 #v
+1 [Dom]Porque tú, Señor, bendices al j[Sib]usto,  #p055.40
+4 [Sol]y como un escudo lo rodea tu fa[Dom]vor  #p055.41
+~
+[Dom]Gloria al Padre y al [Sib]Hijo,  #p055.42
+[Dom]y al Espíritu S[Solm]anto.  #p055.43
+[Dom]Como era en el principio, ahora y [Fam]siempre  #p055.44
+[Sol]Por los siglos de los siglos. A[Dom]mén  #p055.45
+-- variante: Sim (con cejillo I)
+Ant. A[Sim] ti te suplico, Señor; * [Fa#m]por la mañana escucharás mi [Sim]voz.  #p056.02
+[Sim]Señor, escucha mis pa[La]labras,  #p056.03
+[Sim]atiende a mis g[Fa#m]emidos,  #p056.04
+[Sim]haz caso de mis gritos de aux[Mim]ilio,  #p056.05
+[Fa#]Rey mío y Dios [Sim]mío.  #p056.06
+[Sim]A ti te suplico, Señ[La]or;  #p056.07
+[Sim]por la mañana escucharás mi [Fa#m]voz,  #p056.08
+[Sim]por la mañana te expongo mi [Mim]causa,  #p056.09
+[Fa#]y me quedo aguard[Sim]ando.  #p056.10
+[Sim]1 Tú no eres un Dios que ame la ma[La]ldad,  #p056.11
+[Sim]2 ni el malvado es tu [Fa#m]huésped,  #p056.12
+[Fa#]4 ni el arrogante se mantiene en tu pr[Sim]esencia.  #p056.13 #v
+[Sim]Detestas a los malhe[La]chores,  #p056.14
+[Sim]destruyes a los menti[Fa#m]rosos;  #p056.15
+[Sim]al hombre sanguinario y traici[Mim]onero  #p056.16
+[Fa#]lo aborrece el Se[Sim]ñor.  #p056.17
+[Sim]Pero yo, por tu gran bon[La]dad,  #p056.18
+[Sim]entraré en tu [Fa#m]casa,  #p056.19
+[Sim]me postraré ante tu templo [Mim]santo,  #p056.20
+con toda reverencia.  #p056.21
+54  #p056.22
+[Sim]1 Señor, guíame con tu jus[La]ticia,  #p056.23
+[Sim]2 porque tengo en[Fa#m]emigos;  #p056.24
+[Fa#]4 alláname tu c[Sim]amino.  #p056.25
+~
+[Sim]En su boca no hay sinceri[La]dad,  #p056.26
+[Sim]su corazón es per[Fa#m]verso;  #p056.27 #v
+[Sim]su garganta es un sepulcro a[Mim]bierto,  #p056.29
+[Fa#]mientras halagan con la [Sim]lengua.  #p056.30
+~
+[Sim]Que se alegren los que se acogen a [La]ti,  #p056.31
+[Sim]con júbilo e[Fa#m]terno;  #p056.32
+[Sim]protégelos, para que se llenen de [Mim]gozo  #p056.33
+[Fa#]los que aman tu n[Sim]ombre.  #p056.34
+~
+1 [Sim]Porque tú, Señor, bendices al j[La]usto,  #p056.35
+4 [Fa#]y como un escudo lo rodea tu fa[Sim]vor  #p056.36
+~
+[Sim]Gloria al Padre y al [La]Hijo,  #p056.37
+[Sim]y al Espíritu [Fa#m]Santo.  #p056.38
+[Sim]Como era en el principio, ahora y [Mim]siempre  #p056.39
+[Fa#]Por los siglos de los siglos. A[Sim]mén.  #p056.40
+
+== salmo | Cántico 1 Cro 29, 10-13 · Sólo a Dios honor y gloria | sentado
+rubrica: Bendito sea Dios, Padre de nuestro Señor Jesucristo. (Ef 1, 3)
+# letra revisada; origen OCR coro: p040, p041
+Ant. Alabamos, Dios nuestro, * tu nombre glorioso.
+~
++ Bendito eres, Señor, +
+Dios de nuestro padre Israel,
+por los siglos de los siglos.
+Tuyos son, Señor, la grandeza y el poder,
+la gloria, el esplendor, la majestad,
+porque tuyo es cuanto hay en cielo y tierra,
+tú eres rey y soberano de todo.
+De ti viene la riqueza y la gloria,
+tú eres señor del universo,
+en tu mano está el poder y la fuerza,
+tú engrandeces y confortas a todos.
++ Por eso, Dios nuestro, +
+nosotros te damos gracias,
+alabando tu nombre glorioso.
+~
+# doxología completada desde acordes (el coro dice «Gloria al Padre...»)
+Gloria al Padre y al Hijo,
+y al Espíritu Santo,
+como era en el principio, ahora y siempre,
+por los siglos de los siglos. Amén.
+~
+Ant. Alabamos, Dios nuestro, * tu nombre glorioso.
+-- variante: Do (más bajo)
+Ant. [Do]Alabamos, Dios nues[Fa]tro, * [Rem]tu nombre glo[Sol]rioso.  #p057.01
+Lunes | Laudes  #p057.02
+Nota: ¿Más alto?- ver al frente  #p057.03
+Cántico 1 Cro 29, 10-13 SÓLO A DIOS HONOR Y GLORIA  #p057.04
+Bendito sea Dios, Padre de nuestro Señor Jesucristo (Ef 1,3)  #p057.05
+Puede ser c/Cej |  #p057.06
+~
++ [Do]Bendito eres, Se[Sol]ñor, +  #p057.07 #v
+[Do]Dios de nuestro padre Isr[Sol]ael,  #p057.08
+[Rem]por los siglos [(Fa)]de los [Do]siglos.  #p057.09
+~
+[Do]Tuyos son, Señor, la grandeza y el po[Sol]der,  #p057.10
+[Rem]la gloria, el esplendor, la [(Fa)]majes[Do]tad,  #p057.11
+[Do]porque tuyo es cuanto hay en cielo y [Sol]tierra,  #p057.12 #v
+[Rem]tú eres rey y sob[(Fa)]erano de t[Do]odo.  #p057.13
+~
+[Do]De ti viene la riqueza y la [Sol]gloria,  #p057.14
+[Rem]tú eres señor de[(Fa)]l uni[Do]verso,  #p057.15
+~
+[Do]en tu mano está el poder y la [Sol]fuerza,  #p057.16 #v
+[Rem]tú engrandeces y con[(Fa)]fortas a [Do]todos.  #p057.17 #v
+~
+Ant. Al[Do]abamos, Dios nu[Fa]estro, * [Rem]tu nombre glo[Sol]rioso.  #p057.18
+~
+55  #p057.19
++ [Do]Por eso, Dios [Sol]nuestro, +  #p057.20
+[Do]nosotros te damos [Sol]gracias,  #p057.21
+[Rem]alabando tu [(Fa)]nombre glo[Do]rioso.  #p057.22
+~
+[Do]Gloria al Padre y al [Sol]Hijo,  #p057.23
+#! «Sol» cae en el espacio entre «al» y «Hijo,»
+[Rem]y al Es[(Fa)]píritu [Do]Santo,  #p057.24
+[Do]como era en el principio, ahora y s[Sol]iempre,  #p057.25
+[Rem]por los siglos de los [(Fa)]siglos. A[Do]mén.  #p057.26
+-- variante: Re (más alto)
+Ant. [Re]Alabamos, Dios nuest[Sol]ro, * [Mim]tu nombre glo[La]rioso.  #p058.01
+Lunes | Laudes  #p058.02
+Nota: ¿Más bajo? ver al frente  #p058.03
+Cántico 1 Cro 29, 10-13 SÓLO A DIOS HONOR Y GLORIA  #p058.04
+Bendito sea Dios, Padre de nuestro Señor Jesucristo (Ef 1,3)  #p058.05
++ [Re]Bendito eres, Señ[La]or, +  #p058.06
+[Re]Dios de nuestro padre Isr[La]ael,  #p058.07
+[Mim]por los siglo[(Sol)]s de los [Re]siglos.  #p058.08
+~
+[Re]Tuyos son, Señor, la grandeza y el po[La]der,  #p058.09
+[Mim]la gloria, el esplendor, la [Sol]majes[Re]tad,  #p058.10
+[Re]porque tuyo es cuanto hay en cielo y [La]tierra,  #p058.11 #v
+[Mim]tú eres rey y sob[(Sol)]erano de [Re]todo.  #p058.12
+~
+[Re]De ti viene la riqueza y la [La]gloria,  #p058.13 #v
+[Mim]tú eres señor d[(Sol)]el univ[Re]erso,  #p058.14
+~
+[Re]en tu mano está el poder y la fuer[La]za,  #p058.15 #v
+[Mim]tú engrandeces y con[(Sol)]fortas a [Re]todos.  #p058.16 #v
+~
+Ant. [Re]Alabamos, Dios nuest[Sol]ro, * [Mim]tu nombre glor[La]ioso.  #p058.17 #v
+~
+56  #p058.18
++ [Re]Por eso, Dios [La]nuestro, +  #p058.19
+[Re]nosotros te damos graci[La]as,  #p058.20
+[Mim]alabando tu nom[(Sol)]bre glo[Re]rioso.  #p058.21
+~
+Gloria al Padre y al [La]Hijo,  #p058.22
+[Mim]y al Esp[(Sol)]íritu [Re]Santo,  #p058.23
+[Re]como era en el principio, ahora [La]y siempre,  #p058.24
+[Mim]por los siglos de lo[(Sol)]s siglos. A[Re]mén.  #p058.25 #v
+
+== salmo | Salmo 28 · Manifestación de Dios en la tempestad | sentado
+rubrica: Vino una voz del cielo que decía: «Este es mi Hijo, el amado, mi predilecto». (Mt 3, 17)
+# letra revisada; origen OCR coro: p041, p042
+Ant. Postraos ante el Señor * en el atrio sagrado.
+~
+Hijos de Dios, aclamad al Señor,
+aclamad la gloria y el poder del Señor,
+aclamad la gloria del nombre del Señor,
+postraos ante el Señor en el atrio sagrado.
+~
+La voz del Señor sobre las aguas,
+el Dios de la gloria hace oír su trueno,
+el Señor sobre las aguas torrenciales.
+La voz del Señor es potente,
+la voz del Señor es magnífica,
+la voz del Señor descuaja los cedros,
+el Señor descuaja los cedros del Líbano.
+~
+Hace brincar al Líbano cómo a un novillo,
+al Sarión como a una cría de búfalo.
+~
+La voz del Señor lanza llamas de fuego,
+la voz del Señor sacude el desierto,
+el Señor sacude el desierto de Cadés.
+~
+La voz del Señor retuerce los robles,
+el Señor descorteza las selvas.
+En su templo un grito unánime: ¡Gloria!
+El trono del Señor está encima de la tempestad,
+el Señor se sienta como rey eterno.
+El Señor da fuerza a su pueblo,
+el Señor bendice a su pueblo con la paz.
+~
+# doxología completada desde acordes (el coro dice «Gloria al Padre...»)
+Gloria al Padre y al Hijo,
+y al Espíritu Santo,
+como era en el principio, ahora y siempre,
+por los siglos de los siglos. Amén.
+~
+Ant. Postraos ante el Señor * en el atrio sagrado.
+-- variante: Fa (sin cejillo)
+Ant. P[Fa]ostraos ante el Señ[Do]or * [Sib]en el atrio [Do]sagr[Fa]ado.  #p059.02
+~
+Salmo 28 MANIFESTACIÓN DE DIOS EN LA TEMPESTAD  #p059.03
+Vino una voz del cielo que decía: “Éste es mi Hijo, el amado, mi predilecto”. (Mt 3,17)  #p059.04
+[Fa]Hijos de Dios, aclamad al Se[Rem]ñor,  #p059.05
+[Fa]aclamad la gloria y el poder del Se[Sib]ñor,  #p059.06
+[Rem]aclamad la gloria del nombre del Se[Do]ñor,  #p059.07
+[Solm]postraos ante el Señor en el [(Sib)]atrio sag[Fa]rado.  #p059.08
+~
+[Fa]La voz del Señor sobre las [Rem]aguas,  #p059.09
+[Fa]el Dios de la gloria hace oír su tr[Sib]ueno,  #p059.10
+[Solm]el Señor sobre las aguas [(Sib)]torrenc[Fa]iales.  #p059.11
+~
+[Fa]La voz del Señor es pote[Rem]nte,  #p059.12
+[Fa]la voz del Señor es magní[Sib]fica,  #p059.13
+[Rem]la voz del Señor descuaja los [Do]cedros,  #p059.14
+[Solm]el Señor descuaja los ced[(Sib)]ros del [Fa]Líbano.  #p059.15
+~
+[Fa]Hace brincar al Líbano cómo a un nov[Rem]illo,  #p059.16
+[Solm]al Sarión como a una [(Sib)]cría de [Fa]búfalo.  #p059.17
+[Fa]La voz del Señor lanza llamas de [Rem]fuego,  #p059.18
+[Fa]la voz del Señor sacude el des[Sib]ierto,  #p059.19
+[Solm]el Señor sacude el desierto [(Sib)]de Cad[Fa]és.  #p059.20
+~
+[Fa]La voz del Señor retuerce los r[Rem]obles,  #p059.21
+[Fa]el Señor descorteza las [Sib]selvas.  #p059.22
+[Solm]En su templo un grito u[(Sib)]nánime: ¡G[Fa]loria!  #p059.23
+~
+[Fa]El trono del Señor está encima de la tempest[Rem]ad,  #p059.24
+[Fa]el Señor se sienta como rey e[Sib]terno.  #p059.25
+[Rem]El Señor da fuerza a su [Do]pueblo,  #p059.26
+[Solm]el Señor bendice a su pueblo [Sib]con la [Fa]paz.  #p059.27
+~
+[Fa]Gloria al Padre y al [Rem]Hijo,  #p059.28
+[Fa]y al Espíritu S[Sib]anto,  #p059.29
+[Rem]como era en el principio, ahora y si[Do]empre,  #p059.30
+[Solm]por los siglos de los sig[Sib]los. A[Fa]mén.  #p059.31
+-- variante: Mi (con cejillo I)
+Ant. P[Mi]ostraos ante el Señ[Si]or * e[La]n el atrio [(Si)]sag[Mi]rado  #p060.01
+~
+Salmo 28 MANIFESTACIÓN DE DIOS EN LA TEMPESTAD  #p060.02
+Vino una voz del cielo que decía: “Éste es mi Hijo, el amado, mi predilecto”. (Mt 3,17)  #p060.03
+[Mi]Hijos de Dios, aclamad al Señ[Do#m]or,  #p060.04
+[Mi]aclamad la gloria y el poder del Señ[La]or,  #p060.05
+[Do#m]aclamad la gloria del nombre del Señ[Si]or,  #p060.06
+[Fa#m]postraos ante el Señor en el at[(La)]rio sag[Mi]rado.  #p060.07
+~
+[Mi]La voz del Señor sobre las [Do#m]aguas,  #p060.08
+[Mi]el Dios de la gloria hace oír su tr[La]ueno,  #p060.09
+[Fa#m]el Señor sobre las aguas [(La)]torrenc[Mi]iales.  #p060.10
+~
+[Mi]La voz del Señor es pot[Do#m]ente,  #p060.11
+[Mi]la voz del Señor es magn[La]ífica,  #p060.12
+[Do#m]la voz del Señor descuaja los c[Si]edros,  #p060.13
+[Fa#m]el Señor descuaja los ced[(La)]ros del [Mi]Líbano .  #p060.14
+~
+[Mi]Hace brincar al Líbano cómo a un nov[Do#m]illo,  #p060.15
+[Fa#m]al Sarión como a una [(La)]cría de [Mi]búfalo.  #p060.16
+[Mi]La voz del Señor lanza llamas de [Do#m]fuego,  #p060.17
+[Mi]la voz del Señor sacude el des[La]ierto,  #p060.18
+[Fa#m]el Señor sacude el desiert[(La)]o de Cad[Mi]és.  #p060.19
+~
+[Mi]La voz del Señor retuerce los [Do#m]robles,  #p060.20
+[Mi]el Señor descorteza las s[La]elvas.  #p060.21
+[Fa#m]En su templo un grito un[(La)]ánime: [Mi]¡Gloria!  #p060.22
+~
+[Mi]El trono del Señor está encima de la tempestad,  #p060.23
+[Mi]el Señor se sienta como rey et[La]erno.  #p060.24
+[Do#m]El Señor da fuerza a su p[Si]ueblo,  #p060.25
+[Fa#m]el Señor bendice a su pueblo [(La)]con la [Mi]paz.  #p060.26
+~
+[Mi]Gloria al Padre y al [Dom]Hijo,  #p060.27
+[Mi]y al Espíritu S[La]anto,  #p060.28
+[Do#m]como era en el principio, ahora y si[Si]empre,  #p060.29
+[Fa#m]por los siglos de los si[(La)]glos. A[Mi]mén.  #p060.30
+
+== lectura | Lectura breve · 2 Ts 3, 10-13 | sentado
+rubrica: De la segunda carta a los Tesalonicenses 3, 10-13
+# letra revisada; origen OCR coro: p042
+"Si alguno no quiere trabajar, que tampoco coma. Porque nos hemos enterado que hay entre vosotros algunos que viven desconcertados, sin trabajar nada, pero metiéndose en todo. A ésos les mandamos y les exhortamos en el Señor Jesucristo a que trabajen con sosiego para comer su propio pan. Vosotros, hermanos, no os canséis de hacer el bien."
+
+== responsorio-breve | Responsorio breve | sentado
+rubrica: (Sentados; de pie y con inclinación para el Gloria)
+# letra revisada; origen OCR coro: p042
+V. Bendito el Señor / por siempre.
+R. Bendito el Señor / por siempre.
+V. El único que hace maravillas.
+R. Por siempre.
+V. Gloria al Padre, y al Hijo, / y al Espíritu Santo.
+R. Bendito el Señor / por siempre.
+-- variante: Re
+V. [Re]Bendito el Se[Sim]ñor [Sol]por s[Re]iempre.  #p061.09
+~
+R. [Re]Bendito el Se[Sim]ñor [Sol]por [Re]siempre.  #p061.10
+~
+V. [Sim]El único que hace marav[Sol]illas[La].  #p061.11
+~
+R. [Sol]Por s[Re]iempre.  #p061.12
+~
+V. [Re]Gloria al Padre y al [Sim]Hijo y al E[Sol]spíritu [Re]Santo.  #p061.13
+~
+R. [Re]Bendito el Se[Sim]ñor [Sol]por s[Re]iempre.  #p061.14
+
+== cantico-evangelico | Cántico evangélico · Benedictus (Lc 1, 68-79) | de_pie
+rubrica: (De pie, vueltos hacia el altar; señal de la cruz al comenzar). La antífona se toma del domingo de la semana del año correspondiente; en caso de no contar con ella, se sugiere la de aquí (solo en partitura: letra transcrita).
+# letra revisada; origen OCR coro: p005, p042
+Ant. Bendito sea el Señor, Dios nuestro.
+~
+Bendito sea el Señor, Dios de Israel,
+porque ha visitado y redimido a su pueblo,
+suscitándonos una fuerza de salvación
+en la casa de David, su siervo,
+según lo había predicho desde antiguo
+por boca de sus santos profetas.
+~
+1 Es la salvación que nos libra de nuestros enemigos
+2 y de la mano de todos los que nos odian;
+1 ha realizado así la misericordia que tuvo
+con nuestros padres, +
+recordando su santa alianza
+2 y el juramento que juró a nuestro padre Abraham.
+~
+Para concedernos que, libres de temor,
+arrancados de la mano de los enemigos,
+le sirvamos con santidad y justicia,
+en su presencia, todos nuestros días.
+~
+1 Y a ti, niño, te llamarán profeta del Altísimo, +
+porque irás delante del Señor
+2 a preparar sus caminos,
+1 anunciando a su pueblo la salvación,
+2 el perdón de sus pecados.
+~
+Por la entrañable misericordia de nuestro Dios,
+nos visitará el sol que nace de lo alto,
+para iluminar a los que viven en tiniebla
+y en sombra de muerte,
+para guiar nuestros pasos
+por el camino de la paz.
+~
+# doxología completada desde acordes (el coro dice «Gloria al Padre...»)
+Gloria al Padre, y al Hijo,
+y al Espíritu Santo.
+Como era en el principio ahora y siempre,
+por los siglos de los siglos. Amén.
+~
+Ant. Bendito sea el Señor, Dios nuestro.
+-- variante: Sol
+[Sol]Bendito sea el Señor, Dios de_ Is[Mim]rael,  #p062.01
+porque ha visitado y r[Do]edimido a su [Sol]pueblo,  #p062.02
+suscitándonos una fuerza de salva[Mim]ción  #p062.03
+[Do]en la casa de David, su sierv[Sol]o,  #p062.04
+[Sol]según lo había predicho desde anti[Mim]guo  #p062.05
+[Do]por boca de sus santos profe[Sol]tas.  #p062.06
+~
+1 [Sol]Es la salvación que nos libra de nuestros e[Mim]nemigos  #p062.07 #s
+2 [Do]y de la mano de todos los que nos od[Sol]ian;  #p062.08
+1 [Sol]ha realizado así la misericordia que tuvo  #p062.09
+con nuestros padres, +  #p062.10
+recordando su santa [Mim]alianza  #p062.11
+2 y [Do]el juramento que juró a nuestro padre Abra[Sol]ham.  #p062.12
+~
+[Sol]Para concedernos que, libres de te[Mim]mor,  #p062.13
+[Do]arrancados de la mano de los enemi[Sol]gos,  #p062.14
+[Sol]le sirvamos con santidad y just[Mim]icia,  #p062.15
+[Do]en su presencia, todos nuestros [Sol]días.  #p062.16
+1 [Sol]Y a ti, niño, te llamarán profeta del Altísimo, +  #p062.17 #s
+porque irás delante del Se[Mim]ñor  #p062.18
+2 [Do]a preparar sus camin[Sol]os,  #p062.19
+1 [Sol]anunciando a su pueblo la salva[Mim]ción,  #p062.20
+2 [Do]el perdón de sus peca[Sol]dos.  #p062.21
+~
+[Sol]Por la entrañable misericordia de nuestr[Mim]o Dios,  #p062.22
+[Do]nos visitará el sol que nace de lo [Sol]alto,  #p062.23
+[Sol]para iluminar a los que viven en tini[Mim]ebla  #p062.24
+[Do]y en sombra de muert[Sol]e,  #p062.25
+[Sol]para guiar nuestros p[Mim]asos  #p062.26
+[Do]por el camino de la [Sol]paz.  #p062.27
+~
+[Sol]Gloria al Padre, y al [Mim]Hijo,  #p062.28
+[Do]y al Espíritu San[Sol]to.  #p062.29
+[Sol]Como era en el principio ahora y sie[Mim]mpre,  #p062.30
+[Do]por los siglos de los siglos. A[Sol]mén.  #p062.31
+
+== preces | Preces · Kyrie eleison | de_pie
+rubrica: Kyrie y respuesta a las preces: solo en partitura en el libro de coro (letra transcrita).
+# letra revisada; origen OCR coro: p042, p043
+Kyrie eleison.
+Christe eleison.
+Kyrie eleison.
+~
+Respuesta a las preces: Atiende, Señor, a tu Iglesia.
+
+== padre-nuestro | Padre Nuestro | de_pie
+rubrica: Solo en partitura en ambos libros: letra transcrita de las sílabas. En el libro de acordes hay dos versiones (MIM y REM) cuyos acordes están sobre el pentagrama y no se cargaron.
+# letra revisada; origen OCR coro: p043
+Padre nuestro que estás en el cielo, santificado sea tu nombre, venga a nosotros tu reino,
+hágase tu voluntad en la tierra como en el cielo. Danos hoy nuestro pan de cada día,
+perdona nuestras ofensas, como también nosotros perdonamos a los que nos ofenden;
+no nos dejes caer en la tentación, y líbranos del mal.
+
+== oracion-final | Oración final | de_pie
+rubrica: «Oremos» y «Amén» se cantan (solo en partitura).
+# letra revisada; origen OCR coro: p043
+Oremos.
+Tu gracia, Señor, inspire nuestras obras, las sostenga y acompañe; para que todo nuestro trabajo brote de ti, como de su fuente, y tienda a ti, como a su fin. Por nuestro Señor Jesucristo, tu Hijo. Amén.
+~
+V. Bendigamos al Señor.
+R. Demos gracias a Dios.
+~
+V. El Señor está con nosotros.
+R. Y con nuestros hermanos ausentes.

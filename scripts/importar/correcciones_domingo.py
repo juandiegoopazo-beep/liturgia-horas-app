@@ -145,9 +145,8 @@ CORRECCIONES = {
          "por los siglos de los [La]siglos. Am[Mi]én. [Do#m]Ale lu [Si]u [Mi]ya  #p035.06 #v"),
         ("Ant. [Re]Desde Sión extenderá el Señor el poder de suc[La]etro, * y [Sol]reinará et[(La)]ernam[Re]ente. [La]Ale[Re]luya. Melodía:  #p041.00",
          "Ant. [Re]Desde Sión extenderá el Señor el poder de su c[La]etro, * y [Sol]reinará et[(La)]ernam[Re]ente. [La]Ale[Re]luya.  #p041.00 #v"),
-        # doxología del Salmo 113 A: el libro dice "en el principio" (el OCR leyó "enel"), en la letra y en acordes
-        ("como era enel principio, ahora y siempre,\n",
-         "como era en el principio, ahora y siempre,\n"),
+        # doxología del Salmo 113 A: el libro dice "en el principio" (el OCR leyó "enel"); en la letra
+        # copiada al coro lo corrige ya ocr_fixes (aplicar_canon aplica los FIXES a la doxología)
         ("[Sim]como era enel principio, ah[Mim]ora y s[Sim]iempre,  #p042.23",
          "[Sim]como era en el principio, ah[Mim]ora y s[Sim]iempre,  #p042.23 #v"),
         ("[Sim]y ati, Jordán, que t[(Sol)]e echas a[Re]trás?  #p042.14",

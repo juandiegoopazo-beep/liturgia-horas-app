@@ -62,13 +62,17 @@ function leerArchivo(ruta) {
     }
     // "#v" al final = línea corregida a mano tras revisar la imagen (se informa en la revisión)
     const visual = /\s#v\s*$/.test(crudo)
-    const sinV = crudo.replace(/\s#v\s*$/, '')
+    const automatica = /\s#s\s*$/.test(crudo)
+    const sinV = crudo.replace(/\s#[vs]\s*$/, '')
     const m = sinV.match(/^(.*?)\s+#(p\d{3}\.\d{2})\s*$/)
     const texto = (m ? m[1] : sinV).trimEnd()
     const id = m ? m[2] : null
     ultimaId = id ?? ultimaId
     if (variante) {
       if (texto !== '~') variante.lineas.push({ id, texto })
+      if (automatica) {
+        hora.avisos.push({ id, parte: parte.titulo, variante: variante.nombre, tipo: 'ocr-auto', texto: `Línea de acordes con corrección sistemática de OCR (palabras pegadas): «${texto}»` })
+      }
       if (visual) {
         hora.avisos.push({ id, parte: parte.titulo, variante: variante.nombre, tipo: 'corregida', texto: `Línea de acordes corregida en revisión visual (error de OCR): «${texto}»` })
       }
@@ -120,11 +124,16 @@ function alinearVariante(parte, variante, avisos) {
   const ubicados = [] // { linea, posicion, desplazamiento, orden, nombre, opcional }
   let puntero = 0
 
-  for (const vl of variante.lineas) {
-    const { texto, acordes, avisos: avParser } = parsearCifrado(vl.texto)
+  // cola de renglones ya analizados; un renglón puede partirse en dos (ver 2b)
+  const cola = variante.lineas.map((vl) => ({ id: vl.id, ...parsearCifrado(vl.texto), nuevo: true }))
+  while (cola.length) {
+    const vl = cola.shift()
+    const { texto, acordes } = vl
     const norm = normalizar(texto)
     if (!acordes.length && !norm) continue
-    for (const a of avParser) avisos.push({ id: vl.id, parte: parte.titulo, variante: variante.nombre, tipo: 'posicion', texto: a })
+    if (vl.nuevo) {
+      for (const a of vl.avisos) avisos.push({ id: vl.id, parte: parte.titulo, variante: variante.nombre, tipo: 'posicion', texto: a })
+    }
 
     // 1) misma línea (buscando primero hacia adelante)
     const orden = [...canon.slice(puntero), ...canon.slice(0, puntero)]
@@ -149,11 +158,32 @@ function alinearVariante(parte, variante, avisos) {
       }
     }
 
+    // 2b) el renglón del libro de acordes EMPIEZA con una línea completa del coro (y sigue con otra cosa):
+    //     se separa; el resto se procesa como un renglón nuevo
+    if (!grupo) {
+      const prefijo = [...orden.filter((c) => !usadas.has(c.i)), ...orden]
+        .find((c) => c.norm.split(' ').length >= 3 && norm.startsWith(`${c.norm} `))
+      if (prefijo) {
+        const n = prefijo.norm.split(' ').length
+        const palabras = texto.split(/\s+/).filter(Boolean)
+        cola.unshift({
+          id: vl.id,
+          texto: palabras.slice(n).join(' '),
+          acordes: acordes.filter((a) => a.posicion >= n).map((a) => ({ ...a, posicion: a.posicion - n })),
+          avisos: [],
+          nuevo: false,
+        })
+        grupo = [prefijo]
+        vl.acordes = acordes.filter((a) => a.posicion < n)
+      }
+    }
+
     if (!grupo) {
       if (acordes.length) {
         const parecida = [...canon].sort((a, b) => similitud(norm, b.norm) - similitud(norm, a.norm))[0]
         const sim = parecida ? similitud(norm, parecida.norm) : 0
         avisos.push({
+          textoAcordes: texto,
           id: vl.id, parte: parte.titulo, variante: variante.nombre, tipo: sim >= 0.5 ? 'texto' : 'sin-par',
           texto: sim >= 0.5
             ? `Texto distinto entre ediciones — coro: «${parte.lineas[parecida.i].texto}» · acordes: «${texto}». Sus ${acordes.length} acorde(s) no se cargan.`
@@ -168,7 +198,7 @@ function alinearVariante(parte, variante, avisos) {
     for (const c of grupo) {
       const nPal = c.norm.split(' ').length
       const mapa = mapaPalabras(parte.lineas[c.i].texto, c.tono)
-      for (const a of acordes) {
+      for (const a of vl.acordes) {
         const esUltima = c === grupo[grupo.length - 1]
         if (a.posicion >= base && (a.posicion < base + nPal || (esUltima && a.posicion === base + nPal))) {
           const local = a.posicion - base
@@ -213,7 +243,7 @@ function main() {
   const dia = path.basename(carpeta)
   const archivos = fs.readdirSync(carpeta).filter((f) => f.endsWith('.txt')).sort()
   const horas = []
-  const avisos = []
+  let avisos = []
   for (const f of archivos) {
     const h = leerArchivo(path.join(carpeta, f))
     for (const a of h.avisos) avisos.push({ hora: h.slug, ...a })
@@ -250,6 +280,16 @@ function main() {
     }
     partes += hp; lineas += hl; acordes += ha; variantes += hv
     filas.push(`| ${h.titulo} | ${hp} | ${hl} | ${hv} | ${ha} |`)
+  }
+  // "Ale lu u ya" silabeado en las invocaciones: un caso repetido en todas las horas; se agrupa
+  const esAleluya = (a) => (a.tipo === 'texto' || a.tipo === 'sin-par') && /(^|\s)(Ale\s?lu|Al\s?e\s?lu|u\s+ya)/i.test(a.textoAcordes ?? '')
+  const aleluya = avisos.filter(esAleluya)
+  avisos = avisos.filter((a) => !esAleluya(a))
+  if (aleluya.length) {
+    avisos.unshift({
+      tipo: 'texto', hora: [...new Set(aleluya.map((a) => a.hora))].join(', '),
+      texto: `Invocación inicial: el coro dice «Amén. (Aleluya)» y el libro de acordes «Ale lu u ya» silabeado (${aleluya.length} renglones). Los acordes de ese final no se cargan; el resto de la invocación sí.`,
+    })
   }
   const porTipo = {}
   for (const a of avisos) porTipo[a.tipo] = (porTipo[a.tipo] ?? 0) + 1

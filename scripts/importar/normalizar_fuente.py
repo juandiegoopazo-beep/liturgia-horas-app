@@ -8,15 +8,27 @@ Correcciones SISTEMÁTICAS sobre los archivos de contenido (no toca la letra):
    el libro de acordes (primera variante de la parte), sin acordes.
    Cada reemplazo queda marcado con "# doxología completada desde acordes".
 
-Uso: python -I scripts/importar/normalizar_fuente.py <archivo.txt> [...]
+3. Con --ocr-auto: correcciones sistemáticas de OCR (ocr_fixes.py) en las
+   líneas del libro de acordes; las líneas cambiadas se marcan " #s".
+   (Domingo I se armó sin esto: sus correcciones están en correcciones_domingo.py.)
+
+Uso: python -I scripts/importar/normalizar_fuente.py [--ocr-auto] <archivo.txt> [...]
 Es idempotente.
 """
 
+import os
 import re
 import sys
 
-ETIQUETA_ANT = re.compile(r"^(Ant[íi]*fona|Antifona|Ant\.?)\s*\d?\s*[:.]\s*", re.I)
-ID = re.compile(r"\s+#p\d{3}\.\d{2}\s*$")
+sys.path.insert(0, os.path.dirname(__file__))
+from ocr_fixes import corregir_texto  # noqa: E402
+
+OCR_AUTO = "--ocr-auto" in sys.argv
+
+# "Antífona 1:", "Antífona:", "Antífona La ley…" (sin dos puntos), "Ant.2:" -> "Ant. "
+# (solo la palabra completa o "Ant." con punto: "Antes de…" no se toca)
+ETIQUETA_ANT = re.compile(r"^(?:Ant[íi]+fona\s*\d?\s*[:.]?|Ant\.\s*\d?\s*[:.]?)\s*(?=\S)", re.I)
+ID = re.compile(r"\s+#p\d{3}\.\d{2}(\s+#[vs])?\s*$")
 ACORDE = re.compile(r"\[[^\]]*\]")
 
 
@@ -38,6 +50,12 @@ def procesar(ruta):
             l2 = ETIQUETA_ANT.sub("Ant. ", l)
             l2 = re.sub(r"^V:\s*", "V. ", l2)
             l2 = re.sub(r"^R:\s*", "R. ", l2)
+            if OCR_AUTO and not l2.startswith("~"):
+                m = re.match(r"^(.*?)(\s+#p\d{3}\.\d{2}.*)$", l2)
+                cuerpo, cola = (m.group(1), m.group(2)) if m else (l2, "")
+                arreglado = corregir_texto(cuerpo)
+                if arreglado != cuerpo and "#s" not in cola:
+                    l2 = arreglado + cola + " #s"
             lineas[i] = l2
 
     # --- 2. doxología completa
@@ -79,4 +97,5 @@ def procesar(ruta):
 
 
 for r in sys.argv[1:]:
-    procesar(r)
+    if r != "--ocr-auto":
+        procesar(r)

@@ -1,0 +1,493 @@
+# Vísperas · Lunes · Semana I
+# Fuente: coro: PDF pp. 49–54 (+ cánticos pp. 6, 8) · acordes: PDF pp. 75–84
+# Formato: ver scripts/importar/LEEME.md
+
+== invocacion | Invocación inicial | de_pie
+rubrica: (Señal de la cruz)
+# letra revisada; origen OCR coro: p049
+V. Dios mío, ven en mi auxilio.
+R. Señor, date prisa en socorrerme.
+Gloria al Padre, y al Hijo, y al Espíritu Santo.
+Como era en el principio, ahora y siempre
+por los siglos de los siglos. Amén. (Aleluya)
+-- variante: MiM | melodia: Mi Mi Re# Do# Mi
+V. [Mi]Dios mío, ven en mi [Do#m]auxilio.  #p075.02
+R. [Mi]Señor, date pri[La]sa en socorrerm[Mi]e. Gloria al Padre, y al Hijo, y al Espíritu [Do#m]Santo.  #p075.03
+Como er[La]a en el principio, ah[Si]ora y s[Mi]iempre  #p075.04
+por los siglos de los sigl[La]os. Am[Mi]én. Al[Do#m]e lu  #p075.05
+[Si]u [Mi]ya  #p075.06
+#! «Si» cae en el espacio entre «inicio de línea» y «u»
+-- variante: ReM | melodia: Re Re Do# Si Re
+V. D[Re]ios mío, ven en mi aux[Sim]ilio.  #p075.09
+R. [Re]Señor, date pri[Sol]sa en socorrer[Re]me. Gloria al Padre, y al Hijo, y al Espíritu S[Sim]anto.  #p075.10
+Como era en el prin[Sol]cipio, ah[La]ora y s[Re]iempre por los siglos de los si[Sol]glos. Am[Re]én. A[Sim]lelu [La]u [Re]ya  #p075.11
+#! «La» cae en el espacio entre «Alelu» y «u»
+
+== himno | Himno | de_pie
+rubrica: La primera estrofa está solo en partitura en ambos libros: letra transcrita de las sílabas (sus acordes están sobre el pentagrama y no se cargaron).
+# letra revisada; origen OCR coro: p049, p050
+Inmenso Creador del firmamento,
+que al cielo señalaste sus fronteras,
+separando las aguas que fluían,
+para que juntas no se confundieran.
+~
+Sus cauces respectivos Tú les diste
+a ríos en el cielo y en la tierra,
+y sus olas el fuego dominaron
+para que el suelo no se consumiera
+~
+Infúndenos, ahora, bondadoso,
+el don sagrado de la vida eterna;
+que los viejos errores no nos aten
+con nuevas culpas de malicia nueva
+~
+Los dones de la fe la luz aumenten
+y brille con inmensos resplandores;
+que destruya y disipe lo que es vano
+y que lo falso nunca la de tenga.
+~
+Escucha nuestra voz, oh Padre amado,
+que junto con tu Hijo, Jesucristo,
+y el Espíritu Santo, vida nuestra,
+reinas y reinarás en todo siglo. A-—a- mén.
+-- variante: Mi
+Sus [Mi]cauces respec[La]tivos Tú les d[Si]iste  #p075.13
+a [La]ríos en el c[Si]ielo y en la [Mi]tierra,  #p075.14 #s
+y su[(Sol#m)]s olas el [La]fuego domi[Si]naron  #p075.15
+para que el [La]suelo [Si]no se consum[Mi]iera  #p075.16
+~
+In[Mi]fúndenos, ah[La]ora, bondad[Si]oso,  #p075.17
+el [La]don sagrado [Si]de la vida et[Mi]erna;  #p075.18
+que lo[(Sol#m)]s viejos er[La]rores no nos [Si]aten  #p075.19
+con nuevas c[La]ulpas [Si]de malicia [Mi]nueva  #p075.20
+Los [Mi]dones de la fe la [La]luz aument[Si]en  #p075.21
+y [La]brille con in[Si]mensos respland[Mi]ores;  #p075.22
+que de[(Sol#m)]struya y d[La]isipe lo que es [Si]vano  #p075.23
+y que lo [La]falso n[Si]unca la de[Mi]tenga.  #p075.24
+~
+Es[Mi]cucha nuestra [La]voz, oh Padre ama[Si]do,  #p075.25
+que [La]junto con tu [Si]Hijo, Jesucr[Mi]isto,  #p075.26
+y el E[(Sol#m)]s píritu [La]Santo, vida [Si]nuestra,  #p075.27
+reinas y [La]reina[Si]rás en todo [Mi]siglo. [La]A — a- [Mi]mén.  #p075.28
+
+== salmo | Salmo 10 · El Señor, esperanza del justo | sentado
+rubrica: Dichosos los que tienen hambre y sed de ser justos, porque ellos quedarán saciados. (Mt 5, 6)
+# letra revisada; origen OCR coro: p050
+Ant. El Señor * se complace en los justos.
+~
++ Al Señor me acojo, ¿por qué me decís: +
+“Escapa como un pájaro al monte,
+porque los malvados tensan el arco,
+ajustan las saetas a la cuerda,
+para disparar en la sombra contra los buenos?
+Cuando fallan los cimientos,
+¿qué podrá hacer el justo?”
+Pero el Señor está en su templo santo,
+el Señor tiene su trono en el cielo;
+sus ojos están observando,
+sus pupilas examinan a los hombres.
+~
+El Señor examina a inocentes y culpables,
+y al que ama la violencia, él lo de testa.
+Hará llover sobre los malvados ascuas y azufre,
+les tocará en suerte un viento huracanado.
+~
+Porque el Señor es justo y ama la justicia:
+los buenos verán su rostro.
+~
+# doxología completada desde acordes (el coro dice «Gloria al Padre...»)
+Gloria al Padre y al Hijo,
+y al Espíritu Santo.
+Como era en el principio, ahora y siempre,
+Por los siglos de los siglos. Amén
+~
+Ant. El Señor * se complace en los justos.
+-- variante: Fa#m (sin cejillo)
+Ant. [Fa#m]El Señ[Mi]or * [Re]se complac[(Mi)]e en los [Fa#m]justos.  #p076.02 #v
+~
+Salmo 10 EL SEÑOR ESPERANZA DEL JUSTO  #p076.03
+(Con cejillo en la página siguiente)  #p076.04
+Dichosos los que tienen hambre y sed de ser justos, porque ellos quedarán saciados  #p076.05
+(Mt 5, 6)  #p076.06
+~
++ [Fa#m]Al Señor me acojo, ¿por qué me d[Do#m]ecís: +  #p076.07
+[Fa#m]“Escapa como un pájaro al mont[Si]e,  #p076.08
+[Do#m]porque los malvados tensan el [Fa#m]arco,  #p076.09
+~
+[Fa#m]ajustan las saetas a la cu[Si]erda,  #p076.10
+[Do#m]para disparar en la sombra contra los [Fa#m]buenos?  #p076.11
+[Fa#m]Cuando fallan los cimi[Si]entos,  #p076.12
+[Do#m]¿qué podrá hacer el [Fa#m]justo?”  #p076.13
+~
+[Fa#m]Pero el Señor está en su templo s[Si]anto,  #p076.14
+[Do#m]el Señor tiene su trono en el [Fa#m]cielo;  #p076.15
+[Fa#m]sus ojos están observ[Si]ando,  #p076.16
+[Do#m]sus pupilas examinan a los h[Fa#m]ombres.  #p076.17
+~
+Ant. [Fa#m]El Señ[Mi]or * [Re]se complace [(Mi)]en los [Fa#m]justos.  #p076.18
+[Fa#m]El Señor examina a inocentes y cu[Si]lpables,  #p076.19
+[Do#m]y al que ama la violencia, él lo de[Fa#m]testa.  #p076.20
+[Fa#m]Hará llover sobre los malvados ascuas y a[Si]zufre,  #p076.21
+[Do#m]les tocará en suerte un viento hur[Fa#m]acanado.  #p076.22 #v
+~
+[Fa#m]Porque el Señor es justo y ama la jus[Si]ticia:  #p076.23
+[Do#m]los buenos verán su [Fa#m]rostro.  #p076.24
+~
+[Fa#m]Gloria al Padre y al H[Si]ijo,  #p076.25
+[Do#m]y al Espíritu S[Fa#m]anto.  #p076.26
+[Fa#m]Como era en el principio, ahora y si[Si]empre,  #p076.27
+[Do#m]Por los siglos de los siglos. A[Fa#m]mén  #p076.28
+#! acorde sin línea debajo: «Do#m» en (804,468)
+#! acorde sin línea debajo: «Sim» en (971,468)
+#! acorde sin línea debajo: «Do#m» en (1119,465)
+-- variante: Mim (con cejillo II)
+Ant. [Mim]El Se[Re]ñor * [Do]se complac[(Re)]e en los [Mim]justos.  #p077.01
+Dichosos los que tienen hambre y sed de ser justos, porque ellos quedarán saciados.  #p077.02
+(Mt 5, 6)  #p077.03
+~
++ [Mim]Al Señor me acojo, ¿por qué me de[Sim]cís: +  #p077.04
+[Mim]“Escapa como un pájaro al [La]monte,  #p077.05
+p[Sim]orque los malvados tensan el [Mim]arco,  #p077.06
+~
+[Mim]ajustan las saetas a la c[La]uerda,  #p077.07
+[Sim]para disparar en la sombra contra los [Mim]buenos?  #p077.08
+[Mim]Cuando fallan los cimi[La]entos,  #p077.09
+[Sim]¿qué podrá hacer el j[Mim]usto?”  #p077.10
+~
+[Mim]Pero el Señor está en su templo s[La]anto,  #p077.11
+[Sim]el Señor tiene su trono en el c[Mim]ielo;  #p077.12
+[Mim]sus ojos están observ[La]ando,  #p077.13
+[Sim]sus pupilas examinan a los h[Mim]ombres.  #p077.14
+Ant. [Mim]El Señ[Re]or * [Do]se complac[(Re)]e en los [Mim]justos.  #p077.15 #v
+[Mim]El Señor examina a inocentes y cul[La]pables,  #p077.16
+[Sim]y al que ama la violencia, él lo de[Mim]testa.  #p077.17 #s
+[Mim]Hará llover sobre los malvados ascuas y az[La]ufre,  #p077.18
+[Sim]les tocará en suerte un viento huraca[Mim]nado.  #p077.19
+~
+[Mim]Porque el Señor es justo y ama la just[La]icia:  #p077.20
+[Sim]los buenos verán su r[Mim]ostro.  #p077.21
+~
+[Mim]Gloria al Padre y al [La]Hijo,  #p077.22
+[Sim]y al Espíritu S[Mim]anto.  #p077.23
+[Mim]Como era en el principio, ahora y si[La]empre,  #p077.24
+[Sim]Por los siglos de los siglos. A[Mim]mén  #p077.25
+
+== salmo | Salmo 14 · ¿Quién es justo ante el Señor? | sentado
+rubrica: Os habéis acercado al monte de Sión, ciudad del Dios vivo. (Hb 12, 22)
+# letra revisada; origen OCR coro: p051
+Ant. Dichosos los limpios de corazón, * porque ellos verán a Dios.
+~
+Señor, ¿quién puede hospedarse en tu tienda
+y habitar en tu monte santo?
+~
+Él que procede honradamente
+y practica la justicia,
+el que tiene intenciones leales
+y no calumnia con su lengua,
+~
+el que no hace mal a su prójimo
+ni difama al vecino,
+el que considera despreciable al impío
+y honra a los que temen al Señor,
+1 el que no retracta lo que juró
+2 aún en daño propio,
++ el que no presta dinero a usura +
+3 ni acepta soborno contra el inocente.
+4 El que así obra nunca fallará.
+~
+# doxología completada desde acordes (el coro dice «Gloria al Padre...»)
+Gloria al Padre y al Hijo,
+y al Espíritu Santo.
+Como era en el principio, ahora y siempre,
+Por los siglos de los siglos. Amén
+~
+Ant. Dichosos los limpios de corazón, * porque ellos verán a Dios.
+-- variante: Do (cejillo II sugerido)
+Ant. [Do]Dichosos los limpios de cora[Sol]zón, * [Rem]porque ellos verán a [Sol]Dios.  #p078.02
+Salmo 14 ¿QUIÉN ES JUSTO ANTE EL SEÑOR?  #p078.03
+Os habéis acercado al monte de Sión, ciudad del Dios vivo. (Hb 12,22)  #p078.04
+CEJILLO IT SUGERIDO  #p078.05
+~
+[Do]Señor, ¿quién puede hospedarse en tu [Lam]tienda  #p078.06
+[Do]y habitar en tu monte s[Sol]anto?  #p078.07
+~
+[Do]Él que procede honrada[Lam]mente  #p078.08
+[Do]y practica [Re]la jus[Sol]ticia,  #p078.09
+[Mim]el que tiene intenciones l[Fa]eales  #p078.10
+[Do]y no calumnia con su l[Sol]engua,  #p078.11
+~
+[Do]el que no hace mal a su [Lam]prójimo  #p078.12
+[Do]ni difama [Re]al ve[Sol]cino,  #p078.13
+[Mim]el que considera despreciable al imp[Fa]ío  #p078.14
+[Do]y honra a los que temen al Se[Sol]ñor,  #p078.15
+1 [Do]el que no retracta lo que j[Lam]uró  #p078.16
+2 [Do]aún en [Re]daño [Sol]propio,  #p078.17
++ [Mim]el que no presta dinero a usura +  #p078.18
+3 ni acepta soborno contra el ino[Fa]cente.  #p078.19
+4 [Do]El que así obra nunca fall[Sol]ará.  #p078.20
+~
+[Do]Gloria al Padre y al [Lam]Hijo,  #p078.21
+[Do]y al Espí[Re]ritu S[Sol]anto.  #p078.22
+[Mim]Como era en el principio, ahora y si[Fa]empre,  #p078.23
+[Do]Por los siglos de los siglos. A[Sol]mén  #p078.24 #v
+Ant. [Do]Dichosos los limpios de cora[Sol]zón, * [Rem]porque ellos verán a [Sol]Dios.  #p078.25
+
+== salmo | Cántico Ef 1, 3-10 · El plan divino de la salvación | sentado
+rubrica:
+# letra revisada; origen OCR coro: p052
+Ant. Dios nos ha destinado * en la persona de Cristo a ser sus hijos.
+~
+Bendito sea Dios,
+Padre de nuestro Señor Jesucristo,
+que nos ha bendecido en la persona de Cristo
+con toda clase de bienes espirituales y celestiales.
+~
+Él nos eligió en la persona de Cristo,
+antes de crear el mundo,
+para que fuésemos consagrados
+e irreprochables ante él por el amor.
+~
+Él nos ha destinado en la persona de Cristo,
+por pura iniciativa suya, a ser sus hijos,
+para que la gloria de su gracia,
+que tan generosamente nos ha concedido
+en su querido Hijo,
+redunde en alabanza suya.
+~
++ Por este Hijo, por su sangre, +
+1 hemos recibido la redención,
+2 el perdón de los pecados.
++El tesoro de su gracia, sabiduría y prudencia
+1 ha sido un derroche para con nosotros,
+2 dándonos a conocer el misterio de su voluntad.
++ Éste es el plan +
+1 que había proyectado realizar por Cristo
+2 cuando llegase el momento culminante:
+hacer que todas las cosas tuviesen a Cristo por cabeza,
+las del cielo y las de la tierra.
+~
+# doxología completada desde acordes (el coro dice «Gloria al Padre...»)
+Gloria al Padre y al Hijo,
+y al Espíritu Santo,
+como era en el principio, ahora y siempre,
+por los siglos de los siglos. Amén.
+~
+Ant. Dios nos ha destinado * en la persona de Cristo a ser sus hijos.
+-- variante: Fa#m (sin cejillo)
+Ant. [Fa#m]Dios nos ha desti[Mi]nado * [Re]en la persona de Cristo a ser sus [Fa#m]hijos.  #p079.01
+Cántico Ef 1,3-10 EL PLAN DIVINO DE LA SALVACIÓN  #p079.02
+~
+[Fa#m]Bendito sea Dios,  #p079.03
+[Si]Padre de nuestro Señor Jesucrist[Fa#m]o,  #p079.04
+[Fa#m]que nos ha bendecido en la persona de Cristo  #p079.05
+[Si]con toda clase de bienes espirituales y celesti[Fa#m]ales.  #p079.06 #v
+~
+[Fa#m]El nos eligió en la persona de Cristo,  #p079.07
+2  #p079.08
+[Si]antes de crear el m[Fa#m]undo,  #p079.09
+[Fa#m]para que fuésemos consagrados  #p079.10
+[Si]e irreprochables ante él por el a[Fa#m]mor.  #p079.11
+[Fa#m]Él nos ha destinado en la persona de Cristo,  #p079.12
+[Si]por pura iniciativa suya, a ser sus hi[Fa#m]jos,  #p079.13
+[Fa#m]para que la gloria de su gracia,  #p079.14
+[Si]que tan generosamente nos ha concedi[Fa#m]do  #p079.15
+[Fa#m]en su querido Hijo,  #p079.16
+[Si]redunde en alabanza su[Fa#m]ya.  #p079.17
+[Fa#m]+ Por este Hijo, por su s[Do#m]angre, +  #p079.18
+[Fa#m]1 hemos recibido la redención,  #p079.19
+[Si]2 el perdón de los pec[Fa#m]ados.  #p079.20
+~
+[Fa#m]+El tesoro de su gracia, sabiduría y pru[Do#m]dencia  #p079.21
+[Fa#m]1 ha sido un derroche para con nosotros,  #p079.22
+2 [Si]dándonos a conocer el misterio de su vo[Fa#m]luntad.  #p079.23 #v
+[Fa#m]+ Éste es [Do#m]el plan +  #p079.24
+[Fa#m]1 que había proyectado realizar por Cristo  #p079.25
+[Si]2 cuando llegase el momento culmi[Fa#m]nante:  #p079.26
+[Fa#m]hacer que todas las cosas tuviesen a Cristo por cabeza,  #p079.27
+[Si]las del cielo y las de la ti[Fa#m]erra.  #p079.28
+~
+[Fa#m]Gloria al Padre y al Hijo,  #p079.29
+[Si]y al Espíritu Sant[Fa#m]o,  #p079.30
+[Fa#m]como era en el principio, ahora y siempre,  #p079.31
+[Si]por los siglos de los siglos. Am[Fa#m]én.  #p079.32
+~
+Ant. [Fa#m]Dios nos ha desti[Mi]nado * [Re]en la persona de Cristo a ser sus [Fa#m]hijos.  #p079.33
+#! acorde sin línea debajo: «Do#m» en (773,395)
+#! acorde sin línea debajo: «Sim» en (951,395)
+#! acorde sin línea debajo: «Do#m» en (1069,392)
+-- variante: Mim (con cejillo II)
+Ant. [Mim]Dios nos ha destina[Re]do * [Do]en la persona de Cristo a ser sus hi[Mim]jos.  #p080.01
+Cántico Ef 1,3-10 EL PLAN DIVINO DE LA SALVACIÓN  #p080.02
+~
+[Mim]Bendito sea Dios,  #p080.03
+[La]Padre de nuestro Señor Jesucris[Mim]to,  #p080.04
+[Mim]que nos ha bendecido en la persona de Cristo  #p080.05
+[La]con toda clase de bienes espirituales y celestia[Mim]les.  #p080.06 #v
+[Mim]El nos eligió en la persona de Cristo,  #p080.07
+2  #p080.08
+[La]antes de crear el mund[Mim]o,  #p080.09
+[Mim]para que fuésemos consagrados  #p080.10
+[La]e irreprochables ante él por el a[Mim]mor.  #p080.11
+[Mim]Él nos ha destinado en la persona de Cristo,  #p080.12
+[La]por pura iniciativa suya, a ser sus hi[Mim]jos,  #p080.13
+[Mim]para que la gloria de su gracia,  #p080.14
+[La]que tan generosamente nos ha concedi[Mim]do  #p080.15
+[Mim]en su querido Hijo,  #p080.16
+[La]redunde en alabanza [Mim]suya.  #p080.17
+[Mim]+ Por este Hijo, por su [Sim]sangre, +  #p080.18
+#! «Sim» cae en el espacio entre «su» y «sangre,»
+[Mim]1 hemos recibido la redención,  #p080.19
+[La]2 el perdón de los pec[Mim]ados.  #p080.20
+~
++ [Mim]El tesoro de su gracia, sabiduría y pru[Sim]dencia  #p080.21
+1 [Mim]ha sido un derroche para con nosotros,  #p080.22
+[La]dándonos a conocer el misterio de su volun[Mim]tad.  #p080.23
++ [Mim]Éste es el [Sim]plan +  #p080.24
+1 [Mim]que había proyectado realizar por Cristo  #p080.25
+2 [La]cuando llegase el momento culmi[Mim]nante:  #p080.26
+[Mim]hacer que todas las cosas tuviesen a Cristo por cabeza,  #p080.27
+[La]las del cielo y las de la tie[Mim]rra.  #p080.28
+~
+[Mim]Gloria al Padre y al Hijo,  #p080.29
+[La]y al Espíritu Sant[Mim]o,  #p080.30
+[Mim]como era en el principio, ahora y siempre,  #p080.31 #s
+[La]por los siglos de los siglos. A[Mim]mén.  #p080.32
+~
+Ant. [Mim]Dios nos ha desti[Re]nado * [Do]en la persona de Cristo a [(Re)]ser sus [Mim]hijos.  #p080.33
+
+== lectura | Lectura breve · Colosenses | sentado
+rubrica: De la 1 carta de san Pablo a los Colosenses
+# letra revisada; origen OCR coro: p053
+Llegad a la plenitud en el conocimiento de la voluntad de Dios, con toda sabiduría e inteligencia espiritual. Así caminaréis según el Señor se merece y le agradareis enteramente, dando fruto en toda clase de obras buenas y creciendo en el conocimiento de Dios. Fortalecidos en toda fortaleza, según el poder de su gloria, podréis resistir y perseverar en todo con alegría.
+
+== responsorio-breve | Responsorio breve | sentado
+rubrica: (Sentados; de pie y con inclinación para el Gloria)
+# letra revisada; origen OCR coro: p053
+V. Sáname Señor, porque he pecado contra ti.
+R. Sáname Señor, porque he pecado contra ti.
+V. Yo dije Señor, ten misericordia.
+R. Porque he pecado contra ti.
+V. Gloria al Padre y al Hijo y al Espíritu Santo.
+R. Sáname Señor, porque he pecado contra ti.
+-- variante: Re
+V. S[Re]áname Señor, [Sim]porque he pecado [Sol]contr[La]a ti.  #p081.07
+~
+R. [Re]Sáname Señor, [Sim]porque he pecado [Sol]contr[La]a ti.  #p081.08 #v
+~
+V. [La]Yo dije Señor, ten miseric[Re]ordia.  #p081.09
+~
+R. [Sim]Porque he pecado [Sol]contra [La]ti.  #p081.10
+~
+V. [Re]Gloria al Padre [Sim]y al Hijo y al Es[Sol]píritu Sant[La]o.  #p081.11
+~
+R. [Re]Sáname Señor, [Sim]porque he pecado [Sol]contra [La]ti.  #p081.12 #v
+
+== cantico-evangelico | Cántico evangélico · Magníficat (Lc 1, 46-55) | de_pie
+rubrica: (De pie, vueltos hacia el altar; señal de la cruz al comenzar). La antífona se toma del domingo de la semana del año correspondiente; en caso de no contar con ella, se sugiere la de aquí (solo en partitura: letra transcrita).
+# letra revisada; origen OCR coro: p008, p053
+Ant. Proclama mi alma la grandeza del Señor, porque Dios ha mirado mi humillación.
+~
+Proclama mi alma la grandeza del Señor,
+se alegra mi espíritu en Dios mi salvador;
+porque ha mirado la humillación de su esclava.
+~
+1 Desde ahora me felicitarán todas las generaciones
+3 porque el Poderoso ha hecho obras grandes por mí:
+Su nombre es santo
+y su misericordia llega a sus fieles
+de generación en generación.
+~
+Él hace proezas con su brazo:
+dispersa a los soberbios de corazón,
+derriba del trono a los poderosos
+~
+enaltece a los humildes,
+a los hambrientos los colma de bienes
+y a los ricos los despide vacíos.
+~
+1 Auxilia a Israel su siervo,
+3 acordándose de su misericordia
+1 -como lo había prometido a nuestros padres-
+3 en favor de Abraham y su descendencia por siempre.
+~
+# doxología completada desde acordes (el coro dice «Gloria al Padre...»)
+Gloria al Padre y al Hijo, y al Espíritu Santo, +
+Como era en el principio, ahora y siempre,
+por los siglos de los siglos. Amén.
+~
+Ant. Proclama mi alma la grandeza del Señor, porque Dios ha mirado mi humillación.
+-- variante: Mim
+[Mim]Proclama mi alma la grandeza del Señor, +  #p082.02
+[Do]se alegra mi espíritu en Dios mi salva[Sol]dor;  #p082.03
+[Re]porque ha mirado la humillación de su es[Mim]clava.  #p082.04
+~
+[Mim]Desde ahora me felicitarán todas las generac[Sim]iones,  #p082.05
+[Re]porque el Poderoso ha hecho obras grandes por [Mim]mí:  #p082.06
+[Mim]Su nombre es santo +  #p082.07
+[Do]y su misericordia llega a sus [Sol]fieles  #p082.08
+[Re]de generación en generac[Mim]ión.  #p082.09
+~
+[Mim]El hace proezas con su brazo: +  #p082.10
+[Do]dispersa a los soberbios de cora[Sol]zón,  #p082.11
+[Re]derriba del trono a los podero[Mim]sos  #p082.12
+[Mim]enaltece a los humildes, +  #p082.14 #s
+[Do]a los hambrientos los colma de b[Sol]ienes  #p082.15
+[Re]y a los ricos los despide vac[Mim]íos.  #p082.16
+~
+[Mim]Auxilia a Israel su s[Sim]iervo,  #p082.17 #s
+[Re]acordándose de su miseric[Mim]ordia  #p082.18
+~
+[Mim]-como lo había prometido a nuestros [Sim]padres-  #p082.19
+[Re]en favor de Abraham y su descendencia por [Mim]siempre.  #p082.20
+[Mim]Gloria al Padre y al Hijo, y al Espíritu Santo, +  #p082.21
+C[Do]omo era en el principio, ahora y si[Sol]empre,  #p082.22
+[Re]por los siglos de los siglos. Am[Mim]én.  #p082.23
+
+== preces | Preces | de_pie
+rubrica:
+# letra revisada; origen OCR coro: p053, p054
+Demos gracias a Dios, nuestro Padre, que, recordando siempre su santa alianza, no cesa de bendecirnos, y digámosle con ánimo confiado:
+Trata con bondad a tu pueblo, Señor.
+~
+Salva a tu pueblo, Señor,
+—y bendice a tu heredad.
+~
+Congrega en la unidad a todos los cristianos:
+—para que el mundo crea en Cristo, tu enviado.
+~
+Derrama tu gracia sobre nuestros familiares y amigos:
+—que encuentren en ti, Señor, su verdadera felicidad.
+~
+Muestra tu amor a los agonizantes:
+—que puedan contemplar tu salvación.
+~
+Por el Papa N., por nuestro obispo N. y sus intenciones. (Si no hay otra petición por ellos)
+~
+Bendice y santifica al Movimiento Manquehue, a los monasterios de la Congregación Benedictina Inglesa y a todos los que en el mundo sirven según la Regla de san Benito.
+~
+(Se pueden añadir algunas intenciones libres.)
+~
+Ten piedad de los que han muerto
+—y acógelos en el descanso de Cristo.
+~
+Terminemos nuestra oración con las palabras que nos enseñó Cristo:
+
+== padre-nuestro | Padre Nuestro | de_pie
+rubrica: Solo en partitura en ambos libros: letra transcrita de las sílabas. En el libro de acordes hay dos versiones (MIM y REM) cuyos acordes están sobre el pentagrama y no se cargaron.
+# letra revisada; origen OCR coro: p054
+Padre nuestro que estás en el cielo, santificado sea tu nombre, venga a nosotros tu reino,
+hágase tu voluntad en la tierra como en el cielo. Danos hoy nuestro pan de cada día,
+perdona nuestras ofensas, como también nosotros perdonamos a los que nos ofenden;
+no nos dejes caer en la tentación, y líbranos del mal.
+
+== oracion-final | Oración final | de_pie
+rubrica: «Oremos» y «Amén» se cantan (solo en partitura).
+# letra revisada; origen OCR coro: p054
+Oremos.
+Nuestro humilde servicio, Señor, proclame tu grandeza, y, ya que por nuestra salvación te dignaste mirar la humillación de la Virgen María, te rogamos nos enaltezcas llevándonos a la plenitud de la salvación. Por nuestro Señor Jesucristo tu Hijo. Amén
+~
+V. Bendigamos al Señor.
+R. Demos gracias a Dios.
+~
+V. El Señor está con nosotros.
+R. Y con nuestros hermanos ausentes.

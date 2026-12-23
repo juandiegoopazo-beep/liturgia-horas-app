@@ -1,20 +1,48 @@
 """
 Reemplaza la letra canónica (bloque del coro) de cada parte de un archivo de
-contenido por la versión corregida de canon_domingo_I.py. Las variantes
+contenido por la versión revisada del módulo canon_<dia>.py. Las variantes
 (líneas del libro de acordes) no se tocan.
 
-Uso: python -I scripts/importar/aplicar_canon.py <carpeta_dia> <slug_hora> [...]
+En el canon, cada parte es (rúbrica, [elementos]); un elemento puede ser:
+  - un texto literal (una línea),
+  - "~" (corte de estrofa), "DOX" (doxología ya completada en el archivo),
+  - R("pNNN.LL-pNNN.LL"): líneas tomadas del borrador OCR del coro, a las que se
+    aplican las correcciones sistemáticas de OCR (FIXES comunes + FIXES del día).
+
+Uso: python -I scripts/importar/aplicar_canon.py <carpeta_dia> <borrador_coro.txt> --canon canon_lunes <slug> [...]
 """
 
+import importlib
 import os
 import re
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
-from canon_domingo_I import HORAS  # noqa: E402
+from ocr_fixes import corregir_texto  # noqa: E402
+from generar_fuente import leer_borrador, rango  # noqa: E402
+
+MARCA_DOX = "# doxología completada desde acordes (el coro dice «Gloria al Padre...»)"
 
 
-def aplicar(ruta, partes_canon):
+def expandir(elementos, coro, fixes_dia):
+    out = []
+    for e in elementos:
+        if isinstance(e, tuple) and e and e[0] == "R":
+            for i, t in rango(coro, e[1]):
+                if i is None:
+                    out.append("~")
+                else:
+                    out.append(corregir_texto(t.split("\n")[0], fixes_dia))
+        elif isinstance(e, tuple) and e and e[0] == "J":
+            # prosa: se unen los renglones (cortes de página/ancho) en una sola línea
+            partes = [t.split("\n")[0].strip() for i, t in rango(coro, e[1]) if i is not None]
+            out.append(corregir_texto(" ".join(partes), fixes_dia))
+        else:
+            out.append(e)
+    return out
+
+
+def aplicar(ruta, partes_canon, coro, fixes_dia):
     lineas = open(ruta, encoding="utf-8").read().split("\n")
     inicios = [k for k, l in enumerate(lineas) if l.startswith("== ")]
     if len(inicios) != len(partes_canon):
@@ -24,28 +52,26 @@ def aplicar(ruta, partes_canon):
         bloque = lineas[a:b]
         var = next((k for k, l in enumerate(bloque) if l.startswith("-- variante:")), len(bloque))
         canon_viejo = bloque[2:var]
-        # doxología ya completada (si la hay)
         dox = []
-        if "# doxología completada desde acordes (el coro dice «Gloria al Padre...»)" in canon_viejo:
-            k = canon_viejo.index("# doxología completada desde acordes (el coro dice «Gloria al Padre...»)")
+        if MARCA_DOX in canon_viejo:
+            k = canon_viejo.index(MARCA_DOX)
             for l in canon_viejo[k + 1:]:
                 if l == "~" or "#p" in l or l.startswith("#"):
                     break  # la doxología completada no lleva id de origen
                 dox.append(l)
                 if "Amén" in l:
                     break
-        # ids de origen del bloque viejo, para trazabilidad
         ids = sorted({m for l in canon_viejo for m in re.findall(r"#(p\d{3})\.\d{2}", l)})
-        rubrica, nuevas = partes_canon[n]
+        rubrica, elementos = partes_canon[n]
         salida.append(bloque[0])
         salida.append(f"rubrica: {rubrica}" if rubrica else "rubrica:")
         salida.append(f"# letra revisada; origen OCR coro: {', '.join(ids) or '—'}")
-        for l in nuevas:
+        for l in expandir(elementos, coro, fixes_dia):
             if l == "DOX":
                 if not dox:
                     raise SystemExit(f"{ruta}: parte {n} pide DOX pero no hay doxología completada")
-                salida.append("# doxología completada desde acordes (el coro dice «Gloria al Padre...»)")
-                salida += dox
+                salida.append(MARCA_DOX)
+                salida += [corregir_texto(d, fixes_dia) for d in dox]
             else:
                 salida.append(l)
         salida += bloque[var:]
@@ -55,6 +81,15 @@ def aplicar(ruta, partes_canon):
     print(f"{ruta}: {len(inicios)} partes actualizadas")
 
 
-carpeta = sys.argv[1]
-for slug in sys.argv[2:]:
-    aplicar(os.path.join(carpeta, f"{slug}.txt"), HORAS[slug])
+def main():
+    carpeta, borrador_coro = sys.argv[1], sys.argv[2]
+    i = sys.argv.index("--canon")
+    modulo = importlib.import_module(sys.argv[i + 1])
+    slugs = sys.argv[3:i] + sys.argv[i + 2:]
+    coro = leer_borrador(borrador_coro)
+    for slug in slugs:
+        aplicar(os.path.join(carpeta, f"{slug}.txt"), modulo.HORAS[slug], coro, getattr(modulo, "FIXES", []))
+
+
+if __name__ == "__main__":
+    main()

@@ -2,21 +2,22 @@
 
 | Hora | Partes | Líneas | Variantes | Acordes |
 |---|---|---|---|---|
-| Hora Intermedia · Domingo · Semana I | 9 | 106 | 8 | 213 |
+| Hora Intermedia · Domingo · Semana I | 9 | 106 | 8 | 216 |
 | Laudes · Domingo · Semana I | 13 | 212 | 12 | 482 |
 | I Vísperas · Domingo · Semana I | 11 | 170 | 11 | 406 |
-| II Vísperas · Domingo · Semana I | 12 | 152 | 11 | 231 |
-| **Total** | **45** | **640** | **42** | **1332** |
+| II Vísperas · Domingo · Semana I | 12 | 152 | 11 | 237 |
+| **Total** | **45** | **640** | **42** | **1341** |
 
 Acordes distintos (17): Do, Do#m, Dom, Fa, Fa#m, Fam, La, Lam, Mi, Mim, Re, Rem, Si, Sib, Sim, Sol, Solm
 
-## Casos para revisar (144)
+## Casos para revisar (130)
 
+- texto: 31
 - corregida: 61
 - ocr: 36
-- texto: 45
 - sin-par: 2
 
+- [hora-intermedia, laudes, primeras-visperas, visperas]  — texto: Invocación inicial: el coro dice «Amén. (Aleluya)» y el libro de acordes «Ale lu u ya» silabeado (15 renglones). Los acordes de ese final no se cargan; el resto de la invocación sí.
 - [hora-intermedia · p029.04] Invocación inicial (MiM) — corregida: Línea de acordes corregida en revisión visual (error de OCR): «Como [La]era en el principio, a[Si]hora y [Mi]siempre»
 - [hora-intermedia · p029.04] Invocación inicial (MiM) — corregida: Línea de acordes corregida en revisión visual (error de OCR): «por los siglos de los s[La]iglos. Am[Mi]én. [Do#m]Ale lu [Si]u [Mi]ya.»
 - [hora-intermedia · p029.09] Invocación inicial (ReM) — corregida: Línea de acordes corregida en revisión visual (error de OCR): «Como [Sol]era en el principio, [La]ahora y siem[Re]pre»
@@ -40,15 +41,11 @@ Acordes distintos (17): Do, Do#m, Dom, Fa, Fa#m, Fam, La, Lam, Mi, Mim, Re, Rem,
 - [hora-intermedia · p032.25] Salmo 117 (III) — ocr: «Mim» cae en el espacio entre «al» y «Hijo»
 - [hora-intermedia · p032.28] Salmo 117 (III) (Do) — corregida: Línea de acordes corregida en revisión visual (error de OCR): «[Rem]por los siglos de los si[(Sol)]glos. Am[Do]én.»
 - [hora-intermedia · p033.06] Responsorio breve (Do) — corregida: Línea de acordes corregida en revisión visual (error de OCR): «R. [Rem]Tu fidelidad de generación en g[(Sol)]enerac[Do]ión.»
-- [hora-intermedia · p029.03] Invocación inicial (MiM) — texto: Texto distinto entre ediciones — coro: «Gloria al Padre, y al Hijo, y al Espíritu Santo.» · acordes: «R. Señor, date prisa en socorrerme. Gloria al Padre, y al Hijo, y al Espíritu San to.». Sus 4 acorde(s) no se cargan.
-- [hora-intermedia · p029.04] Invocación inicial (MiM) — texto: Texto distinto entre ediciones — coro: «por los siglos de los siglos. Amén. (Aleluya)» · acordes: «por los siglos de los siglos. Amén. Ale lu u ya.». Sus 5 acorde(s) no se cargan.
-- [hora-intermedia · p029.09] Invocación inicial (ReM) — texto: Texto distinto entre ediciones — coro: «por los siglos de los siglos. Amén. (Aleluya)» · acordes: «por los siglos de los siglos. Amén. Ale lu u ya.». Sus 5 acorde(s) no se cargan.
+- [hora-intermedia · p029.03] Invocación inicial (MiM) — texto: Texto distinto entre ediciones — coro: «Gloria al Padre, y al Hijo, y al Espíritu Santo.» · acordes: «Gloria al Padre, y al Hijo, y al Espíritu San to.». Sus 1 acorde(s) no se cargan.
 - [hora-intermedia · p029.22] Himno (Sim (tono más bajo, cejillo I o II)) — texto: Texto distinto entre ediciones — coro: «y a Jesús Redentor del Universo,» · acordes: «y a Jesús, Redentor del Universo». Sus 2 acorde(s) no se cargan.
 - [hora-intermedia · p029.28] Himno (Rem (tono más alto)) — texto: Texto distinto entre ediciones — coro: «y a Jesús Redentor del Universo,» · acordes: «y a Jesús, Redentor del Universo». Sus 2 acorde(s) no se cargan.
-- [hora-intermedia · p030.00] Salmo 117 (I) · Himno de acción de gracias después de la victoria (Do) — texto: Texto distinto entre ediciones — coro: «Ant. Es bueno refugiarse en el Señor, * porque es eterna su misericordia. Aleluya.» · acordes: «Ant. Es bueno refugiarse en el Señor, * porque es eterna su misericordia. Ale luya.». Sus 7 acorde(s) no se cargan.
 - [hora-intermedia · p032.04] Salmo 117 (III) (Do) — texto: Texto distinto entre ediciones — coro: «Ésta es la puerta del Señor:» · acordes: «Esta es la puerta del Señor:». Sus 2 acorde(s) no se cargan.
 - [hora-intermedia · p032.12] Salmo 117 (III) (Do) — texto: Texto distinto entre ediciones — coro: «Éste es el día en que actuó el Señor:» · acordes: «Este es el día en que actuó el Señor:». Sus 2 acorde(s) no se cargan.
-- [hora-intermedia · p032.29] Salmo 117 (III) (Do) — texto: Texto distinto entre ediciones — coro: «Ant. Es bueno refugiarse en el Señor, * porque es eterna su misericordia. Aleluya.» · acordes: «Ant. Es bueno refugiarse en el Señor, * porque es eterna su misericordia. Ale luya.». Sus 6 acorde(s) no se cargan.
 - [laudes · p016.19] Invitatorio · Salmo 94 (Do) — corregida: Línea de acordes corregida en revisión visual (error de OCR): «4 [Do]y dudaron de mí, aunque habían visto mis [Sol]obras.»
 - [laudes · p016.22] Invitatorio · Salmo 94 (Do) — corregida: Línea de acordes corregida en revisión visual (error de OCR): «[Do]'Es un pueblo de corazón extra[Lam]viado,»
 - [laudes · p016.25] Invitatorio · Salmo 94 (Do) — corregida: Línea de acordes corregida en revisión visual (error de OCR): «[Do]que no entrarán en mi des[Sol]canso' ".»
@@ -79,18 +76,11 @@ Acordes distintos (17): Do, Do#m, Dom, Fa, Fa#m, Fam, La, Lam, Mi, Mim, Re, Rem,
 - [laudes · p024.08] Responsorio breve (Fa) — corregida: Línea de acordes corregida en revisión visual (error de OCR): «V. [Fa]Tú que estás sen[Sib]tado a la der[Do]echa del [Fa]Padre.»
 - [laudes · p025.07] Cántico evangélico · Benedictus (Lc 1, 68-79) (Sol) — corregida: Línea de acordes corregida en revisión visual (error de OCR): «1 [Sol]Es la salvación que nos libra de nuestros e[Mim]nemigos»
 - [laudes · p025.19] Cántico evangélico · Benedictus (Lc 1, 68-79) (Sol) — corregida: Línea de acordes corregida en revisión visual (error de OCR): «1 [Sol]Y a ti, niño, te llamarán profeta del Altísimo, +»
-- [laudes · p017.05] Invocación inicial · Dios mío, ven en mi auxilio (MiM) — texto: Texto distinto entre ediciones — coro: «por los siglos de los siglos. Amén. (Aleluya)» · acordes: «por los siglos de los siglos. Amén. Ale lu u ya». Sus 5 acorde(s) no se cargan.
-- [laudes · p017.12] Invocación inicial · Dios mío, ven en mi auxilio (ReM) — texto: Texto distinto entre ediciones — coro: «por los siglos de los siglos. Amén. (Aleluya)» · acordes: «por los siglos de los siglos. Amén. Ale lu u ya». Sus 5 acorde(s) no se cargan.
 - [laudes · p018.08] Himno (Sol) — texto: Texto distinto entre ediciones — coro: «vencedores, contigo por los siglos.» · acordes: «vencedores, contigo por los siglos..». Sus 3 acorde(s) no se cargan.
 - [laudes · p018.26] Himno (Sol) — sin-par: Línea del libro de acordes sin equivalente en el coro: «A aa- mé -én.». Sus 3 acorde(s) no se cargan.
-- [laudes · p020.02] Cántico Dn 3, 57-88. 56 · Toda la creación alabe al Señor (Rem) — texto: Texto distinto entre ediciones — coro: «Ant. En medio de las llamas, los tres jóvenes, unánimes, cantaban: * “Bendito sea el Señor.” Aleluya.» · acordes: «Ant. En medio de las llamas, los tres jóvenes, unánimes, cantaban: * “Bendito sea el Señor.” Ale luya.». Sus 5 acorde(s) no se cargan.
 - [laudes · p021.13] Cántico Dn 3, 57-88. 56 · Toda la creación alabe al Señor (Rem) — texto: Texto distinto entre ediciones — coro: «Ant. En medio de las llamas, los tres jóvenes, unánimes, cantaban: * “Bendito sea el Señor.” Aleluya.» · acordes: «Ant. En medio de las llamas, los tres jóvenes, unánimes, cantaban: * “Bendito sea el Señor.” Ale-luya.». Sus 5 acorde(s) no se cargan.
-- [laudes · p022.02] Salmo 149 · Alegría de los santos (Dom (sin cejillo)) — texto: Texto distinto entre ediciones — coro: «Ant. Que el pueblo de Dios * se alegre por su Rey. Aleluya.» · acordes: «Ant. Que el pueblo de Dios * se alegre por su Rey. Ale luya.». Sus 5 acorde(s) no se cargan.
-- [laudes · p022.27] Salmo 149 · Alegría de los santos (Dom (sin cejillo)) — texto: Texto distinto entre ediciones — coro: «Ant. Que el pueblo de Dios * se alegre por su Rey. Aleluya.» · acordes: «Ant. Que el pueblo de Dios * se alegre por su Rey. Ale luya.». Sus 5 acorde(s) no se cargan.
-- [laudes · p023.02] Salmo 149 · Alegría de los santos (Sim (con cejillo I)) — texto: Texto distinto entre ediciones — coro: «Ant. Que el pueblo de Dios * se alegre por su Rey. Aleluya.» · acordes: «Ant. Que el pueblo de Dios * se alegre por su Rey. Ale luya.». Sus 6 acorde(s) no se cargan.
 - [laudes · p023.08] Salmo 149 · Alegría de los santos (Sim (con cejillo I)) — texto: Texto distinto entre ediciones — coro: «los hijos de Sion por su Rey.» · acordes: «los hijos de Sión por su Rey.». Sus 3 acorde(s) no se cargan.
 - [laudes · p023.12] Salmo 149 · Alegría de los santos (Sim (con cejillo I)) — texto: Texto distinto entre ediciones — coro: «y adorna con la victoria a los humildes.» · acordes: «y adorna con la victoria a los humildes». Sus 3 acorde(s) no se cargan.
-- [laudes · p023.27] Salmo 149 · Alegría de los santos (Sim (con cejillo I)) — texto: Texto distinto entre ediciones — coro: «Ant. Que el pueblo de Dios * se alegre por su Rey. Aleluya.» · acordes: «Ant. Que el pueblo de Dios * se alegre por su Rey. Ale luya.». Sus 5 acorde(s) no se cargan.
 - [laudes · p024.10] Responsorio breve (Fa) — texto: Texto distinto entre ediciones — coro: «V. Gloria al Padre, y al Hijo, / y al Espíritu Santo.» · acordes: «V. Gloria al Padre y al Hijo, y al Espíritu Santo.». Sus 5 acorde(s) no se cargan.
 - [laudes · p025.01] Cántico evangélico · Benedictus (Lc 1, 68-79) (Sol) — texto: Texto distinto entre ediciones — coro: «Bendito sea el Señor, Dios de Israel,» · acordes: «Bendito sea el Señor, Dios de_lsrael,». Sus 2 acorde(s) no se cargan.
 - [primeras-visperas · p003.06] Invocación inicial (MiM) — corregida: Línea de acordes corregida en revisión visual (error de OCR): «por los siglos de los [La]siglos. A[Mi]mén. [Do#m]Ale lu [Si]u [Mi]ya»
@@ -124,8 +114,6 @@ Acordes distintos (17): Do, Do#m, Dom, Fa, Fa#m, Fam, La, Lam, Mi, Mim, Re, Rem,
 - [primeras-visperas · p009.17] Cántico Flp 2, 6-11 · Cristo, siervo de Dios, en su misterio pascual (La) — corregida: Línea de acordes corregida en revisión visual (error de OCR): «5 Jesucristo es Señor, para gloria de Dio[Mi]s Padre.»
 - [primeras-visperas · p010.07] Responsorio breve — ocr: «Do» cae en el espacio entre «al» y «Espíritu»
 - [primeras-visperas · p011.21] Cántico evangélico · Magníficat (Lc 1, 46-55) (Mim) — corregida: Línea de acordes corregida en revisión visual (error de OCR): «[Mim]Auxilia a Israel su sie[Sim]rvo,»
-- [primeras-visperas · p003.06] Invocación inicial (MiM) — texto: Texto distinto entre ediciones — coro: «por los siglos de los siglos. Amén. (Aleluya)» · acordes: «por los siglos de los siglos. Amén. Ale lu u ya». Sus 5 acorde(s) no se cargan.
-- [primeras-visperas · p003.13] Invocación inicial (ReM) — texto: Texto distinto entre ediciones — coro: «por los siglos de los siglos. Amén. (Aleluya)» · acordes: «por los siglos de los siglos. Amén. Alelu u ya». Sus 5 acorde(s) no se cargan.
 - [primeras-visperas · p004.12] Himno (Mim) — texto: Texto distinto entre ediciones — coro: «y amor filial podamos alabarte.» · acordes: «y amor filial podamos ala-barte.». Sus 4 acorde(s) no se cargan.
 - [primeras-visperas · p004.13] Himno (Mim) — sin-par: Línea del libro de acordes sin equivalente en el coro: «A- mén.». Sus 2 acorde(s) no se cargan.
 - [primeras-visperas · p007.02] Salmo 141 · Oración del hombre abandonado: tú eres mi refugio (Fam (sin cejillo)) — texto: Texto distinto entre ediciones — coro: «Ant. Tú eres mi refugio y mi heredad, Señor, * en el país de la vida.» · acordes: «Ant. Tu eres mi refugio y mi heredad, Señor, * en el país de la vida». Sus 5 acorde(s) no se cargan.
@@ -151,11 +139,9 @@ Acordes distintos (17): Do, Do#m, Dom, Fa, Fa#m, Fam, La, Lam, Mi, Mim, Re, Rem,
 - [visperas · p046.30] Responsorio breve — ocr: acorde sin línea debajo: «Mim» en (1950,1162)
 - [visperas · p047.21] Cántico evangélico · Magníficat (Lc 1, 46-55) (Mim) — corregida: Línea de acordes corregida en revisión visual (error de OCR): «[Mim]Auxilia a Israel su s[Sim]iervo,»
 - [visperas · p035.03] Invocación inicial (MiM) — texto: Texto distinto entre ediciones — coro: «V. Dios mío, ven en mi auxilio.» · acordes: «V. Dios mío, ven en mi au xi lio.». Sus 2 acorde(s) no se cargan.
-- [visperas · p035.04] Invocación inicial (MiM) — texto: Texto distinto entre ediciones — coro: «Gloria al Padre, y al Hijo, y al Espíritu Santo.» · acordes: «R. Señor, date prisa en socorrerme. Gloria al Padre, y al Hijo, y al Espíritu San to.». Sus 4 acorde(s) no se cargan.
-- [visperas · p035.06] Invocación inicial (MiM) — texto: Texto distinto entre ediciones — coro: «por los siglos de los siglos. Amén. (Aleluya)» · acordes: «por los siglos de los siglos. Amén. Ale lu u ya». Sus 5 acorde(s) no se cargan.
+- [visperas · p035.04] Invocación inicial (MiM) — texto: Texto distinto entre ediciones — coro: «Gloria al Padre, y al Hijo, y al Espíritu Santo.» · acordes: «Gloria al Padre, y al Hijo, y al Espíritu San to.». Sus 1 acorde(s) no se cargan.
 - [visperas · p035.11] Invocación inicial (ReM) — texto: Texto distinto entre ediciones — coro: «V. Dios mío, ven en mi auxilio.» · acordes: «V. Dios mío, ven en mi au xi lio.». Sus 2 acorde(s) no se cargan.
-- [visperas · p035.12] Invocación inicial (ReM) — texto: Texto distinto entre ediciones — coro: «Gloria al Padre, y al Hijo, y al Espíritu Santo.» · acordes: «R. Señor, date prisa en socorrerme. Gloria al Padre, y al Hijo, y al Espíritu San to.». Sus 4 acorde(s) no se cargan.
-- [visperas · p035.14] Invocación inicial (ReM) — texto: Texto distinto entre ediciones — coro: «por los siglos de los siglos. Amén. (Aleluya)» · acordes: «por los siglos de los siglos. Amén. Alelu u ya». Sus 5 acorde(s) no se cargan.
+- [visperas · p035.12] Invocación inicial (ReM) — texto: Texto distinto entre ediciones — coro: «Gloria al Padre, y al Hijo, y al Espíritu Santo.» · acordes: «Gloria al Padre, y al Hijo, y al Espíritu San to.». Sus 1 acorde(s) no se cargan.
 - [visperas · p036.16] Himno (Mim) — texto: Texto distinto entre ediciones — coro: «reinas y reinarás en todo siglo. Amén.» · acordes: «reinas y reinarás en todo siglo. A- mén.». Sus 4 acorde(s) no se cargan.
 - [visperas · p051.23] Cántico en Cuaresma: 1 Pe 2, 21b-24 · Pasión voluntaria de Cristo, siervo de Dios (Mim (con cejillo I)) — texto: Texto distinto entre ediciones — coro: «por los siglos de los siglos. Amén.» · acordes: «por los siglos de los siglos. Amén». Sus 1 acorde(s) no se cargan.
 - [visperas · p046.29] Responsorio breve (Mim) — texto: Texto distinto entre ediciones — coro: «V. Gloria al Padre, y al Hijo, / y al Espíritu Santo.» · acordes: «V. Gloria al Padre y al Hijo y al Espíritu Santo.». Sus 3 acorde(s) no se cargan.

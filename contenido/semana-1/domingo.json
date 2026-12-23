@@ -40,6 +40,30 @@
          "orden": 0
         },
         {
+         "linea": 1,
+         "posicion": 1,
+         "desplazamiento": 3,
+         "nombre": "Mi",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 1,
+         "posicion": 3,
+         "desplazamiento": 0,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 1,
+         "posicion": 5,
+         "desplazamiento": 5,
+         "nombre": "Mi",
+         "opcional": false,
+         "orden": 0
+        },
+        {
          "linea": 3,
          "posicion": 1,
          "desplazamiento": 0,
@@ -10006,6 +10030,30 @@
        "nota": null,
        "acordes": [
         {
+         "linea": 1,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Mi",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 1,
+         "posicion": 3,
+         "desplazamiento": 1,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 1,
+         "posicion": 5,
+         "desplazamiento": 4,
+         "nombre": "Mi",
+         "opcional": false,
+         "orden": 0
+        },
+        {
          "linea": 3,
          "posicion": 1,
          "desplazamiento": 0,
@@ -10036,6 +10084,30 @@
        "melodia": "Re Re Do# Si Re",
        "nota": null,
        "acordes": [
+        {
+         "linea": 1,
+         "posicion": 1,
+         "desplazamiento": 4,
+         "nombre": "Re",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 1,
+         "posicion": 3,
+         "desplazamiento": 0,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 1,
+         "posicion": 5,
+         "desplazamiento": 6,
+         "nombre": "Re",
+         "opcional": false,
+         "orden": 0
+        },
         {
          "linea": 3,
          "posicion": 1,

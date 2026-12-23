@@ -1,0 +1,412 @@
+# Hora Intermedia · Lunes · Semana I
+# Fuente: coro: PDF pp. 44–48 · acordes: PDF pp. 66–74
+# Formato: ver scripts/importar/LEEME.md
+
+== invocacion | Invocación inicial | de_pie
+rubrica: (Señal de la cruz)
+# letra revisada; origen OCR coro: p044
+V. Dios mío, ven en mi auxilio.
+R. Señor, date prisa en socorrerme.
+Gloria al Padre, y al Hijo, y al Espíritu Santo.
+Como era en el principio, ahora y siempre
+por los siglos de los siglos. Amén. (Aleluya)
+-- variante: MiM | melodia: Mi Mi Re# Do# Mi
+V. [Mi]Dios mío, ven en mi aux[Do#m]ilio.  #p066.02
+R. Señ[Mi]or, date pri[La]sa en socor[Mi]rerme. Gloria al Padre, y al Hijo, y al Espíritu Santo.  #p066.03
+Como [La]era en el principio, a[Si]hora y [Mi]siempre por los siglos de los [La]siglos. A[Mi]mén.  #p066.04 #s
+Ale lu  #p066.05
+[Si]u [Mi]ya.  #p066.06
+-- variante: ReM | melodia: Re Re Do# Si Re
+V. [Re]Dios mío, ven en mi aux[Sim]ilio.  #p066.08
+R. Señ[Re]or, date [Sol]prisa en socorr[Re]erme. Gloria al Padre, y al Hijo, y al Espíritu S[Sim]anto.  #p066.09
+Como [Sol]era en el principio, [La]ahora y [Re]siempre por los siglos de los [Sol]siglos. Am[Re]én.  #p066.10 #s
+Al[Sim]e lu [La]u [Re]ya.  #p066.11
+#! acorde ilegible «dozm» / «do#mM» en (1896,740)
+#! acorde ilegible «dorm» / «do#mM» en (344,980)
+
+== himno | Himno | de_pie
+rubrica: La primera estrofa está solo en partitura en ambos libros: letra transcrita de las sílabas (sus acordes están sobre el pentagrama y no se cargaron).
+# letra revisada; origen OCR coro: p044
+Tú que riges potente el universo,
+la alternancia de tiempos y sucesos;
+de ti viene el fulgor de la mañana
+y tú das plenitud al mediodía.
+~
+Líbranos del ardor de la discordia,
+del calor de este fuego pernicioso,
+da salud a los cuerpos fatigados
+y la paz verdadera a nuestras almas
+~
+Gloria a ti, Padre Santo Omnipotente,
+y a Jesús, Redentor del Universo,
+al Espíritu, vida de los hombres,
+que en todo lugar reináis y tiempo.
+-- variante: Sim (tono más bajo, cejillo I o II)
+[Sim]Líbranos del a[Mim]rdor de la disc[Sim]ordia,  #p067.04
+~
+del cal[Mi]or de este fuego pern[Sim]icioso,  #p067.05
+~
+da sa[Sol]lud a los cuerpos fatig[La]ados  #p067.06
+~
+y la p[Sol]az verdad[Fa#m]era a nuestras al[Sim]mas  #p067.07
+[Sim]Gloria a ti, Padr[Mim]e Santo Omnipote[Sim]nte,  #p067.09
+~
+y a Jesú[Mi]s, Redentor del Univ[Sim]erso,  #p067.10
+~
+al Es[Sol]píritu, vida de los [La]hombres,  #p067.11
+~
+que en [Sol]todo l[Fa#m]ugar reináis y [Sim]tiempo.  #p067.12
+-- variante: Rem (tono más alto)
+[Rem]Líbranos del [Solm]ardor de la [Rem]discordia,  #p067.19 #v
+~
+del c[Sol]alor de este fuego p[Rem]ernicioso,  #p067.20 #v
+~
+da s[Sib]alud a los cuerpo[Do]s fatigados  #p067.21
+~
+y l[Sib]a paz ver[Lam]dadera a nuestr[Rem]as almas.  #p067.22
+[Rem]Gloria a ti, Padr[Solm]e Santo Omnip[Rem]otente,  #p067.23
+~
+y a Je[Sol]sús, Redentor del [Rem]Universo  #p067.24 #v
+y al E[Sib]spíritu, vida de [Do]los hombres,  #p067.27
+~
+que e[Sib]n todo [Lam]lugar reiná[Rem]is y tiempo.  #p067.28
+#! acorde sin línea debajo: «Fa#m» en (1474,1596)
+#! acorde sin línea debajo: «Sim» en (1624,1596)
+#! acorde sin línea debajo: «Lam» en (2080,3012)
+#! acorde sin línea debajo: «Rem» en (2177,3020)
+
+== salmo | Salmo 18 B · Himno a Dios, autor de la ley | sentado
+rubrica: Sed perfectos como vuestro Padre celestial es perfecto. (Mt 5, 48). No se repite la antífona (primer y segundo salmo de la Hora Intermedia).
+# letra revisada; origen OCR coro: p045, p046
+Ant. La ley del Señor alegra el corazón * y da luz a los ojos.
+~
+La ley del Señor es perfecta
+y es descanso del alma;
+el precepto del Señor es fiel
+e instruye al ignorante;
+los mandatos del Señor son rectos
+y alegran el corazón;
+la norma del Señor es límpida
+y da luz a los ojos;
+~
+la voluntad del Señor es pura
+y eternamente estable;
+los mandamientos del Señor son verdaderos
+y enteramente justos;
+~
+más preciosos que el oro,
+más que el oro fino;
+más dulces que la miel
+de un panal que destila.
+~
+aunque tu siervo vigila
+para guardarlos con cuidado,
+¿quién conoce sus faltas?
+Absuélveme de lo que se me oculta.
+~
+Preserva a tu siervo de la arrogancia,
+para que no me domine:
+así quedaré libre e inocente
+del gran pecado.
+Que te agraden las palabras de mi boca,
+y llegue a tu presencia el meditar de mi corazón,
+Señor, roca mía, redentor mío.
+~
+# doxología completada desde acordes (el coro dice «Gloria al Padre...»)
+Gloria al Padre y al Hijo,
+y al Espíritu Santo.
+Como era en el principio, ahora y siempre,
+por los siglos de los siglos. Amén.
+-- variante: Rem
+Ant. [Rem]La ley del Señor alegra el cora[Rem]zón * [Lam]y da luz a los [Rem]ojos.  #p068.00
+PRIMERO  #p068.01
+SALMO 18 B HIMNO A DIOS, AUTOR DE LA LEY  #p068.02
+Sed perfectos como vuestro Padre celestial es perfecto. (Mt 5,48)  #p068.03
+[Rem]La ley del Señor es perf[Solm]ecta  #p068.04
+[Do]y es descanso del [Fa]alma;  #p068.05
+[Rem]el precepto del Señor es [Solm]fiel  #p068.06
+[Do]e instruye al igno[Rem]rante;  #p068.07
+~
+[Rem]los mandatos del Señor son [Solm]rectos  #p068.08
+[Do]y alegran el coraz[Fa]ón;  #p068.09
+[Rem]la norma del Señor es [Solm]límpida  #p068.10
+[Do]y da luz a los [Rem]ojos;  #p068.11
+~
+[Rem]la voluntad del Señor es [Solm]pura  #p068.12
+[Do]y eternamente es[Fa]table;  #p068.13
+[Rem]los mandamientos del Señor son verdad[Solm]eros  #p068.14
+[Do]y enteramente [Rem]justos;  #p068.15
+~
+[Rem]más preciosos que el [Solm]oro,  #p068.16
+[Do]más que el oro [Fa]fino;  #p068.17
+[Rem]más dulces que la [Solm]miel  #p068.18
+[Do]de un panal que desti[Rem]la.  #p068.19
+[Rem]aunque tu siervo vi[Solm]gila  #p068.20
+[Do]para guardarlos con cuid[Fa]ado,  #p068.21
+[Rem]¿quién conoce sus f[Solm]altas?  #p068.22
+[Do]Absuélveme de lo que se me o[Rem]culta.  #p068.23
+~
+[Rem]Preserva a tu siervo de la arrog[Solm]ancia,  #p068.24
+[Do]para que no me do[Fa]mine:  #p068.25
+[Rem]así quedaré libre e ino[Solm]cente  #p068.26
+[Do]del gran pec[Rem]ado.  #p068.27
+~
+[Rem]Que te agraden las palabras de mi [Solm]boca,  #p068.28
+[Do]y llegue a tu presencia el meditar de mi cora[Fa]zón,  #p068.29
+[Do]Señor, roca mía, redentor [Rem]mío.  #p068.30
+~
+[Rem]Gloria al Padre y al [Solm]Hijo,  #p068.31
+[Do]y al Espíritu Sa[Fa]nto.  #p068.32
+[Rem]Como era en el principio, ahora y s[Solm]iempre,  #p068.33
+[Do]por los siglos de los siglos. Am[Rem]én.  #p068.34
+
+== salmo | Salmo 7 (I) · Oración del justo calumniado | sentado
+rubrica: Mirad que el juez está a las puertas. (Sant 5, 9). No se repite la antífona.
+# letra revisada; origen OCR coro: p046
+Señor, Dios mío, a ti me acojo,
+líbrame de mis perseguidores y sálvame;
+que no me atrapen como leones
+y me desgarren sin remedio.
+~
+Señor, Dios mío: si soy culpable
+si hay crímenes en mis manos,
+si he causado daño a mi amigo,
+si he protegido a un opresor injusto,
+~
+que el enemigo me persiga y me alcance,
+que me pisotee vivo por tierra,
+apretando mi vientre contra el polvo.
+Levántate, Señor, con tu ira,
+álzate con furor contra mis adversarios,
+acude a defenderme,
+en el juicio que has convocado.
+~
+Que te rodee la asamblea de las naciones,
+y pon tu asiento en lo más alto de ella.
+El Señor es juez de los pueblos.
+Júzgame, Señor, según mi justicia,
+según la inocencia que hay en mí.
+Cese la maldad de los culpables,
+y apoya tú al inocente,
+1 tú que sondeas el corazón y las entrañas,
+4 tú, el Dios justo.
+~
+# doxología completada desde acordes (el coro dice «Gloria al Padre...»)
+Gloria al Padre y al Hijo
+y al Espíritu Santo.
+Como era en el principio, ahora y siempre,
+por los siglos de los siglos. Amén.
+-- variante: Dom (sin cejillo)
+[Dom]Señor, Dios mío, a ti me ac[Sib]ojo,  #p069.02
+[Dom]líbrame de mis perseguidores y [Solm]sálvame;  #p069.03 #v
+[Dom]que no me atrapen como l[Fam]eones  #p069.04
+[Sol]y me desgarren sin rem[Dom]edio.  #p069.05
+~
+[Dom]Señor, Dios mío: si soy cul[Sib]pable  #p069.06
+[Dom]si hay crímenes en mis m[Solm]anos,  #p069.07 #v
+[Dom]si he causado daño a mi am[Fam]igo,  #p069.08 #v
+[Sol]si he protegido a un opresor inj[Dom]usto,  #p069.09 #v
+~
+[Dom]que el enemigo me persiga y me al[Sib]cance,  #p069.10 #v
+[Dom]que me pisotee vivo por [Solm]tierra,  #p069.11
+[Sol]apretando mi vientre contra el [Dom]polvo.  #p069.12
+~
+[Dom]Levántate, Señor, con tu [Sib]ira,  #p069.13 #v
+[Dom]álzate con furor contra mis advers[Solm]arios,  #p069.14
+[Dom]acude a defend[Fam]erme,  #p069.15
+[Sol]en el juicio que has convo[Dom]cado.  #p069.16
+Mirad que el juez está a las puertas. (Santiago 5,9)  #p069.17
+~
+[Dom]Que te rodee la asamblea de las nac[Sib]iones,  #p069.18
+[Dom]y pon tu asiento en lo más alto de [Solm]ella.  #p069.19
+[Sol]El Señor es juez de los p[Dom]ueblos.  #p069.20
+~
+[Dom]Júzgame, Señor, según mi just[Sib]icia,  #p069.21
+[Dom]según la inocencia que hay en [Solm]mí.  #p069.22
+[Dom]Cese la maldad de los culpab[Fam]les,  #p069.23
+[Sol]y apoya tú al inoc[Dom]ente,  #p069.24
+~
+[Dom]1 tú que sondeas el corazón y las e[Sib]ntrañas,  #p069.25
+[Sol]4 tú, el Dios [Dom]justo.  #p069.26
+~
+[Dom]Gloria al Padre y al [Sib]Hijo  #p069.27
+[Dom]y al Espíritu S[Solm]anto.  #p069.28
+[Dom]Como era en el principio, ahora y s[Fam]iempre,  #p069.29
+[Sol]por los siglos de los siglos. A[Dom]mén.  #p069.30
+-- variante: Sim (con cejillo I)
+[Sim]Señor, Dios mío, a ti me a[La]cojo,  #p070.02
+[Sim]líbrame de mis perseguidores [Fa#m]y sálvame;  #p070.03
+[Sim]que no me atrapen como l[Mim]eones  #p070.04
+[Fa#m]y me desgarren sin reme[Sim]dio.  #p070.05
+~
+[Sim]Señor, Dios mío: si soy cu[La]lpable  #p070.06
+[Sim]si hay crímenes en mis [Fa#m]manos,  #p070.07
+[Sim]si he causado daño a mi [Mim]amigo,  #p070.08
+[Fa#m]si he protegido a un opresor in[Sim]justo,  #p070.09
+~
+[Sim]que el enemigo me persiga y me a[La]lcance,  #p070.10
+[Sim]que me pisotee vivo po[Fa#m]r tierra,  #p070.11
+[Fa#m]apretando mi vientre contra el [Sim]polvo.  #p070.12
+#! «Sim» cae en el espacio entre «el» y «polvo.»
+~
+[Sim]Levántate, Señor, con tu [La]ira,  #p070.13 #v
+[Sim]álzate con furor contra mis adv[Fa#m]ersarios,  #p070.14
+[Sim]acude a defe[Mim]nderme,  #p070.15
+[Fa#m]en el juicio que has convoca[Sim]do.  #p070.16 #s
+Mirad que el juez está a las puertas. (Santiago 5,9)  #p070.17
+~
+[Sim]Que te rodee la asamblea de las na[La]ciones,  #p070.18
+[Sim]y pon tu asiento en lo más alto [Fa#m]de ella.  #p070.19
+[Fa#m]El Señor es juez de los p[Sim]ueblos.  #p070.20
+~
+[Sim]Júzgame, Señor, según mi just[La]icia,  #p070.21
+[Sim]según la inocencia que hay en [Fa#m]mí.  #p070.22
+[Sim]Cese la maldad de los cul[Mim]pables,  #p070.23
+[Fa#m]y apoya tú al ino[Sim]cente,  #p070.24
+~
+1 [Sim]tú que sondeas el corazón y las [La]entrañas,  #p070.25
+4 [Fa#m]tú, el Dio[Sim]s justo.  #p070.26
+~
+[Sim]Gloria al Padre y al Hi[La]jo  #p070.27
+[Sim]y al Espíritu S[Fa#m]anto.  #p070.28
+[Sim]Como era en el principio, ahora y s[Mim]iempre,  #p070.29
+[Fa#m]por los siglos de los siglos. Am[Sim]én.  #p070.30
+
+== salmo | Salmo 7 (II) | sentado
+rubrica: Mirad que el juez está a las puertas. (Sant 5, 9)
+# letra revisada; origen OCR coro: p047
+Mi escudo es Dios,
+que salva a los rectos de corazón.
+Dios es un juez justo,
+Dios amenaza cada día:
+si no se convierten, afilará su espada,
+tensará el arco y apuntará.
+Apunta sus armas mortíferas,
+prepara sus flechas incendiarias.
+~
+Mirad: el enemigo concibió el crimen,
+está preñado de maldad
+y da a luz el engaño.
+~
+Cavó y ahondó una fosa,
+caiga en la fosa que hizo;
+recaiga su maldad sobre su cabeza,
+baje su violencia sobre su cráneo.
+~
+Yo daré gracias al Señor por su justicia,
+tañendo para el nombre del Señor Altísimo.
+~
+# doxología completada desde acordes (el coro dice «Gloria al Padre...»)
+Gloria al Padre y al Hijo
+y al Espíritu Santo.
+Como era en el principio, ahora y siempre,
+por los siglos de los siglos. Amén.
+~
+Ant. La ley del Señor alegra el corazón * y da luz a los ojos.
+-- variante: Dom (sin cejillo)
+[Dom]Mi escudo es [Sib]Dios,  #p071.03
+[Dom]que salva a los rectos de cora[Solm]zón.  #p071.04
+[Dom]Dios es un juez jus[Fam]to,  #p071.05
+[Sol]Dios amenaza cada [Dom]día:  #p071.06
+~
+[Dom]si no se convierten, afilará su esp[Sib]ada,  #p071.07
+[Dom]tensará el arco y apuntar[Solm]á.  #p071.08
+[Dom]Apunta sus armas mort[Fam]íferas,  #p071.09
+[Sol]prepara sus flechas incend[Dom]iarias.  #p071.10
+~
+[Dom]Mirad: el enemigo concibió el cr[Sib]imen,  #p071.11
+[Dom]está preñado de mal[Solm]dad  #p071.12
+y [Sol]da a luz el enga[Dom]ño.  #p071.13
+Mirad que el juez está a las puertas. (Santiago 5,9)  #p071.14
+~
+[Dom]Cavó y ahondó una [Sib]fosa,  #p071.15
+[Dom]caiga en la fosa que [Solm]hizo;  #p071.16
+[Dom]recaiga su maldad sobre su ca[Fam]beza,  #p071.17
+[Sol]baje su violencia sobre su cr[Dom]áneo.  #p071.18
+~
+[Dom]Yo daré gracias al Señor por su just[Sib]icia,  #p071.19
+t[Sol]añendo para el nombre del Señor Altí[Dom]simo.  #p071.20
+~
+[Dom]Gloria al Padre y al [Sib]Hijo  #p071.21
+[Dom]y al Espíritu S[Solm]anto.  #p071.22
+[Dom]Como era en el principio, ahora y s[Fam]iempre,  #p071.23 #s
+[Sol]por los siglos de los siglos. A[Dom]mén.  #p071.24
+Ant. L[Rem]a ley del Señor alegra el cora[Rem]zón * [Lam]y da luz a los oj[Rem]os.  #p071.25
+#! acorde sin línea debajo: «Sib» en (784,451)
+#! acorde sin línea debajo: «Lab» en (896,453)
+#! acorde sin línea debajo: «Mib» en (1137,451)
+#! acorde sin línea debajo: «Fa» en (984,2877)
+#! acorde sin línea debajo: «Do» en (1111,2877)
+#! acorde sin línea debajo: «Fa» en (674,3117)
+#! acorde sin línea debajo: «Do» en (895,3117)
+-- variante: Sim (con cejillo I)
+[Sim]Mi escudo es [La]Dios,  #p072.03
+[Sim]que salva a los rectos de co[Fa#m]razón.  #p072.04
+[Sim]Dios es un jue[Mim]z justo,  #p072.05
+[Fa#m]Dios amenaza cada [Sim]día:  #p072.06
+~
+[Sim]si no se convierten, afilará su es[La]pada,  #p072.07
+[Sim]tensará el arco y apunt[Fa#m]ará.  #p072.08 #v
+[Sim]Apunta sus armas mort[Mim]íferas,  #p072.09
+[Fa#m]prepara sus flechas incendi[Sim]arias.  #p072.10
+~
+[Sim]Mirad: el enemigo concibió el cri[La]men,  #p072.11
+[Sim]está preñado de mal[Fa#m]dad  #p072.12
+[Fa#m]y da a luz el enga[Sim]ño.  #p072.13
+Mirad que el juez está a las puertas. (Santiago 5,9)  #p072.14
+~
+[Sim]Cavó y ahond[La]ó una fosa,  #p072.15
+[Sim]caiga en la fosa que hiz[Fa#m]o;  #p072.16
+[Sim]recaiga su maldad sobre su [Mim]cabeza,  #p072.17
+[Fa#m]baje su violencia sobre su c[Sim]ráneo.  #p072.18
+~
+[Sim]Yo daré gracias al Señor por su [La]justicia,  #p072.19
+[Fa#m]tañendo para el nombre del Señor [Sim]Altísimo.  #p072.20
+~
+[Sim]Gloria al Padre y al H[La]ijo  #p072.21
+[Sim]y al Espíritu S[Fa#m]anto.  #p072.22
+[Sim]Como era en el principio, ahora y s[Mim]iempre,  #p072.23 #s
+[Fa#m]por los siglos de los siglos. [Sim]Amén.  #p072.24
+Ant. L[Rem]a ley del Señor alegra el cora[Rem]zón * [Lam]y da luz a los oj[Rem]os.  #p072.25
+#! acorde sin línea debajo: «La» en (854,451)
+#! acorde sin línea debajo: «Sol» en (963,453)
+#! acorde sin línea debajo: «Re» en (1139,451)
+#! acorde sin línea debajo: «Fa» en (1101,2912)
+#! acorde sin línea debajo: «Do» en (1228,2912)
+#! acorde sin línea debajo: «Fa» en (791,3152)
+#! acorde sin línea debajo: «Do» en (1012,3152)
+
+== lectura | Lectura breve · St 1, 19-20. 26 | sentado
+rubrica: De la carta de Santiago 1, 19-20.26
+# letra revisada; origen OCR coro: p047
+Sea todo hombre pronto para escuchar, tardo para hablar, remiso para la cólera. El hombre encolerizado no obra lo que agrada a Dios. Quien piensa que sirve a Dios y no refrena su lengua se engaña a sí mismo. No vale nada su religión.
+
+== responsorio-breve | Responsorio breve | sentado
+rubrica: (Sentados; de pie para el Gloria)
+# letra revisada; origen OCR coro: p048
+V. Bendigo al Señor en todo momento.
+R. Su alabanza está siempre en mi boca.
+-- variante: Mim
+V. [Mim]Bendigo al Señor en todo mome[Re]nto.  #p073.06
+~
+R. [Do]Su alabanza está siempre [(Re)]en mi [Mim]boca.  #p073.07
+
+== padre-nuestro | Padre Nuestro | de_pie
+rubrica: Solo en partitura en ambos libros: letra transcrita de las sílabas. En el libro de acordes hay dos versiones (MIM y REM) cuyos acordes están sobre el pentagrama y no se cargaron.
+# letra revisada; origen OCR coro: p048
+Padre nuestro que estás en el cielo, santificado sea tu nombre, venga a nosotros tu reino,
+hágase tu voluntad en la tierra como en el cielo. Danos hoy nuestro pan de cada día,
+perdona nuestras ofensas, como también nosotros perdonamos a los que nos ofenden;
+no nos dejes caer en la tentación, y líbranos del mal.
+
+== oracion-final | Oración final | de_pie
+rubrica: «Oremos» y «Amén» se cantan (solo en partitura).
+# letra revisada; origen OCR coro: p048
+Oremos.
+Señor, tú eres el dueño de la viña y de los sembrados, tú el que repartes las tareas y distribuyes el justo salario a los trabajadores: ayúdanos a soportar el peso del día y el calor de la jornada sin quejarnos nunca de tus planes. Por Cristo nuestro Señor. Amén
+~
+V. Bendigamos al Señor.
+R. Demos gracias a Dios.
+~
+V. El Señor está con nosotros.
+R. Y con nuestros hermanos ausentes.
