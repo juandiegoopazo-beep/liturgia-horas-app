@@ -14,11 +14,14 @@ Los dos libros (coro y acordes) son PDF **sin texto extraíble**: se leen con OC
    se ubica por coordenada sobre la sílaba de abajo (`[Acorde]texto`)
    `python -I scripts/importar/borrador.py <json> <pngs> <salida.txt> [--con-acordes]`
 3. **Archivos fuente** (`contenido/semana-N/<dia>/<hora>.txt`), reconstruidos con
-   `python -I scripts/importar/reconstruir.py <borrador_coro.txt> <borrador_acordes.txt>`, que aplica:
-   - `mapas/semana1_domingo.py` — qué líneas forman cada parte y variante
+   `python -I scripts/importar/reconstruir.py <borrador_coro.txt> <borrador_acordes.txt> --dia <dia> [--ocr-auto]`, que aplica:
+   - `mapas/semana1_<dia>.py` — qué líneas forman cada parte y variante
    - `normalizar_fuente.py` — etiquetas ("Antífona 1:" → "Ant.") y doxología completa
-   - `canon_domingo_I.py` — letra del coro revisada (y lo transcrito desde partitura)
-   - `correcciones_domingo_I.py` — correcciones visuales de las líneas de acordes (`#v`)
+   - `canon_<dia>.py` — letra del coro revisada (y lo transcrito desde partitura); sus `FIXES` y los de
+     `ocr_fixes.py` (palabras pegadas) se aplican a las líneas del OCR y a la doxología copiada
+   - `correcciones_<dia>.py` — correcciones visuales de las líneas de acordes (`#v`)
+   - el canon puede declarar `CORTES` (ids antes de los cuales va un corte de estrofa que el
+     borrador no detectó: renglón normal tras uno ancho, o inicio de página)
 4. **Importador** → filas + lista de revisión
    `node scripts/importar/importar.mjs contenido/semana-1/domingo <salida>`
    - la letra es la del coro; una línea de acordes solo se usa si su texto es

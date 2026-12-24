@@ -1,0 +1,7979 @@
+{
+ "dia": "martes",
+ "horas": [
+  {
+   "slug": "hora-intermedia",
+   "titulo": "Hora Intermedia · Martes · Semana I",
+   "partes": [
+    {
+     "tipo": "invocacion",
+     "titulo": "Invocación inicial",
+     "postura": "de_pie",
+     "rubrica": "(Señal de la cruz)",
+     "lineas": [
+      "V. Dios mío, ven en mi auxilio.",
+      "R. Señor, date prisa en socorrerme.",
+      "Gloria al Padre, y al Hijo, y al Espíritu Santo.",
+      "Como era en el principio, ahora y siempre",
+      "por los siglos de los siglos. Amén. (Aleluya)"
+     ],
+     "variantes": [
+      {
+       "nombre": "MiM",
+       "melodia": "Mi Mi Re# Do# Mi",
+       "nota": null,
+       "acordes": [
+        {
+         "linea": 0,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Mi",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 0,
+         "posicion": 6,
+         "desplazamiento": 0,
+         "nombre": "Do#m",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 1,
+         "posicion": 1,
+         "desplazamiento": 3,
+         "nombre": "Mi",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 1,
+         "posicion": 3,
+         "desplazamiento": 3,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 1,
+         "posicion": 5,
+         "desplazamiento": 6,
+         "nombre": "Mi",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 2,
+         "posicion": 9,
+         "desplazamiento": 0,
+         "nombre": "Do#m",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 3,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 3,
+         "posicion": 5,
+         "desplazamiento": 1,
+         "nombre": "Si",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 3,
+         "posicion": 7,
+         "desplazamiento": 0,
+         "nombre": "Mi",
+         "opcional": false,
+         "orden": 0
+        }
+       ]
+      },
+      {
+       "nombre": "ReM",
+       "melodia": "Re Re Do# Si Re",
+       "nota": null,
+       "acordes": [
+        {
+         "linea": 1,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Re",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 1,
+         "posicion": 3,
+         "desplazamiento": 1,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 1,
+         "posicion": 5,
+         "desplazamiento": 7,
+         "nombre": "Re",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 2,
+         "posicion": 9,
+         "desplazamiento": 0,
+         "nombre": "Sim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 3,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 3,
+         "posicion": 5,
+         "desplazamiento": 0,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 3,
+         "posicion": 7,
+         "desplazamiento": 0,
+         "nombre": "Re",
+         "opcional": false,
+         "orden": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "himno",
+     "titulo": "Himno",
+     "postura": "de_pie",
+     "rubrica": "La primera estrofa está solo en partitura en ambos libros: letra transcrita de las sílabas (sus acordes están sobre el pentagrama y no se cargaron).",
+     "lineas": [
+      "Tú que riges potente el universo,",
+      "la alternancia de tiempos y sucesos;",
+      "de ti viene el fulgor de la mañana",
+      "y tú das plenitud al mediodía.",
+      "",
+      "Líbranos del ardor de la discordia,",
+      "del calor de este fuego pernicioso,",
+      "da salud a los cuerpos fatigados",
+      "y la paz verdadera a nuestras almas",
+      "",
+      "Gloria a ti, Padre Santo Omnipotente,",
+      "y a Jesús, Redentor del Universo,",
+      "al Espíritu, vida de los hombres,",
+      "que en todo lugar reináis y tiempo."
+     ],
+     "variantes": [
+      {
+       "nombre": "Sim (cejillo I o II sugerido, más bajo)",
+       "melodia": null,
+       "nota": null,
+       "acordes": [
+        {
+         "linea": 5,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Sim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 5,
+         "posicion": 2,
+         "desplazamiento": 1,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 5,
+         "posicion": 5,
+         "desplazamiento": 4,
+         "nombre": "Sim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 6,
+         "posicion": 1,
+         "desplazamiento": 3,
+         "nombre": "Mi",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 6,
+         "posicion": 5,
+         "desplazamiento": 4,
+         "nombre": "Sim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 7,
+         "posicion": 1,
+         "desplazamiento": 2,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 7,
+         "posicion": 5,
+         "desplazamiento": 5,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 8,
+         "posicion": 2,
+         "desplazamiento": 1,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 8,
+         "posicion": 3,
+         "desplazamiento": 5,
+         "nombre": "Fa#m",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 8,
+         "posicion": 6,
+         "desplazamiento": 0,
+         "nombre": "Sim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 10,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Sim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 10,
+         "posicion": 3,
+         "desplazamiento": 4,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 10,
+         "posicion": 5,
+         "desplazamiento": 8,
+         "nombre": "Sim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 11,
+         "posicion": 2,
+         "desplazamiento": 4,
+         "nombre": "Mi",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 11,
+         "posicion": 5,
+         "desplazamiento": 4,
+         "nombre": "Sim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 12,
+         "posicion": 1,
+         "desplazamiento": 3,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 12,
+         "posicion": 5,
+         "desplazamiento": 0,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 13,
+         "posicion": 2,
+         "desplazamiento": 0,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 13,
+         "posicion": 3,
+         "desplazamiento": 1,
+         "nombre": "Fa#m",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 13,
+         "posicion": 6,
+         "desplazamiento": 0,
+         "nombre": "Sim",
+         "opcional": false,
+         "orden": 0
+        }
+       ]
+      },
+      {
+       "nombre": "Rem (más alto)",
+       "melodia": null,
+       "nota": null,
+       "acordes": [
+        {
+         "linea": 5,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 5,
+         "posicion": 2,
+         "desplazamiento": 1,
+         "nombre": "Solm",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 5,
+         "posicion": 5,
+         "desplazamiento": 7,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 6,
+         "posicion": 1,
+         "desplazamiento": 2,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 6,
+         "posicion": 5,
+         "desplazamiento": 6,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 7,
+         "posicion": 1,
+         "desplazamiento": 1,
+         "nombre": "Sib",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 7,
+         "posicion": 5,
+         "desplazamiento": 7,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 10,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 10,
+         "posicion": 3,
+         "desplazamiento": 4,
+         "nombre": "Solm",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 10,
+         "posicion": 5,
+         "desplazamiento": 4,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 11,
+         "posicion": 2,
+         "desplazamiento": 2,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 11,
+         "posicion": 5,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 12,
+         "posicion": 1,
+         "desplazamiento": 2,
+         "nombre": "Sib",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 12,
+         "posicion": 5,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 13,
+         "posicion": 1,
+         "desplazamiento": 1,
+         "nombre": "Sib",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 13,
+         "posicion": 3,
+         "desplazamiento": 0,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 13,
+         "posicion": 4,
+         "desplazamiento": 5,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "salmo",
+     "titulo": "Salmo 118, 1-8 · Himno a la revelación de la ley",
+     "postura": "sentado",
+     "rubrica": "El amor de Dios consiste en guardar sus mandamientos. (1 Jn 5, 3). No se repite la antífona (primer y segundo salmo de la Hora Intermedia).",
+     "lineas": [
+      "Ant. Dichoso el que anda * por los senderos del Señor.",
+      "",
+      "Dichoso el que, con vida intachable,",
+      "camina en la voluntad del Señor;",
+      "dichoso el que, guardando sus preceptos,",
+      "lo busca de todo corazón;",
+      "",
+      "el que, sin cometer iniquidad,",
+      "anda por sus senderos.",
+      "",
+      "Tú promulgas tus decretos",
+      "para que se observen exactamente.",
+      "",
+      "Ojalá esté firme mi camino,",
+      "para cumplir tus consignas;",
+      "entonces no sentiré vergüenza",
+      "al mirar tus mandatos.",
+      "",
+      "Te alabaré con sincero corazón",
+      "cuando aprenda tus justos mandamientos.",
+      "Quiero guardar tus leyes exactamente,",
+      "tú no me abandones.",
+      "",
+      "Gloria al Padre y al Hijo",
+      "y al Espíritu Santo,",
+      "como era en el principio, ahora y siempre,",
+      "por los siglos de los siglos. Amén."
+     ],
+     "variantes": [
+      {
+       "nombre": "La (con cejillo I)",
+       "melodia": null,
+       "nota": null,
+       "acordes": [
+        {
+         "linea": 0,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Re",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 0,
+         "posicion": 4,
+         "desplazamiento": 0,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 0,
+         "posicion": 6,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 0,
+         "posicion": 8,
+         "desplazamiento": 7,
+         "nombre": "Sol",
+         "opcional": true,
+         "orden": 0
+        },
+        {
+         "linea": 0,
+         "posicion": 10,
+         "desplazamiento": 2,
+         "nombre": "Re",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 2,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 3,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 4,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Re",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 4,
+         "posicion": 5,
+         "desplazamiento": 4,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 5,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 5,
+         "posicion": 4,
+         "desplazamiento": 5,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 7,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 8,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 8,
+         "posicion": 3,
+         "desplazamiento": 5,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 10,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 11,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 11,
+         "posicion": 4,
+         "desplazamiento": 7,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 13,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 14,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 15,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Re",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 15,
+         "posicion": 3,
+         "desplazamiento": 4,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 16,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 16,
+         "posicion": 3,
+         "desplazamiento": 4,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 18,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 19,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 20,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Re",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 20,
+         "posicion": 4,
+         "desplazamiento": 7,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 21,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 21,
+         "posicion": 3,
+         "desplazamiento": 6,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 23,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 24,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 25,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Re",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 25,
+         "posicion": 7,
+         "desplazamiento": 2,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 26,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 26,
+         "posicion": 6,
+         "desplazamiento": 1,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "salmo",
+     "titulo": "Salmo 12 · Súplica del justo en sus dificultades cotidianas",
+     "postura": "sentado",
+     "rubrica": "El Dios de la esperanza os colme de todo gozo. (Rm 15, 13). No se repite la antífona.",
+     "lineas": [
+      "1 ¿Hasta cuándo, Señor, seguirás olvidándome?",
+      "2 ¿Hasta cuándo me esconderás tu rostro?",
+      "+ ¿Hasta cuándo he de estar preocupado, +",
+      "3 con el corazón apenado todo el día?",
+      "4 ¿Hasta cuándo va a triunfar mi enemigo?",
+      "",
+      "+ Atiende y respóndeme, Señor, Dios mío; +",
+      "1 da luz a mis ojos",
+      "2 para que no me duerma en la muerte,",
+      "3 para que no diga mi enemigo: “Lo he vencido”,",
+      "4 ni se alegre mi adversario de mi fracaso.",
+      "",
+      "1 Porque yo confío en tu misericordia:",
+      "2 alegra mi corazón con tu auxilio,",
+      "4 y cantaré al Señor por el bien que me ha hecho.",
+      "",
+      "Gloria al Padre y al Hijo",
+      "y al Espíritu Santo,",
+      "como era en el principio, ahora y siempre,",
+      "por los siglos de los siglos. Amén."
+     ],
+     "variantes": [
+      {
+       "nombre": "Fam (sin cejillo)",
+       "melodia": null,
+       "nota": null,
+       "acordes": [
+        {
+         "linea": 0,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Fam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 0,
+         "posicion": 5,
+         "desplazamiento": 2,
+         "nombre": "Dom",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 1,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Fam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 1,
+         "posicion": 6,
+         "desplazamiento": 0,
+         "nombre": "Dom",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 3,
+         "posicion": 6,
+         "desplazamiento": 1,
+         "nombre": "Fam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 4,
+         "posicion": 7,
+         "desplazamiento": 2,
+         "nombre": "Sib",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 6,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Fam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 7,
+         "posicion": 4,
+         "desplazamiento": 2,
+         "nombre": "Dom",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 8,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Fam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 8,
+         "posicion": 8,
+         "desplazamiento": 0,
+         "nombre": "Dom",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 9,
+         "posicion": 9,
+         "desplazamiento": 3,
+         "nombre": "Fam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 10,
+         "posicion": 8,
+         "desplazamiento": 4,
+         "nombre": "Sib",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 12,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Fam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 12,
+         "posicion": 6,
+         "desplazamiento": 5,
+         "nombre": "Dom",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 13,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Fam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 13,
+         "posicion": 6,
+         "desplazamiento": 1,
+         "nombre": "Dom",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 14,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Fam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 14,
+         "posicion": 11,
+         "desplazamiento": 0,
+         "nombre": "Sib",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 16,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Fam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 16,
+         "posicion": 5,
+         "desplazamiento": 0,
+         "nombre": "Dom",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 17,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Fam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 17,
+         "posicion": 3,
+         "desplazamiento": 1,
+         "nombre": "Dom",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 18,
+         "posicion": 7,
+         "desplazamiento": 2,
+         "nombre": "Fam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 19,
+         "posicion": 6,
+         "desplazamiento": 2,
+         "nombre": "Sib",
+         "opcional": false,
+         "orden": 0
+        }
+       ]
+      },
+      {
+       "nombre": "Mim (con cejillo I)",
+       "melodia": null,
+       "nota": null,
+       "acordes": [
+        {
+         "linea": 0,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 0,
+         "posicion": 5,
+         "desplazamiento": 7,
+         "nombre": "Sim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 1,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 1,
+         "posicion": 6,
+         "desplazamiento": 0,
+         "nombre": "Sim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 3,
+         "posicion": 6,
+         "desplazamiento": 1,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 4,
+         "posicion": 7,
+         "desplazamiento": 2,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 6,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 7,
+         "posicion": 5,
+         "desplazamiento": 0,
+         "nombre": "Sim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 8,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 8,
+         "posicion": 8,
+         "desplazamiento": 0,
+         "nombre": "Sim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 9,
+         "posicion": 9,
+         "desplazamiento": 2,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 10,
+         "posicion": 8,
+         "desplazamiento": 3,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 12,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 12,
+         "posicion": 6,
+         "desplazamiento": 6,
+         "nombre": "Sim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 13,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 13,
+         "posicion": 6,
+         "desplazamiento": 2,
+         "nombre": "Sim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 14,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 14,
+         "posicion": 11,
+         "desplazamiento": 0,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 16,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 16,
+         "posicion": 5,
+         "desplazamiento": 0,
+         "nombre": "Sim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 17,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 17,
+         "posicion": 3,
+         "desplazamiento": 2,
+         "nombre": "Sim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 18,
+         "posicion": 7,
+         "desplazamiento": 2,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 19,
+         "posicion": 6,
+         "desplazamiento": 2,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "salmo",
+     "titulo": "Salmo 13 · Corrupción y necedad del impío",
+     "postura": "sentado",
+     "rubrica": "Donde abundó el pecado, sobreabundó la gracia. (Rm 5, 20)",
+     "lineas": [
+      "Dice el necio para sí:",
+      "“No hay Dios”.",
+      "Se han corrompido cometiendo abominaciones,",
+      "no hay quien obre bien.",
+      "",
+      "El Señor observa desde el cielo",
+      "a los hijos de Adán,",
+      "para ver si hay alguno sensato",
+      "que busque a Dios.",
+      "",
+      "Todos se extravían",
+      "igualmente obstinados,",
+      "no hay uno que obre bien,",
+      "ni uno sólo.",
+      "",
+      "Pero ¿no aprenderán los malhechores",
+      "que devoran a mi pueblo como pan",
+      "es, y no invocan al Señor?",
+      "",
+      "Pues temblarán de espanto,",
+      "porque Dios está con los justos.",
+      "Podéis burlaros de los planes del desvalido,",
+      "pero el Señor es su refugio.",
+      "",
+      "¡Ojalá venga desde Sión",
+      "la salvación de Israel!",
+      "Cuando el Señor cambie la suerte de su pueblo,",
+      "se alegrará Jacob y gozará Israel.",
+      "",
+      "Gloria al Padre y al Hijo",
+      "y al Espíritu Santo,",
+      "como era en el principio, ahora y siempre,",
+      "por los siglos de los siglos. Amén.",
+      "",
+      "Ant. Dichoso el que anda * por los senderos del Señor."
+     ],
+     "variantes": [
+      {
+       "nombre": "Rem",
+       "melodia": null,
+       "nota": null,
+       "acordes": [
+        {
+         "linea": 0,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 1,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Solm",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 1,
+         "posicion": 2,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 2,
+         "posicion": 4,
+         "desplazamiento": 8,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 3,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 3,
+         "posicion": 4,
+         "desplazamiento": 0,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 5,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 6,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Solm",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 6,
+         "posicion": 4,
+         "desplazamiento": 1,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 7,
+         "posicion": 5,
+         "desplazamiento": 3,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 8,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 8,
+         "posicion": 3,
+         "desplazamiento": 0,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 10,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 11,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Solm",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 11,
+         "posicion": 1,
+         "desplazamiento": 5,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 12,
+         "posicion": 5,
+         "desplazamiento": 0,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 13,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 13,
+         "posicion": 2,
+         "desplazamiento": 1,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 15,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 16,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Solm",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 16,
+         "posicion": 6,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 19,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 20,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Solm",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 20,
+         "posicion": 5,
+         "desplazamiento": 2,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 21,
+         "posicion": 6,
+         "desplazamiento": 7,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 22,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 22,
+         "posicion": 5,
+         "desplazamiento": 3,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 24,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 25,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Solm",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 25,
+         "posicion": 3,
+         "desplazamiento": 2,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 26,
+         "posicion": 8,
+         "desplazamiento": 2,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 27,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 27,
+         "posicion": 5,
+         "desplazamiento": 2,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 29,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 30,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Solm",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 30,
+         "posicion": 3,
+         "desplazamiento": 1,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 31,
+         "posicion": 7,
+         "desplazamiento": 1,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 32,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 32,
+         "posicion": 6,
+         "desplazamiento": 1,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "lectura",
+     "titulo": "Lectura breve · Pr 3, 13-15",
+     "postura": "sentado",
+     "rubrica": "Del libro de los Proverbios 3, 13-15",
+     "lineas": [
+      "Dichoso el que encuentra sabiduría, el que alcanza inteligencia: adquirirla vale más que la plata y su renta más que el oro, es más valiosa que las perlas, ni se le comparan las joyas."
+     ],
+     "variantes": []
+    },
+    {
+     "tipo": "responsorio-breve",
+     "titulo": "Responsorio breve",
+     "postura": "sentado",
+     "rubrica": "(Sentados; de pie para el Gloria)",
+     "lineas": [
+      "V. Te gusta un corazón sincero.",
+      "R. En mi interior me inculcas sabiduría."
+     ],
+     "variantes": [
+      {
+       "nombre": "Fa",
+       "melodia": null,
+       "nota": null,
+       "acordes": [
+        {
+         "linea": 0,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 0,
+         "posicion": 5,
+         "desplazamiento": 5,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 1,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Solm",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 1,
+         "posicion": 6,
+         "desplazamiento": 1,
+         "nombre": "Sib",
+         "opcional": true,
+         "orden": 0
+        },
+        {
+         "linea": 1,
+         "posicion": 6,
+         "desplazamiento": 6,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 1
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "padre-nuestro",
+     "titulo": "Padre Nuestro",
+     "postura": "de_pie",
+     "rubrica": "Solo en partitura en ambos libros: letra transcrita de las sílabas. En el libro de acordes hay dos versiones (MIM y REM) cuyos acordes están sobre el pentagrama y no se cargaron.",
+     "lineas": [
+      "Padre nuestro que estás en el cielo, santificado sea tu nombre, venga a nosotros tu reino,",
+      "hágase tu voluntad en la tierra como en el cielo. Danos hoy nuestro pan de cada día,",
+      "perdona nuestras ofensas, como también nosotros perdonamos a los que nos ofenden;",
+      "no nos dejes caer en la tentación, y líbranos del mal."
+     ],
+     "variantes": []
+    },
+    {
+     "tipo": "oracion-final",
+     "titulo": "Oración final",
+     "postura": "de_pie",
+     "rubrica": "«Oremos» y «Amén» se cantan (solo en partitura).",
+     "lineas": [
+      "Oremos.",
+      "Dios nuestro, que revelaste a Pedro tu plan de salvar a todas las naciones, danos tu gracia para que todas nuestras acciones sean agradables a tus ojos y útiles a tu designio de amor y salvación universal. Por Cristo nuestro Señor. Amén.",
+      "",
+      "V. Bendigamos al Señor.",
+      "R. Demos gracias a Dios.",
+      "",
+      "V. El Señor esté con nosotros.",
+      "R. Y con nuestros hermanos ausentes."
+     ],
+     "variantes": []
+    }
+   ]
+  },
+  {
+   "slug": "laudes",
+   "titulo": "Laudes · Martes · Semana I",
+   "partes": [
+    {
+     "tipo": "invocacion",
+     "titulo": "Invocación inicial · Señor, abre mis labios",
+     "postura": "de_pie",
+     "rubrica": "(Señal de la cruz sobre los labios)",
+     "lineas": [
+      "V. Señor, abre mis labios",
+      "R. Y mi boca proclamará tu alabanza."
+     ],
+     "variantes": [
+      {
+       "nombre": "MiM",
+       "melodia": "Mi Mi Re# Do# Mi",
+       "nota": null,
+       "acordes": [
+        {
+         "linea": 0,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Mi",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 0,
+         "posicion": 4,
+         "desplazamiento": 0,
+         "nombre": "Do#m",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 1,
+         "posicion": 3,
+         "desplazamiento": 0,
+         "nombre": "Mi",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 1,
+         "posicion": 4,
+         "desplazamiento": 9,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 1,
+         "posicion": 6,
+         "desplazamiento": 4,
+         "nombre": "Mi",
+         "opcional": false,
+         "orden": 0
+        }
+       ]
+      },
+      {
+       "nombre": "ReM",
+       "melodia": "Re Re Do# Si Re",
+       "nota": null,
+       "acordes": [
+        {
+         "linea": 0,
+         "posicion": 1,
+         "desplazamiento": 2,
+         "nombre": "Re",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 0,
+         "posicion": 4,
+         "desplazamiento": 0,
+         "nombre": "Sim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 1,
+         "posicion": 3,
+         "desplazamiento": 0,
+         "nombre": "Re",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 1,
+         "posicion": 4,
+         "desplazamiento": 7,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 1,
+         "posicion": 6,
+         "desplazamiento": 3,
+         "nombre": "Re",
+         "opcional": false,
+         "orden": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "invitatorio",
+     "titulo": "Invitatorio · Salmo 94",
+     "postura": "de_pie",
+     "rubrica": null,
+     "lineas": [
+      "Ant. Al Señor, al gran rey * venid adorémosle.",
+      "",
+      "Venid, aclamemos al Señor,",
+      "demos vítores a la Roca que nos salva;",
+      "entremos a su presencia dándole gracias,",
+      "aclamándolo con cantos.",
+      "",
+      "Porque el Señor es un Dios grande,",
+      "soberano de todos los dioses:",
+      "tiene en su mano las simas de la tierra,",
+      "son suyas las cumbres de los montes.",
+      "",
+      "1 Suyo es el mar, porque él lo hizo,",
+      "4 la tierra firme que modelaron sus manos.",
+      "",
+      "Venid, postrémonos por tierra,",
+      "bendiciendo al Señor, creador nuestro.",
+      "Porque él es nuestro Dios.",
+      "y nosotros su pueblo, el rebaño que él guía.",
+      "",
+      "1 Ojalá escuchéis hoy su voz:",
+      "\"No endurezcáis el corazón como en Meribá,",
+      "como el día de Masá en el desierto:",
+      "",
+      "cuando vuestros padres me pusieron a prueba,",
+      "y dudaron de mí, aunque habían visto mis obras.",
+      "",
+      "Durante cuarenta años",
+      "aquella generación me repugnó, y dije:",
+      "",
+      "Es un pueblo de corazón extraviado,",
+      "que no reconoce mi camino;",
+      "por eso he jurado en mi cólera",
+      "que no entrarán en mi descanso”.",
+      "",
+      "Gloria al Padre y al Hijo,",
+      "y al Espíritu Santo.",
+      "Como era en el principio ahora y siempre,",
+      "por los siglos de los siglos. Amén.",
+      "",
+      "Ant. Al Señor, al gran rey * venid adorémosle."
+     ],
+     "variantes": [
+      {
+       "nombre": "Do",
+       "melodia": null,
+       "nota": null,
+       "acordes": [
+        {
+         "linea": 2,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 2,
+         "posicion": 3,
+         "desplazamiento": 3,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 3,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 3,
+         "posicion": 4,
+         "desplazamiento": 0,
+         "nombre": "Re",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 3,
+         "posicion": 7,
+         "desplazamiento": 0,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 4,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 4,
+         "posicion": 5,
+         "desplazamiento": 2,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 5,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 5,
+         "posicion": 2,
+         "desplazamiento": 1,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 7,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 7,
+         "posicion": 6,
+         "desplazamiento": 2,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 8,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 8,
+         "posicion": 2,
+         "desplazamiento": 2,
+         "nombre": "Re",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 8,
+         "posicion": 4,
+         "desplazamiento": 2,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 9,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 9,
+         "posicion": 8,
+         "desplazamiento": 0,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 10,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 10,
+         "posicion": 6,
+         "desplazamiento": 1,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 12,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 12,
+         "posicion": 8,
+         "desplazamiento": 0,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 13,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 13,
+         "posicion": 7,
+         "desplazamiento": 1,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 15,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 15,
+         "posicion": 3,
+         "desplazamiento": 0,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 16,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 16,
+         "posicion": 3,
+         "desplazamiento": 3,
+         "nombre": "Re",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 16,
+         "posicion": 4,
+         "desplazamiento": 1,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 17,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 17,
+         "posicion": 4,
+         "desplazamiento": 0,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 18,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 18,
+         "posicion": 8,
+         "desplazamiento": 0,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 20,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 20,
+         "posicion": 5,
+         "desplazamiento": 0,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 21,
+         "posicion": 0,
+         "desplazamiento": 1,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 21,
+         "posicion": 6,
+         "desplazamiento": 0,
+         "nombre": "Re",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 21,
+         "posicion": 6,
+         "desplazamiento": 4,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 1
+        },
+        {
+         "linea": 22,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 22,
+         "posicion": 7,
+         "desplazamiento": 3,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 24,
+         "posicion": 0,
+         "desplazamiento": 1,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 24,
+         "posicion": 6,
+         "desplazamiento": 2,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 25,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 25,
+         "posicion": 8,
+         "desplazamiento": 0,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 27,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 27,
+         "posicion": 2,
+         "desplazamiento": 2,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 28,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 28,
+         "posicion": 5,
+         "desplazamiento": 0,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 31,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 31,
+         "posicion": 3,
+         "desplazamiento": 0,
+         "nombre": "Re",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 31,
+         "posicion": 4,
+         "desplazamiento": 2,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 32,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 32,
+         "posicion": 6,
+         "desplazamiento": 1,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 33,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 33,
+         "posicion": 5,
+         "desplazamiento": 4,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 35,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 35,
+         "posicion": 5,
+         "desplazamiento": 0,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 36,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 36,
+         "posicion": 2,
+         "desplazamiento": 5,
+         "nombre": "Re",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 36,
+         "posicion": 3,
+         "desplazamiento": 2,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 37,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 37,
+         "posicion": 7,
+         "desplazamiento": 2,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 38,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 38,
+         "posicion": 6,
+         "desplazamiento": 2,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "invocacion",
+     "titulo": "Invocación inicial · Dios mío, ven en mi auxilio",
+     "postura": "de_pie",
+     "rubrica": "Si no es la primera oración del día. (Señal de la cruz)",
+     "lineas": [
+      "V. Dios mío, ven en mi auxilio.",
+      "R. Señor, date prisa en socorrerme.",
+      "Gloria al Padre, y al Hijo, y al Espíritu Santo.",
+      "Como era en el principio, ahora y siempre",
+      "por los siglos de los siglos. Amén. (Aleluya)"
+     ],
+     "variantes": [
+      {
+       "nombre": "MiM",
+       "melodia": "Mi Mi Re# Do# Mi",
+       "nota": null,
+       "acordes": [
+        {
+         "linea": 0,
+         "posicion": 1,
+         "desplazamiento": 1,
+         "nombre": "Mi",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 0,
+         "posicion": 6,
+         "desplazamiento": 2,
+         "nombre": "Do#m",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 1,
+         "posicion": 1,
+         "desplazamiento": 3,
+         "nombre": "Mi",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 1,
+         "posicion": 3,
+         "desplazamiento": 2,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 1,
+         "posicion": 5,
+         "desplazamiento": 6,
+         "nombre": "Mi",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 2,
+         "posicion": 9,
+         "desplazamiento": 0,
+         "nombre": "Do#m",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 3,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 3,
+         "posicion": 5,
+         "desplazamiento": 1,
+         "nombre": "Si",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 3,
+         "posicion": 7,
+         "desplazamiento": 1,
+         "nombre": "Mi",
+         "opcional": false,
+         "orden": 0
+        }
+       ]
+      },
+      {
+       "nombre": "ReM",
+       "melodia": "Re Re Do# Si Re",
+       "nota": null,
+       "acordes": [
+        {
+         "linea": 0,
+         "posicion": 1,
+         "desplazamiento": 1,
+         "nombre": "Re",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 0,
+         "posicion": 6,
+         "desplazamiento": 3,
+         "nombre": "Sim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 1,
+         "posicion": 1,
+         "desplazamiento": 3,
+         "nombre": "Re",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 1,
+         "posicion": 3,
+         "desplazamiento": 0,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 1,
+         "posicion": 5,
+         "desplazamiento": 4,
+         "nombre": "Re",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 2,
+         "posicion": 9,
+         "desplazamiento": 0,
+         "nombre": "Sim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 3,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 3,
+         "posicion": 5,
+         "desplazamiento": 1,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 3,
+         "posicion": 7,
+         "desplazamiento": 1,
+         "nombre": "Re",
+         "opcional": false,
+         "orden": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "himno",
+     "titulo": "Himno",
+     "postura": "de_pie",
+     "rubrica": "La primera estrofa está solo en partitura en ambos libros: letra transcrita de las sílabas (sus acordes están sobre el pentagrama y no se cargaron).",
+     "lineas": [
+      "Oh Jesús tú eres fuente de la vida,",
+      "y la luz que hacia el Padre nos conduce:",
+      "que en la nueva jornada de trabajo,",
+      "a tu Paz se dirijan nuestros pasos.",
+      "",
+      "Ante el mundo seamos testimonio",
+      "de tu Reino de amor y de justicia",
+      "y así crean los hombres que has venido",
+      "en el nombre del Padre a darnos vida.",
+      "",
+      "Gloria a ti, Padre amado, y a tu Hijo,",
+      "el Señor Jesucristo, nuestro hermano,",
+      "y al Espíritu Santo que en nosotros",
+      "glorifica tu nombre por los siglos."
+     ],
+     "variantes": [
+      {
+       "nombre": "Fa",
+       "melodia": null,
+       "nota": null,
+       "acordes": [
+        {
+         "linea": 5,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": true,
+         "orden": 0
+        },
+        {
+         "linea": 5,
+         "posicion": 2,
+         "desplazamiento": 0,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 5,
+         "posicion": 3,
+         "desplazamiento": 1,
+         "nombre": "Sib",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 5,
+         "posicion": 4,
+         "desplazamiento": 5,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 6,
+         "posicion": 2,
+         "desplazamiento": 0,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 6,
+         "posicion": 4,
+         "desplazamiento": 1,
+         "nombre": "Sib",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 6,
+         "posicion": 7,
+         "desplazamiento": 4,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 7,
+         "posicion": 2,
+         "desplazamiento": 0,
+         "nombre": "Solm",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 7,
+         "posicion": 7,
+         "desplazamiento": 2,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 8,
+         "posicion": 2,
+         "desplazamiento": 1,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 8,
+         "posicion": 6,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 8,
+         "posicion": 7,
+         "desplazamiento": 0,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 10,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": true,
+         "orden": 0
+        },
+        {
+         "linea": 10,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 10,
+         "posicion": 4,
+         "desplazamiento": 1,
+         "nombre": "Sib",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 10,
+         "posicion": 8,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 11,
+         "posicion": 1,
+         "desplazamiento": 2,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 11,
+         "posicion": 2,
+         "desplazamiento": 5,
+         "nombre": "Sib",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 11,
+         "posicion": 4,
+         "desplazamiento": 3,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 12,
+         "posicion": 2,
+         "desplazamiento": 3,
+         "nombre": "Solm",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 12,
+         "posicion": 6,
+         "desplazamiento": 2,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 13,
+         "posicion": 0,
+         "desplazamiento": 8,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 13,
+         "posicion": 3,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 13,
+         "posicion": 5,
+         "desplazamiento": 0,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "salmo",
+     "titulo": "Salmo 23 · Entrada solemne de Dios en su templo",
+     "postura": "sentado",
+     "rubrica": "Las puertas del cielo se abren ante Cristo, que como hombre sube al cielo. (S. Ireneo)",
+     "lineas": [
+      "Ant. El hombre de manos inocentes y puro corazón * subirá al monte del Señor.",
+      "",
+      "Del Señor es la tierra y cuánto la llena,",
+      "el orbe y todos sus habitantes:",
+      "él la fundó sobre los mares,",
+      "él la afianzó sobre los ríos.",
+      "",
+      "1 ¿Quién puede subir al monte del Señor?",
+      "4 ¿Quién puede estar en el recinto sacro?",
+      "",
+      "El hombre de manos inocentes",
+      "y puro corazón,",
+      "que no confía en los ídolos",
+      "ni jura contra el prójimo en falso.",
+      "",
+      "1 Ese recibirá la bendición del Señor,",
+      "4 le hará justicia el Dios de salvación.",
+      "",
+      "1 Éste es el grupo que busca al Señor,",
+      "4 que viene a tu presencia, Dios de Jacob.",
+      "",
+      "1 ¡Portones!, alzad los dinteles,",
+      "3 levantaos, puertas antiguas:",
+      "4 va a entrar el Rey de la gloria.",
+      "",
+      "1 ¿Quién es ese Rey de la gloria?",
+      "3 El Señor, héroe valeroso;",
+      "4 el Señor, héroe de la guerra.",
+      "",
+      "¡Portones!, alzad los dinteles,",
+      "levantaos, puertas antiguas:",
+      "va a entrar el Rey de la gloria.",
+      "",
+      "¿Quién es ese Rey de la gloria?",
+      "El Señor, Dios de los ejércitos.",
+      "Él es el Rey de la gloria.",
+      "",
+      "1 Gloria al Padre y al Hijo",
+      "2 y al Espíritu Santo.",
+      "3 Como era en el principio, ahora y siempre,",
+      "4 por los siglos de los siglos. Amén.",
+      "",
+      "Ant. El hombre de manos inocentes y puro corazón * subirá al monte del Señor."
+     ],
+     "variantes": [
+      {
+       "nombre": "La (con cejillo I)",
+       "melodia": null,
+       "nota": null,
+       "acordes": [
+        {
+         "linea": 0,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Re",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 0,
+         "posicion": 8,
+         "desplazamiento": 4,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 0,
+         "posicion": 10,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 0,
+         "posicion": 13,
+         "desplazamiento": 0,
+         "nombre": "Sol",
+         "opcional": true,
+         "orden": 0
+        },
+        {
+         "linea": 0,
+         "posicion": 14,
+         "desplazamiento": 4,
+         "nombre": "Re",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 2,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 3,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 4,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Re",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 4,
+         "posicion": 5,
+         "desplazamiento": 3,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 5,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 5,
+         "posicion": 5,
+         "desplazamiento": 0,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 7,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 8,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 8,
+         "posicion": 7,
+         "desplazamiento": 1,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 10,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 11,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 12,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Re",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 12,
+         "posicion": 5,
+         "desplazamiento": 3,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 13,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 13,
+         "posicion": 6,
+         "desplazamiento": 3,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 15,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 16,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 16,
+         "posicion": 7,
+         "desplazamiento": 5,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 19,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 19,
+         "posicion": 8,
+         "desplazamiento": 1,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 21,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 22,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Re",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 22,
+         "posicion": 3,
+         "desplazamiento": 5,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 23,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 23,
+         "posicion": 8,
+         "desplazamiento": 3,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 25,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 26,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Re",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 26,
+         "posicion": 4,
+         "desplazamiento": 6,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 27,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 27,
+         "posicion": 6,
+         "desplazamiento": 4,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 29,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 30,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Re",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 30,
+         "posicion": 2,
+         "desplazamiento": 4,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 31,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 31,
+         "posicion": 7,
+         "desplazamiento": 4,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 33,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 34,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Re",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 34,
+         "posicion": 5,
+         "desplazamiento": 7,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 35,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 35,
+         "posicion": 6,
+         "desplazamiento": 4,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 37,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 38,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 39,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Re",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 39,
+         "posicion": 8,
+         "desplazamiento": 4,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 40,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 40,
+         "posicion": 7,
+         "desplazamiento": 1,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "salmo",
+     "titulo": "Cántico Tb 13, 1-10 · Esperanza de Israel en Babilonia",
+     "postura": "sentado",
+     "rubrica": "Bendito sea Dios, Padre de nuestro Señor Jesucristo, que en su gran misericordia nos ha hecho nacer de nuevo para una esperanza viva. (1 Pe 1, 3)",
+     "lineas": [
+      "Ant. Ensalzad con vuestras obras * al rey de los siglos.",
+      "",
+      "Bendito sea Dios, que vive eternamente,",
+      "y cuyo reino dura por los siglos:",
+      "",
+      "+ él azota y se compadece, +",
+      "hunde hasta el abismo y saca de él,",
+      "y no hay quien escape de su mano.",
+      "",
+      "Dadle gracias, israelitas, ante los gentiles,",
+      "porque él nos dispersó entre ellos.",
+      "Proclamad allí su grandeza,",
+      "ensalzadlo ante todos los vivientes:",
+      "que él es nuestro Dios y Señor,",
+      "nuestro padre por todos los siglos.",
+      "Él nos azota por nuestros delitos,",
+      "pero se compadecerá de nuevo,",
+      "y os congregará de entre todas las naciones",
+      "por donde estáis dispersados.",
+      "",
+      "+ Si volvéis a él de todo corazón",
+      "y con toda el alma,",
+      "siendo sinceros con él,",
+      "él volverá a vosotros",
+      "y no os ocultará su rostro.",
+      "",
+      "Veréis lo que hará con vosotros,",
+      "le daréis gracias a boca llena,",
+      "bendeciréis al Señor de la justicia",
+      "y ensalzaréis al rey de los siglos.",
+      "",
+      "+ Yo le doy gracias en mi cautiverio,",
+      "anuncio su grandeza y su poder",
+      "a un pueblo pecador.",
+      "",
+      "Convertíos, pecadores,",
+      "obrad rectamente en su presencia:",
+      "quizá os mostrará benevolencia",
+      "y tendrá compasión.",
+      "",
+      "Ensalzaré a mi Dios, al rey del cielo,",
+      "y me alegraré de su grandeza.",
+      "Anuncien todos los pueblos sus maravillas",
+      "y alábenle sus elegidos en Jerusalén",
+      "",
+      "Gloria al Padre, al Hijo,",
+      "y al Espíritu Santo.",
+      "Como era en el principio, ahora y siempre.",
+      "Por los siglos de los siglos. Amén",
+      "",
+      "Ant. Ensalzad con vuestras obras * al rey de los siglos."
+     ],
+     "variantes": [
+      {
+       "nombre": "Rem",
+       "melodia": null,
+       "nota": null,
+       "acordes": [
+        {
+         "linea": 0,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 0,
+         "posicion": 6,
+         "desplazamiento": 0,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 0,
+         "posicion": 10,
+         "desplazamiento": 3,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 2,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 2,
+         "posicion": 5,
+         "desplazamiento": 10,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 3,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Solm",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 3,
+         "posicion": 6,
+         "desplazamiento": 3,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 5,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 5,
+         "posicion": 5,
+         "desplazamiento": 6,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 6,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 6,
+         "posicion": 7,
+         "desplazamiento": 0,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 7,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Solm",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 7,
+         "posicion": 7,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 9,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 9,
+         "posicion": 5,
+         "desplazamiento": 4,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 10,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Solm",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 10,
+         "posicion": 5,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 11,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 11,
+         "posicion": 3,
+         "desplazamiento": 5,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 12,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Solm",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 12,
+         "posicion": 4,
+         "desplazamiento": 4,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 13,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 13,
+         "posicion": 6,
+         "desplazamiento": 3,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 14,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Solm",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 14,
+         "posicion": 5,
+         "desplazamiento": 1,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 15,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 15,
+         "posicion": 5,
+         "desplazamiento": 3,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 16,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Solm",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 16,
+         "posicion": 4,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 17,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 17,
+         "posicion": 7,
+         "desplazamiento": 3,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 18,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Solm",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 18,
+         "posicion": 3,
+         "desplazamiento": 7,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 20,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 20,
+         "posicion": 7,
+         "desplazamiento": 3,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 21,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 21,
+         "posicion": 4,
+         "desplazamiento": 1,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 22,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Solm",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 22,
+         "posicion": 3,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 23,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 23,
+         "posicion": 3,
+         "desplazamiento": 3,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 24,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Solm",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 24,
+         "posicion": 5,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 26,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 26,
+         "posicion": 5,
+         "desplazamiento": 3,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 27,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Solm",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 27,
+         "posicion": 5,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 28,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 28,
+         "posicion": 5,
+         "desplazamiento": 2,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 29,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Solm",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 29,
+         "posicion": 6,
+         "desplazamiento": 1,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 31,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 31,
+         "posicion": 7,
+         "desplazamiento": 5,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 32,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 32,
+         "posicion": 5,
+         "desplazamiento": 3,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 33,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Solm",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 33,
+         "posicion": 3,
+         "desplazamiento": 3,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 35,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 35,
+         "posicion": 1,
+         "desplazamiento": 4,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 36,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Solm",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 36,
+         "posicion": 4,
+         "desplazamiento": 5,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 37,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 37,
+         "posicion": 3,
+         "desplazamiento": 6,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 38,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Solm",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 38,
+         "posicion": 2,
+         "desplazamiento": 6,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 40,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 40,
+         "posicion": 7,
+         "desplazamiento": 1,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 41,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Solm",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 41,
+         "posicion": 5,
+         "desplazamiento": 5,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 42,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 42,
+         "posicion": 5,
+         "desplazamiento": 5,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 43,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Solm",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 43,
+         "posicion": 5,
+         "desplazamiento": 7,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 45,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 45,
+         "posicion": 4,
+         "desplazamiento": 0,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 46,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Solm",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 46,
+         "posicion": 3,
+         "desplazamiento": 2,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 47,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 47,
+         "posicion": 7,
+         "desplazamiento": 3,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 48,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Solm",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 48,
+         "posicion": 6,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "salmo",
+     "titulo": "Salmo 32 · Himno al poder y la providencia de Dios",
+     "postura": "sentado",
+     "rubrica": "Por la Palabra empezaron a existir todas las cosas. (Jn 1, 3)",
+     "lineas": [
+      "Ant. El Señor * merece la alabanza de los buenos.",
+      "",
+      "1 Aclamad, justos, al Señor,",
+      "4 que merece la alabanza de los buenos.",
+      "",
+      "Dad gracias al Señor con la cítara,",
+      "tocad en su honor el arpa de diez cuerdas;",
+      "cantadle un cántico nuevo,",
+      "acompañando vuestra música con aclamaciones:",
+      "",
+      "que la palabra del Señor es sincera,",
+      "y todas sus acciones son leales,",
+      "él ama la justicia y el derecho,",
+      "y su misericordia llena la tierra.",
+      "",
+      "La palabra del Señor hizo el cielo;",
+      "el aliento de su boca, sus ejércitos;",
+      "encierra en un odre las aguas marinas,",
+      "mete en un depósito el océano.",
+      "",
+      "Tema al Señor la tierra entera,",
+      "tiemblen ante él los habitantes del orbe:",
+      "porque él lo dijo, y existió;",
+      "él lo mandó, y surgió.",
+      "",
+      "Los ojos del Señor están puestos en sus fieles,",
+      "en los que esperan en su misericordia,",
+      "para librar sus vidas de la muerte",
+      "y reanimarlos en tiempo de hambre.",
+      "",
+      "Nosotros esperamos en el Señor:",
+      "él es nuestro auxilio y escudo,",
+      "con él se alegra nuestro corazón,",
+      "en su santo nombre confiamos.",
+      "",
+      "Que tu misericordia, Señor, venga sobre nosotros,",
+      "como lo esperamos de ti.",
+      "",
+      "El Señor deshace los planes de las naciones,",
+      "frustra los proyectos de los pueblos;",
+      "pero el plan del Señor subsiste por siempre,",
+      "los proyectos de su corazón, de edad en edad.",
+      "",
+      "1 Dichosa la nación cuyo Dios es el Señor,",
+      "4 el pueblo que él se escogió como heredad.",
+      "",
+      "El Señor mira desde el cielo,",
+      "se fija en todos los hombres;",
+      "desde su morada observa",
+      "a todos los habitantes de la tierra:",
+      "",
+      "él modeló cada corazón,",
+      "y comprende todas sus acciones.",
+      "",
+      "No vence el rey por su gran ejército,",
+      "no escapa el soldado por su mucha fuerza,",
+      "nada valen sus caballos para la victoria,",
+      "ni por su gran ejército se salva.",
+      "",
+      "Gloria al Padre, y al Hijo",
+      "y al Espíritu Santo.",
+      "Como era en el principio, ahora y siempre.",
+      "Por los siglos de los siglos. Amén.",
+      "",
+      "Ant. El Señor * merece la alabanza de los buenos."
+     ],
+     "variantes": [
+      {
+       "nombre": "Do",
+       "melodia": null,
+       "nota": null,
+       "acordes": [
+        {
+         "linea": 0,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 0,
+         "posicion": 2,
+         "desplazamiento": 2,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 0,
+         "posicion": 4,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 0,
+         "posicion": 9,
+         "desplazamiento": 2,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 2,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 2,
+         "posicion": 4,
+         "desplazamiento": 2,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 3,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 3,
+         "posicion": 7,
+         "desplazamiento": 2,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 5,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 5,
+         "posicion": 6,
+         "desplazamiento": 0,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 6,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 7,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 8,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 8,
+         "posicion": 4,
+         "desplazamiento": 6,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 10,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 10,
+         "posicion": 6,
+         "desplazamiento": 3,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 11,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 12,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 13,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 13,
+         "posicion": 5,
+         "desplazamiento": 1,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 15,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 15,
+         "posicion": 6,
+         "desplazamiento": 1,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 16,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 17,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 18,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 18,
+         "posicion": 5,
+         "desplazamiento": 2,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 20,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 20,
+         "posicion": 5,
+         "desplazamiento": 3,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 21,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 22,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 23,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 23,
+         "posicion": 4,
+         "desplazamiento": 4,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 25,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 25,
+         "posicion": 8,
+         "desplazamiento": 0,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 26,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 27,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 28,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 28,
+         "posicion": 5,
+         "desplazamiento": 1,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 30,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 30,
+         "posicion": 4,
+         "desplazamiento": 2,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 31,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 32,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 33,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 33,
+         "posicion": 4,
+         "desplazamiento": 4,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 35,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 35,
+         "posicion": 5,
+         "desplazamiento": 4,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 36,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 36,
+         "posicion": 3,
+         "desplazamiento": 1,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 38,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 38,
+         "posicion": 7,
+         "desplazamiento": 3,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 39,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 40,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 41,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 41,
+         "posicion": 8,
+         "desplazamiento": 2,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 43,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 43,
+         "posicion": 8,
+         "desplazamiento": 2,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 44,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 44,
+         "posicion": 8,
+         "desplazamiento": 4,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 46,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 46,
+         "posicion": 5,
+         "desplazamiento": 0,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 47,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 48,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 49,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 49,
+         "posicion": 6,
+         "desplazamiento": 1,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 51,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 51,
+         "posicion": 3,
+         "desplazamiento": 5,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 52,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 52,
+         "posicion": 4,
+         "desplazamiento": 2,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 54,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 54,
+         "posicion": 7,
+         "desplazamiento": 2,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 55,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 56,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 57,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 57,
+         "posicion": 6,
+         "desplazamiento": 0,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 59,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 59,
+         "posicion": 5,
+         "desplazamiento": 0,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 60,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 61,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 62,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 62,
+         "posicion": 6,
+         "desplazamiento": 1,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 64,
+         "posicion": 1,
+         "desplazamiento": 1,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 64,
+         "posicion": 2,
+         "desplazamiento": 4,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 64,
+         "posicion": 4,
+         "desplazamiento": 2,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 64,
+         "posicion": 9,
+         "desplazamiento": 3,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "lectura",
+     "titulo": "Lectura breve · Rm 13, 11b. 12-13a",
+     "postura": "sentado",
+     "rubrica": "De la carta de san Pablo a los Romanos 13, 11b. 12-13a",
+     "lineas": [
+      "Ya es hora que despertéis del sueño. La noche va pasando, el día está encima; desnudémonos, pues, de las obras de las tinieblas y vistámonos de las armas de la luz. Andemos como en pleno día, con dignidad."
+     ],
+     "variantes": []
+    },
+    {
+     "tipo": "responsorio-breve",
+     "titulo": "Responsorio breve",
+     "postura": "sentado",
+     "rubrica": "(Sentados; de pie y con inclinación para el Gloria)",
+     "lineas": [
+      "V. Dios mío mi escudo y peña / en que me amparo.",
+      "R. Dios mío mi escudo y peña / en que me amparo.",
+      "V. Mi alcázar mi libertador.",
+      "R. en que me amparo.",
+      "V. Gloria al Padre, y al Hijo, / y al Espíritu Santo.",
+      "R. Dios mío mi escudo y peña / en que me amparo."
+     ],
+     "variantes": [
+      {
+       "nombre": "Dom",
+       "melodia": null,
+       "nota": null,
+       "acordes": [
+        {
+         "linea": 0,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Dom",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 0,
+         "posicion": 9,
+         "desplazamiento": 0,
+         "nombre": "Fam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 0,
+         "posicion": 11,
+         "desplazamiento": 2,
+         "nombre": "Dom",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 1,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Dom",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 1,
+         "posicion": 9,
+         "desplazamiento": 0,
+         "nombre": "Fam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 1,
+         "posicion": 11,
+         "desplazamiento": 1,
+         "nombre": "Dom",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 2,
+         "posicion": 2,
+         "desplazamiento": 2,
+         "nombre": "Sib",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 2,
+         "posicion": 4,
+         "desplazamiento": 4,
+         "nombre": "Dom",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 3,
+         "posicion": 3,
+         "desplazamiento": 0,
+         "nombre": "Fam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 3,
+         "posicion": 4,
+         "desplazamiento": 3,
+         "nombre": "Dom",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 5,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Dom",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 5,
+         "posicion": 9,
+         "desplazamiento": 0,
+         "nombre": "Fam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 5,
+         "posicion": 11,
+         "desplazamiento": 1,
+         "nombre": "Dom",
+         "opcional": false,
+         "orden": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "cantico-evangelico",
+     "titulo": "Cántico evangélico · Benedictus (Lc 1, 68-79)",
+     "postura": "de_pie",
+     "rubrica": "(De pie, vueltos hacia el altar; señal de la cruz al comenzar). La antífona se toma del domingo de la semana del año correspondiente; en caso de no contar con ella, se sugiere la de aquí (solo en partitura: letra transcrita).",
+     "lineas": [
+      "Ant. El Señor nos suscitó una fuerza de salvación, según lo había predicho por boca de sus profetas.",
+      "",
+      "Bendito sea el Señor, Dios de Israel,",
+      "porque ha visitado y redimido a su pueblo,",
+      "suscitándonos una fuerza de salvación",
+      "en la casa de David, su siervo,",
+      "según lo había predicho desde antiguo",
+      "por boca de sus santos profetas.",
+      "",
+      "1 Es la salvación que nos libra de nuestros enemigos",
+      "2 y de la mano de todos los que nos odian;",
+      "1 ha realizado así la misericordia que tuvo",
+      "con nuestros padres, +",
+      "recordando su santa alianza",
+      "2 y el juramento que juró a nuestro padre Abraham.",
+      "",
+      "Para concedernos que, libres de temor,",
+      "arrancados de la mano de los enemigos,",
+      "le sirvamos con santidad y justicia,",
+      "en su presencia, todos nuestros días.",
+      "",
+      "1 Y a ti, niño, te llamarán profeta del Altísimo, +",
+      "porque irás delante del Señor",
+      "2 a preparar sus caminos,",
+      "1 anunciando a su pueblo la salvación,",
+      "2 el perdón de sus pecados.",
+      "",
+      "Por la entrañable misericordia de nuestro Dios,",
+      "nos visitará el sol que nace de lo alto,",
+      "para iluminar a los que viven en tiniebla",
+      "y en sombra de muerte,",
+      "para guiar nuestros pasos",
+      "por el camino de la paz.",
+      "",
+      "Gloria al Padre, y al Hijo,",
+      "y al Espíritu Santo.",
+      "Como era en el principio ahora y siempre,",
+      "por los siglos de los siglos. Amén.",
+      "",
+      "Ant. El Señor nos suscitó una fuerza de salvación, según lo había predicho por boca de sus profetas."
+     ],
+     "variantes": [
+      {
+       "nombre": "Sol",
+       "melodia": null,
+       "nota": null,
+       "acordes": [
+        {
+         "linea": 3,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 3,
+         "posicion": 7,
+         "desplazamiento": 3,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 4,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 4,
+         "posicion": 4,
+         "desplazamiento": 5,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 5,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 5,
+         "posicion": 6,
+         "desplazamiento": 5,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 6,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 6,
+         "posicion": 5,
+         "desplazamiento": 4,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 7,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 7,
+         "posicion": 5,
+         "desplazamiento": 5,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 9,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 9,
+         "posicion": 9,
+         "desplazamiento": 2,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 10,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 10,
+         "posicion": 10,
+         "desplazamiento": 2,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 14,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 14,
+         "posicion": 9,
+         "desplazamiento": 1,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 16,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 16,
+         "posicion": 5,
+         "desplazamiento": 1,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 17,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 17,
+         "posicion": 6,
+         "desplazamiento": 5,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 18,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 18,
+         "posicion": 5,
+         "desplazamiento": 4,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 19,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 19,
+         "posicion": 5,
+         "desplazamiento": 0,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 21,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 22,
+         "posicion": 4,
+         "desplazamiento": 2,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 23,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 23,
+         "posicion": 4,
+         "desplazamiento": 5,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 24,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 24,
+         "posicion": 6,
+         "desplazamiento": 5,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 25,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 25,
+         "posicion": 5,
+         "desplazamiento": 4,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 27,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 27,
+         "posicion": 5,
+         "desplazamiento": 6,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 28,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 28,
+         "posicion": 8,
+         "desplazamiento": 0,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 29,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 29,
+         "posicion": 7,
+         "desplazamiento": 4,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 30,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 30,
+         "posicion": 4,
+         "desplazamiento": 5,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 31,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 31,
+         "posicion": 3,
+         "desplazamiento": 1,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 32,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 32,
+         "posicion": 5,
+         "desplazamiento": 0,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 34,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 34,
+         "posicion": 5,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 35,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 35,
+         "posicion": 3,
+         "desplazamiento": 3,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 36,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 36,
+         "posicion": 7,
+         "desplazamiento": 3,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 37,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 37,
+         "posicion": 6,
+         "desplazamiento": 1,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "preces",
+     "titulo": "Preces · Kyrie eleison",
+     "postura": "de_pie",
+     "rubrica": "Kyrie y respuesta a las preces: solo en partitura en el libro de coro (letra transcrita).",
+     "lineas": [
+      "Kyrie eleison.",
+      "Christe eleison.",
+      "Kyrie eleison.",
+      "",
+      "Respuesta a las preces: Señor, escúchanos."
+     ],
+     "variantes": []
+    },
+    {
+     "tipo": "padre-nuestro",
+     "titulo": "Padre Nuestro",
+     "postura": "de_pie",
+     "rubrica": "Solo en partitura en ambos libros: letra transcrita de las sílabas. En el libro de acordes hay dos versiones (MIM y REM) cuyos acordes están sobre el pentagrama y no se cargaron.",
+     "lineas": [
+      "Padre nuestro que estás en el cielo, santificado sea tu nombre, venga a nosotros tu reino,",
+      "hágase tu voluntad en la tierra como en el cielo. Danos hoy nuestro pan de cada día,",
+      "perdona nuestras ofensas, como también nosotros perdonamos a los que nos ofenden;",
+      "no nos dejes caer en la tentación, y líbranos del mal."
+     ],
+     "variantes": []
+    },
+    {
+     "tipo": "oracion-final",
+     "titulo": "Oración final",
+     "postura": "de_pie",
+     "rubrica": "«Oremos» y «Amén» se cantan (solo en partitura).",
+     "lineas": [
+      "Oremos.",
+      "Escucha, Señor, nuestra oración matutina y con la luz de tu misericordia alumbra la oscuridad de nuestro corazón: para que, habiendo sido iluminados por tu claridad, no andemos nunca tras las obras de las tinieblas. Por nuestro Señor Jesucristo, tu Hijo.. Amén.",
+      "",
+      "V. Bendigamos al Señor.",
+      "R. Demos gracias a Dios.",
+      "",
+      "V. El Señor está con nosotros.",
+      "R. Y con nuestros hermanos ausentes."
+     ],
+     "variantes": []
+    }
+   ]
+  },
+  {
+   "slug": "visperas",
+   "titulo": "Vísperas · Martes · Semana I",
+   "partes": [
+    {
+     "tipo": "invocacion",
+     "titulo": "Invocación inicial",
+     "postura": "de_pie",
+     "rubrica": "(Señal de la cruz)",
+     "lineas": [
+      "V. Dios mío, ven en mi auxilio.",
+      "R. Señor, date prisa en socorrerme.",
+      "Gloria al Padre, y al Hijo, y al Espíritu Santo.",
+      "Como era en el principio, ahora y siempre",
+      "por los siglos de los siglos. Amén. (Aleluya)"
+     ],
+     "variantes": [
+      {
+       "nombre": "MiM",
+       "melodia": "Mi Mi Re# Do# Mi",
+       "nota": null,
+       "acordes": [
+        {
+         "linea": 0,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Mi",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 0,
+         "posicion": 6,
+         "desplazamiento": 0,
+         "nombre": "Do#m",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 1,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Mi",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 1,
+         "posicion": 3,
+         "desplazamiento": 3,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 1,
+         "posicion": 5,
+         "desplazamiento": 9,
+         "nombre": "Mi",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 2,
+         "posicion": 9,
+         "desplazamiento": 0,
+         "nombre": "Do#m",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 3,
+         "posicion": 1,
+         "desplazamiento": 2,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 3,
+         "posicion": 5,
+         "desplazamiento": 1,
+         "nombre": "Si",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 3,
+         "posicion": 7,
+         "desplazamiento": 1,
+         "nombre": "Mi",
+         "opcional": false,
+         "orden": 0
+        }
+       ]
+      },
+      {
+       "nombre": "ReM",
+       "melodia": "Re Re Do# Si Re",
+       "nota": null,
+       "acordes": [
+        {
+         "linea": 0,
+         "posicion": 1,
+         "desplazamiento": 1,
+         "nombre": "Re",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 0,
+         "posicion": 6,
+         "desplazamiento": 3,
+         "nombre": "Sim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 1,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Re",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 1,
+         "posicion": 3,
+         "desplazamiento": 0,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 1,
+         "posicion": 5,
+         "desplazamiento": 4,
+         "nombre": "Re",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 2,
+         "posicion": 9,
+         "desplazamiento": 0,
+         "nombre": "Sim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 3,
+         "posicion": 1,
+         "desplazamiento": 2,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 3,
+         "posicion": 5,
+         "desplazamiento": 0,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 3,
+         "posicion": 7,
+         "desplazamiento": 1,
+         "nombre": "Re",
+         "opcional": false,
+         "orden": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "himno",
+     "titulo": "Himno",
+     "postura": "de_pie",
+     "rubrica": "La primera estrofa está solo en partitura en ambos libros: letra transcrita de las sílabas (sus acordes están sobre el pentagrama y no se cargaron).",
+     "lineas": [
+      "Oh Creador fecundo de la tierra,",
+      "que contuviste el ímpetu del agua,",
+      "y separándola de este suelo,",
+      "al mundo diste firme consistencia.",
+      "",
+      "Para hacerlo capaz de dar simientes;",
+      "de producir las flores más variadas;",
+      "de llenarse de frutos generosos",
+      "y de cubrirse de praderas gratas.",
+      "",
+      "Renueva con la savia de tu gracia",
+      "la sequedad de la higuera estéril",
+      "y mientras dure el sol de este día",
+      "tus siervos no defrauden tu paciencia.",
+      "",
+      "Que cumplan tus preceptos,",
+      "que dan vida,de toda cosa mala se alejen,",
+      "y al sentir el gozo de tus bienes,",
+      "se aparten de las obras de la muerte.",
+      "",
+      "Gloria a ti, Padre eterno en los cielos,",
+      "que por tu Verbo hiciste el universo,",
+      "lo vistes con vida por tu Espíritu,",
+      "ahora y en los siglos infinitos."
+     ],
+     "variantes": [
+      {
+       "nombre": "Fa (sin cejillo)",
+       "melodia": null,
+       "nota": null,
+       "acordes": [
+        {
+         "linea": 5,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 5,
+         "posicion": 5,
+         "desplazamiento": 3,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 6,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Sib",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 6,
+         "posicion": 3,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 6,
+         "posicion": 5,
+         "desplazamiento": 6,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 7,
+         "posicion": 4,
+         "desplazamiento": 4,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 8,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Sib",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 8,
+         "posicion": 3,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": true,
+         "orden": 0
+        },
+        {
+         "linea": 8,
+         "posicion": 5,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 10,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 10,
+         "posicion": 6,
+         "desplazamiento": 1,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 12,
+         "posicion": 7,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 13,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Sib",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 13,
+         "posicion": 3,
+         "desplazamiento": 2,
+         "nombre": "Do",
+         "opcional": true,
+         "orden": 0
+        },
+        {
+         "linea": 13,
+         "posicion": 5,
+         "desplazamiento": 2,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 15,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 17,
+         "posicion": 7,
+         "desplazamiento": 1,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 18,
+         "posicion": 1,
+         "desplazamiento": 1,
+         "nombre": "Sib",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 18,
+         "posicion": 4,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": true,
+         "orden": 0
+        },
+        {
+         "linea": 18,
+         "posicion": 7,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 20,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 20,
+         "posicion": 7,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 21,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Sib",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 21,
+         "posicion": 4,
+         "desplazamiento": 2,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 21,
+         "posicion": 6,
+         "desplazamiento": 6,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 22,
+         "posicion": 6,
+         "desplazamiento": 2,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 23,
+         "posicion": 0,
+         "desplazamiento": 3,
+         "nombre": "Sib",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 23,
+         "posicion": 4,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": true,
+         "orden": 0
+        },
+        {
+         "linea": 23,
+         "posicion": 5,
+         "desplazamiento": 2,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        }
+       ]
+      },
+      {
+       "nombre": "Mi (con cejillo I)",
+       "melodia": null,
+       "nota": null,
+       "acordes": [
+        {
+         "linea": 5,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Mi",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 5,
+         "posicion": 5,
+         "desplazamiento": 2,
+         "nombre": "Si",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 6,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 6,
+         "posicion": 3,
+         "desplazamiento": 0,
+         "nombre": "Si",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 6,
+         "posicion": 5,
+         "desplazamiento": 6,
+         "nombre": "Mi",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 7,
+         "posicion": 4,
+         "desplazamiento": 4,
+         "nombre": "Si",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 8,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 8,
+         "posicion": 3,
+         "desplazamiento": 0,
+         "nombre": "Si",
+         "opcional": true,
+         "orden": 0
+        },
+        {
+         "linea": 8,
+         "posicion": 5,
+         "desplazamiento": 0,
+         "nombre": "Do#m",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 10,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Mi",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 10,
+         "posicion": 6,
+         "desplazamiento": 1,
+         "nombre": "Si",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 12,
+         "posicion": 7,
+         "desplazamiento": 0,
+         "nombre": "Si",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 13,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 13,
+         "posicion": 3,
+         "desplazamiento": 2,
+         "nombre": "Si",
+         "opcional": true,
+         "orden": 0
+        },
+        {
+         "linea": 13,
+         "posicion": 5,
+         "desplazamiento": 2,
+         "nombre": "Do#m",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 15,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Mi",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 17,
+         "posicion": 7,
+         "desplazamiento": 1,
+         "nombre": "Si",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 18,
+         "posicion": 1,
+         "desplazamiento": 1,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 18,
+         "posicion": 4,
+         "desplazamiento": 0,
+         "nombre": "Si",
+         "opcional": true,
+         "orden": 0
+        },
+        {
+         "linea": 18,
+         "posicion": 7,
+         "desplazamiento": 0,
+         "nombre": "Do#m",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 20,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Mi",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 20,
+         "posicion": 7,
+         "desplazamiento": 1,
+         "nombre": "Si",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 21,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 21,
+         "posicion": 4,
+         "desplazamiento": 2,
+         "nombre": "Si",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 21,
+         "posicion": 6,
+         "desplazamiento": 7,
+         "nombre": "Mi",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 22,
+         "posicion": 6,
+         "desplazamiento": 4,
+         "nombre": "Si",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 23,
+         "posicion": 0,
+         "desplazamiento": 3,
+         "nombre": "La",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 23,
+         "posicion": 4,
+         "desplazamiento": 0,
+         "nombre": "Si",
+         "opcional": true,
+         "orden": 0
+        },
+        {
+         "linea": 23,
+         "posicion": 5,
+         "desplazamiento": 3,
+         "nombre": "Do#m",
+         "opcional": false,
+         "orden": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "salmo",
+     "titulo": "Salmo 19 · Oración por la victoria del rey",
+     "postura": "sentado",
+     "rubrica": "Cuando invoquen el nombre del Señor se salvarán. (Hch 2, 21)",
+     "lineas": [
+      "Ant. El Señor * da la victoria a su Ungido.",
+      "",
+      "Que te escuche el Señor el día del peligro,",
+      "que te sostenga el nombre del Dios de Jacob;",
+      "que te envíe auxilio desde el santuario,",
+      "que te apoye desde el monte Sión;",
+      "",
+      "que se acuerde de todas tus ofrendas,",
+      "que le agraden tus sacrificios;",
+      "que cumpla el deseo de tu corazón,",
+      "que dé éxito a todos tus planes.",
+      "1 Que podamos celebrar tu victoria",
+      "2 y en el nombre de nuestro Dios alzar estandartes;",
+      "4 que el Señor te conceda todo lo que pides.",
+      "",
+      "Ahora reconozco que el Señor",
+      "da la victoria a su Ungido,",
+      "que lo ha escuchado desde su santo cielo,",
+      "con los prodigios de su mano victoriosa.",
+      "",
+      "Unos confían en sus carros,",
+      "otros en su caballería;",
+      "nosotros invocamos el nombre",
+      "del Señor, Dios nuestro.",
+      "",
+      "1 Ellos cayeron derribados,",
+      "4 nosotros nos mantenemos en pie.",
+      "1 Señor, da la victoria al rey",
+      "4 y escúchanos cuándo te invocamos.",
+      "",
+      "Gloria al Padre y al Hijo,",
+      "y al Espíritu Santo,",
+      "como era en el principio, ahora y siempre,",
+      "por los siglos de los siglos. Amén",
+      "",
+      "Ant. El Señor * da la victoria a su Ungido."
+     ],
+     "variantes": [
+      {
+       "nombre": "Do",
+       "melodia": null,
+       "nota": null,
+       "acordes": [
+        {
+         "linea": 0,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 0,
+         "posicion": 2,
+         "desplazamiento": 1,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 0,
+         "posicion": 4,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 0,
+         "posicion": 7,
+         "desplazamiento": 0,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 0,
+         "posicion": 9,
+         "desplazamiento": 2,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 2,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 2,
+         "posicion": 8,
+         "desplazamiento": 3,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 3,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 3,
+         "posicion": 8,
+         "desplazamiento": 2,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 4,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 4,
+         "posicion": 6,
+         "desplazamiento": 5,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 5,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 5,
+         "posicion": 5,
+         "desplazamiento": 1,
+         "nombre": "Sol",
+         "opcional": true,
+         "orden": 0
+        },
+        {
+         "linea": 5,
+         "posicion": 6,
+         "desplazamiento": 2,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 7,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 7,
+         "posicion": 6,
+         "desplazamiento": 2,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 8,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 8,
+         "posicion": 4,
+         "desplazamiento": 6,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 9,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 9,
+         "posicion": 6,
+         "desplazamiento": 5,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 10,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 10,
+         "posicion": 6,
+         "desplazamiento": 1,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 11,
+         "posicion": 1,
+         "desplazamiento": 1,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 11,
+         "posicion": 5,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 12,
+         "posicion": 2,
+         "desplazamiento": 0,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 12,
+         "posicion": 9,
+         "desplazamiento": 6,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 13,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 13,
+         "posicion": 9,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 15,
+         "posicion": 0,
+         "desplazamiento": 1,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 15,
+         "posicion": 4,
+         "desplazamiento": 2,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 16,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 16,
+         "posicion": 5,
+         "desplazamiento": 2,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 17,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 17,
+         "posicion": 7,
+         "desplazamiento": 0,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 18,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 18,
+         "posicion": 6,
+         "desplazamiento": 6,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 20,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 20,
+         "posicion": 4,
+         "desplazamiento": 3,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 21,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 21,
+         "posicion": 3,
+         "desplazamiento": 8,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 22,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 22,
+         "posicion": 3,
+         "desplazamiento": 2,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 23,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 23,
+         "posicion": 3,
+         "desplazamiento": 2,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 25,
+         "posicion": 1,
+         "desplazamiento": 2,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 25,
+         "posicion": 3,
+         "desplazamiento": 4,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 26,
+         "posicion": 1,
+         "desplazamiento": 2,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 26,
+         "posicion": 5,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 27,
+         "posicion": 1,
+         "desplazamiento": 2,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 27,
+         "posicion": 5,
+         "desplazamiento": 1,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 28,
+         "posicion": 2,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 28,
+         "posicion": 5,
+         "desplazamiento": 3,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 30,
+         "posicion": 0,
+         "desplazamiento": 1,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 30,
+         "posicion": 4,
+         "desplazamiento": 1,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 31,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 31,
+         "posicion": 3,
+         "desplazamiento": 1,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 32,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 32,
+         "posicion": 7,
+         "desplazamiento": 2,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 33,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 33,
+         "posicion": 6,
+         "desplazamiento": 1,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "salmo",
+     "titulo": "Salmo 20, 2-8. 14 · Acción de gracias por la victoria del rey",
+     "postura": "sentado",
+     "rubrica": "El Señor resucitado recibió la vida, años que se prolongan sin término. (S. Ireneo)",
+     "lineas": [
+      "Ant. Al son de instrumentos * cantaremos tu poder.",
+      "",
+      "Señor, el rey se alegra por tu fuerza,",
+      "¡y cuánto goza con tu victoria!",
+      "Le has concedido el deseo de su corazón,",
+      "no le has negado lo que pedían sus labios.",
+      "",
+      "Te adelantaste a bendecirlo con el éxito,",
+      "y has puesto en su cabeza una corona de oro fino.",
+      "Te pidió vida, y se la has concedido,",
+      "años que se prolongan sin término.",
+      "",
+      "Tu victoria ha engrandecido su fama,",
+      "lo has vestido de honor y majestad.",
+      "Le concedes bendiciones incesantes,",
+      "lo colmas de gozo en tu presencia:",
+      "",
+      "1 porque el rey confía en el Señor",
+      "4 y con la gracia del Altísimo no fracasará.",
+      "1 Levántate, Señor, con tu fuerza,",
+      "4 y al son de instrumentos cantaremos tu poder",
+      "",
+      "Gloria al Padre y al Hijo,",
+      "y al Espíritu Santo,",
+      "como era en el principio, ahora y siempre,",
+      "por los siglos de los siglos. Amén.",
+      "",
+      "Ant. Al son de instrumentos * cantaremos tu poder."
+     ],
+     "variantes": [
+      {
+       "nombre": "Do",
+       "melodia": null,
+       "nota": null,
+       "acordes": [
+        {
+         "linea": 0,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 0,
+         "posicion": 4,
+         "desplazamiento": 6,
+         "nombre": "Lam",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 0,
+         "posicion": 6,
+         "desplazamiento": 0,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 0,
+         "posicion": 8,
+         "desplazamiento": 3,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 2,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 2,
+         "posicion": 7,
+         "desplazamiento": 0,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 3,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 3,
+         "posicion": 5,
+         "desplazamiento": 4,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 4,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 4,
+         "posicion": 7,
+         "desplazamiento": 5,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 5,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 5,
+         "posicion": 6,
+         "desplazamiento": 3,
+         "nombre": "Fa",
+         "opcional": true,
+         "orden": 0
+        },
+        {
+         "linea": 5,
+         "posicion": 8,
+         "desplazamiento": 0,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 7,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 7,
+         "posicion": 6,
+         "desplazamiento": 0,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 8,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 8,
+         "posicion": 10,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 9,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 9,
+         "posicion": 7,
+         "desplazamiento": 6,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 10,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 10,
+         "posicion": 5,
+         "desplazamiento": 0,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 12,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 12,
+         "posicion": 5,
+         "desplazamiento": 0,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 13,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 13,
+         "posicion": 6,
+         "desplazamiento": 6,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 14,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 14,
+         "posicion": 3,
+         "desplazamiento": 5,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 15,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 15,
+         "posicion": 6,
+         "desplazamiento": 4,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 17,
+         "posicion": 1,
+         "desplazamiento": 3,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 17,
+         "posicion": 7,
+         "desplazamiento": 2,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 18,
+         "posicion": 2,
+         "desplazamiento": 1,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 18,
+         "posicion": 8,
+         "desplazamiento": 6,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 19,
+         "posicion": 1,
+         "desplazamiento": 3,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 19,
+         "posicion": 5,
+         "desplazamiento": 0,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 20,
+         "posicion": 3,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 20,
+         "posicion": 8,
+         "desplazamiento": 1,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 22,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 22,
+         "posicion": 5,
+         "desplazamiento": 0,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 23,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 23,
+         "posicion": 3,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 24,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 24,
+         "posicion": 7,
+         "desplazamiento": 0,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 25,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 25,
+         "posicion": 5,
+         "desplazamiento": 0,
+         "nombre": "Fa",
+         "opcional": true,
+         "orden": 0
+        },
+        {
+         "linea": 25,
+         "posicion": 6,
+         "desplazamiento": 1,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "salmo",
+     "titulo": "Cántico Ap 4, 11; 5, 9-10. 12 · Himno a Dios creador",
+     "postura": "sentado",
+     "rubrica": null,
+     "lineas": [
+      "Ant. Has hecho de nosotros Señor * un reino de sacerdotes para nuestro Dios.",
+      "",
+      "Eres digno, Señor Dios nuestro, de recibir la gloria,",
+      "el honor y el poder,",
+      "porque tú has creado el universo;",
+      "porque por tu voluntad lo que no existía fue creado.",
+      "",
+      "Eres digno de tomar el libro y abrir sus sellos,",
+      "porque fuiste degollado",
+      "y por tu sangre compraste para Dios",
+      "hombres de toda raza, lengua, pueblo y nación;",
+      "",
+      "1 y has hecho de ellos para nuestro Dios",
+      "2 un reino de sacerdotes",
+      "4 y reinan sobre la tierra.",
+      "",
+      "1 Digno es el Cordero degollado",
+      "2 de recibir el poder, la riqueza y la sabiduría,",
+      "4 la fuerza y el honor, la gloria y la alabanza.",
+      "",
+      "Gloria al Padre y al Hijo",
+      "y al Espíritu Santo,",
+      "como era en el principio, ahora y siempre,",
+      "por los siglos de los siglos. Amén",
+      "",
+      "Ant. Has hecho de nosotros Señor * un reino de sacerdotes para nuestro Dios."
+     ],
+     "variantes": [
+      {
+       "nombre": "Do",
+       "melodia": null,
+       "nota": null,
+       "acordes": [
+        {
+         "linea": 0,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 0,
+         "posicion": 5,
+         "desplazamiento": 2,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 0,
+         "posicion": 7,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 0,
+         "posicion": 11,
+         "desplazamiento": 0,
+         "nombre": "Fa",
+         "opcional": true,
+         "orden": 0
+        },
+        {
+         "linea": 0,
+         "posicion": 13,
+         "desplazamiento": 0,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 2,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 3,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 3,
+         "posicion": 4,
+         "desplazamiento": 3,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 4,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 4,
+         "posicion": 5,
+         "desplazamiento": 3,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 5,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 5,
+         "posicion": 7,
+         "desplazamiento": 4,
+         "nombre": "Fa",
+         "opcional": true,
+         "orden": 0
+        },
+        {
+         "linea": 5,
+         "posicion": 9,
+         "desplazamiento": 1,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 7,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 8,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 8,
+         "posicion": 2,
+         "desplazamiento": 5,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 9,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 9,
+         "posicion": 6,
+         "desplazamiento": 0,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 10,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 10,
+         "posicion": 5,
+         "desplazamiento": 0,
+         "nombre": "Fa",
+         "opcional": true,
+         "orden": 0
+        },
+        {
+         "linea": 10,
+         "posicion": 7,
+         "desplazamiento": 2,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 12,
+         "posicion": 2,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 13,
+         "posicion": 1,
+         "desplazamiento": 1,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 13,
+         "posicion": 4,
+         "desplazamiento": 5,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 14,
+         "posicion": 2,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 14,
+         "posicion": 3,
+         "desplazamiento": 2,
+         "nombre": "Fa",
+         "opcional": true,
+         "orden": 0
+        },
+        {
+         "linea": 14,
+         "posicion": 5,
+         "desplazamiento": 0,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 16,
+         "posicion": 1,
+         "desplazamiento": 2,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 17,
+         "posicion": 1,
+         "desplazamiento": 1,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 17,
+         "posicion": 9,
+         "desplazamiento": 6,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 18,
+         "posicion": 2,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 18,
+         "posicion": 7,
+         "desplazamiento": 5,
+         "nombre": "Fa",
+         "opcional": true,
+         "orden": 0
+        },
+        {
+         "linea": 18,
+         "posicion": 10,
+         "desplazamiento": 2,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 20,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 21,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 21,
+         "posicion": 3,
+         "desplazamiento": 1,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 22,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 22,
+         "posicion": 7,
+         "desplazamiento": 0,
+         "nombre": "Fa",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 23,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 23,
+         "posicion": 5,
+         "desplazamiento": 2,
+         "nombre": "Fa",
+         "opcional": true,
+         "orden": 0
+        },
+        {
+         "linea": 23,
+         "posicion": 6,
+         "desplazamiento": 1,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 25,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 25,
+         "posicion": 5,
+         "desplazamiento": 2,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 25,
+         "posicion": 6,
+         "desplazamiento": 0,
+         "nombre": "Rem",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 25,
+         "posicion": 10,
+         "desplazamiento": 9,
+         "nombre": "Fa",
+         "opcional": true,
+         "orden": 0
+        },
+        {
+         "linea": 25,
+         "posicion": 13,
+         "desplazamiento": 0,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "lectura",
+     "titulo": "Lectura breve · 1 Jn 3, 1-2",
+     "postura": "sentado",
+     "rubrica": "De la primera carta de san Juan 3, 1-2",
+     "lineas": [
+      "Mirad qué amor nos ha tenido el Padre para llamarnos hijos de Dios, pues ¡lo somos! Queridos hermanos, ahora somos hijos de Dios y aún no se ha manifestado lo que seremos. Sabemos que, cuando se manifieste, seremos semejantes a él, porque lo veremos tal cual es."
+     ],
+     "variantes": []
+    },
+    {
+     "tipo": "responsorio-breve",
+     "titulo": "Responsorio breve",
+     "postura": "sentado",
+     "rubrica": "(Sentados; de pie y con inclinación para el Gloria)",
+     "lineas": [
+      "V. Tu palabra Señor es eterna, / más estable que el cielo.",
+      "R. Tu palabra Señor es eterna, / más estable que el cielo.",
+      "V. Tu fidelidad de generación en generación",
+      "R. más estable que el cielo.",
+      "V. Gloria al Padre, y al Hijo, / y al Espíritu Santo.",
+      "R. Tu palabra Señor es eterna, / más estable que el cielo."
+     ],
+     "variantes": [
+      {
+       "nombre": "Mim",
+       "melodia": null,
+       "nota": null,
+       "acordes": [
+        {
+         "linea": 0,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 0,
+         "posicion": 7,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 0,
+         "posicion": 9,
+         "desplazamiento": 0,
+         "nombre": "Re",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 0,
+         "posicion": 11,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 1,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 1,
+         "posicion": 7,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 1,
+         "posicion": 9,
+         "desplazamiento": 0,
+         "nombre": "Re",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 1,
+         "posicion": 11,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 2,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 2,
+         "posicion": 4,
+         "desplazamiento": 6,
+         "nombre": "Sim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 2,
+         "posicion": 6,
+         "desplazamiento": 6,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 3,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 3,
+         "posicion": 3,
+         "desplazamiento": 0,
+         "nombre": "Re",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 3,
+         "posicion": 5,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 5,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 5,
+         "posicion": 7,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 5,
+         "posicion": 9,
+         "desplazamiento": 0,
+         "nombre": "Re",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 5,
+         "posicion": 11,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "cantico-evangelico",
+     "titulo": "Cántico evangélico · Magníficat (Lc 1, 46-55)",
+     "postura": "de_pie",
+     "rubrica": "(De pie, vueltos hacia el altar; señal de la cruz al comenzar). La antífona se toma del domingo de la semana del año correspondiente; en caso de no contar con ella, se sugiere la de aquí (solo en partitura: letra transcrita).",
+     "lineas": [
+      "Ant. Se alegra mi espíritu en Dios mi salvador.",
+      "",
+      "Proclama mi alma la grandeza del Señor,",
+      "se alegra mi espíritu en Dios mi salvador;",
+      "porque ha mirado la humillación de su esclava.",
+      "",
+      "1 Desde ahora me felicitarán todas las generaciones",
+      "3 porque el Poderoso ha hecho obras grandes por mí:",
+      "Su nombre es santo",
+      "y su misericordia llega a sus fieles",
+      "de generación en generación.",
+      "",
+      "Él hace proezas con su brazo:",
+      "dispersa a los soberbios de corazón,",
+      "derriba del trono a los poderosos",
+      "",
+      "enaltece a los humildes,",
+      "a los hambrientos los colma de bienes",
+      "y a los ricos los despide vacíos.",
+      "",
+      "1 Auxilia a Israel su siervo,",
+      "3 acordándose de su misericordia",
+      "1 -como lo había prometido a nuestros padres-",
+      "3 en favor de Abraham y su descendencia por siempre.",
+      "",
+      "Gloria al Padre y al Hijo, y al Espíritu Santo,",
+      "Como era en el principio, ahora y siempre,",
+      "por los siglos de los siglos. Amén",
+      "",
+      "Ant. Se alegra mi espíritu en Dios mi salvador."
+     ],
+     "variantes": [
+      {
+       "nombre": "Mim",
+       "melodia": null,
+       "nota": null,
+       "acordes": [
+        {
+         "linea": 2,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 3,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 3,
+         "posicion": 7,
+         "desplazamiento": 5,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 4,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Re",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 4,
+         "posicion": 7,
+         "desplazamiento": 3,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 7,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Re",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 7,
+         "posicion": 8,
+         "desplazamiento": 1,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 8,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 9,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 9,
+         "posicion": 6,
+         "desplazamiento": 2,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 10,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Re",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 10,
+         "posicion": 3,
+         "desplazamiento": 7,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 13,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 13,
+         "posicion": 5,
+         "desplazamiento": 4,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 14,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Re",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 14,
+         "posicion": 5,
+         "desplazamiento": 5,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 16,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 17,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 17,
+         "posicion": 6,
+         "desplazamiento": 1,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 18,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Re",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 18,
+         "posicion": 6,
+         "desplazamiento": 2,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 20,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 20,
+         "posicion": 5,
+         "desplazamiento": 1,
+         "nombre": "Sim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 21,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Re",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 21,
+         "posicion": 4,
+         "desplazamiento": 7,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 22,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 22,
+         "posicion": 7,
+         "desplazamiento": 0,
+         "nombre": "Sim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 23,
+         "posicion": 1,
+         "desplazamiento": 0,
+         "nombre": "Re",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 23,
+         "posicion": 9,
+         "desplazamiento": 1,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 25,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 26,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Do",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 26,
+         "posicion": 7,
+         "desplazamiento": 1,
+         "nombre": "Sol",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 27,
+         "posicion": 0,
+         "desplazamiento": 0,
+         "nombre": "Re",
+         "opcional": false,
+         "orden": 0
+        },
+        {
+         "linea": 27,
+         "posicion": 6,
+         "desplazamiento": 1,
+         "nombre": "Mim",
+         "opcional": false,
+         "orden": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "preces",
+     "titulo": "Preces",
+     "postura": "de_pie",
+     "rubrica": "Respuesta cantada (solo en partitura): «Señor, escúchanos».",
+     "lineas": [
+      "Alabemos a Cristo, que mora en medio de nosotros, su pueblo adquirido, y supliquémosle diciendo:",
+      "Por el honor de tu nombre, escúchanos, Señor.",
+      "",
+      "Dueño y Señor de los pueblos, acude en ayuda de todas las naciones y de los que las gobiernan:",
+      "—que todos los hombres sean fieles a tu voluntad y trabajen por el bien y la paz.",
+      "",
+      "Tú que al subir al cielo llevaste contigo una gran multitud de cautivos,",
+      "—devuelve la libertad de los hijos de Dios a nuestros hermanos que sufren esclavitud en el cuerpo o en el espíritu.",
+      "",
+      "Concede, Señor, a los jóvenes la realización de sus esperanzas",
+      "—y que sepan responder a tus llamadas en el transcurso de su vida.",
+      "",
+      "Que los niños imiten tu ejemplo",
+      "—y crezcan siempre en sabiduría y gracia.",
+      "",
+      "Por el Papa N., por nuestro obispo N. y sus intenciones. (Si no hay otra petición por ellos)",
+      "",
+      "Bendice y santifica al Movimiento Manquehue, a los monasterios de la Congregación Benedictina Inglesa y a todos los que en el mundo sirven según la Regla de san Benito.",
+      "",
+      "(Se pueden añadir algunas intenciones libres.)",
+      "",
+      "Acoge a los difuntos en tu reino,",
+      "—donde también nosotros esperamos reinar contigo.",
+      "",
+      "Con el gozo de sabernos hijos de Dios, acudamos a nuestro Padre:"
+     ],
+     "variantes": []
+    },
+    {
+     "tipo": "padre-nuestro",
+     "titulo": "Padre Nuestro",
+     "postura": "de_pie",
+     "rubrica": "Solo en partitura en ambos libros: letra transcrita de las sílabas. En el libro de acordes hay dos versiones (MIM y REM) cuyos acordes están sobre el pentagrama y no se cargaron.",
+     "lineas": [
+      "Padre nuestro que estás en el cielo, santificado sea tu nombre, venga a nosotros tu reino,",
+      "hágase tu voluntad en la tierra como en el cielo. Danos hoy nuestro pan de cada día,",
+      "perdona nuestras ofensas, como también nosotros perdonamos a los que nos ofenden;",
+      "no nos dejes caer en la tentación, y líbranos del mal."
+     ],
+     "variantes": []
+    },
+    {
+     "tipo": "oracion-final",
+     "titulo": "Oración final",
+     "postura": "de_pie",
+     "rubrica": "«Oremos» y «Amén» se cantan (solo en partitura).",
+     "lineas": [
+      "Oremos.",
+      "Te damos gracias, Señor Dios todopoderoso, porque has permitido que lleguemos a esta noche; te pedimos aceptes con agrado el alzar de nuestras manos como ofrenda de la tarde. Por nuestro Señor Jesucristo tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo y es Dios, por los siglos de los siglos. Amén",
+      "",
+      "V. Bendigamos al Señor.",
+      "R. Demos gracias a Dios.",
+      "",
+      "V. El Señor está con nosotros.",
+      "R. Y con nuestros hermanos ausentes."
+     ],
+     "variantes": []
+    }
+   ]
+  }
+ ]
+}

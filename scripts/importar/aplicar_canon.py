@@ -24,7 +24,7 @@ from generar_fuente import leer_borrador, rango  # noqa: E402
 MARCA_DOX = "# doxología completada desde acordes (el coro dice «Gloria al Padre...»)"
 
 
-def expandir(elementos, coro, fixes_dia):
+def expandir(elementos, coro, fixes_dia, cortes=(), sin_cortes=()):
     out = []
     for e in elementos:
         if isinstance(e, tuple) and e and e[0] == "R":
@@ -32,6 +32,12 @@ def expandir(elementos, coro, fixes_dia):
                 if i is None:
                     out.append("~")
                 else:
+                    # corte de estrofa que el borrador no detectó (lista CORTES del canon del día)
+                    if i in cortes and out and out[-1] != "~":
+                        out.append("~")
+                    # corte falso (espacio de diagramación dentro de una estrofa: lista SIN_CORTES)
+                    if i in sin_cortes and out and out[-1] == "~":
+                        out.pop()
                     out.append(corregir_texto(t.split("\n")[0], fixes_dia))
         elif isinstance(e, tuple) and e and e[0] == "J":
             # prosa: se unen los renglones (cortes de página/ancho) en una sola línea
@@ -42,7 +48,7 @@ def expandir(elementos, coro, fixes_dia):
     return out
 
 
-def aplicar(ruta, partes_canon, coro, fixes_dia):
+def aplicar(ruta, partes_canon, coro, fixes_dia, cortes=(), sin_cortes=()):
     lineas = open(ruta, encoding="utf-8").read().split("\n")
     inicios = [k for k, l in enumerate(lineas) if l.startswith("== ")]
     if len(inicios) != len(partes_canon):
@@ -66,7 +72,7 @@ def aplicar(ruta, partes_canon, coro, fixes_dia):
         salida.append(bloque[0])
         salida.append(f"rubrica: {rubrica}" if rubrica else "rubrica:")
         salida.append(f"# letra revisada; origen OCR coro: {', '.join(ids) or '—'}")
-        for l in expandir(elementos, coro, fixes_dia):
+        for l in expandir(elementos, coro, fixes_dia, cortes, sin_cortes):
             if l == "DOX":
                 if not dox:
                     raise SystemExit(f"{ruta}: parte {n} pide DOX pero no hay doxología completada")
@@ -88,7 +94,8 @@ def main():
     slugs = sys.argv[3:i] + sys.argv[i + 2:]
     coro = leer_borrador(borrador_coro)
     for slug in slugs:
-        aplicar(os.path.join(carpeta, f"{slug}.txt"), modulo.HORAS[slug], coro, getattr(modulo, "FIXES", []))
+        aplicar(os.path.join(carpeta, f"{slug}.txt"), modulo.HORAS[slug], coro, getattr(modulo, "FIXES", []),
+                getattr(modulo, "CORTES", ()), getattr(modulo, "SIN_CORTES", ()))
 
 
 if __name__ == "__main__":

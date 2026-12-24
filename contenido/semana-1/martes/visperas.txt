@@ -1,0 +1,459 @@
+# Vísperas · Martes · Semana I
+# Fuente: coro: PDF pp. 68–73 (+ cánticos pp. 6, 8) · acordes: PDF pp. 107–117
+# Formato: ver scripts/importar/LEEME.md
+
+== invocacion | Invocación inicial | de_pie
+rubrica: (Señal de la cruz)
+# letra revisada; origen OCR coro: p068
+V. Dios mío, ven en mi auxilio.
+R. Señor, date prisa en socorrerme.
+Gloria al Padre, y al Hijo, y al Espíritu Santo.
+Como era en el principio, ahora y siempre
+por los siglos de los siglos. Amén. (Aleluya)
+-- variante: MiM | melodia: Mi Mi Re# Do# Mi
+V. [Mi]Dios mío, ven en mi [Do#m]auxilio.  #p107.03
+R. [Mi]Señor, date pri[La]sa en socorrerm[Mi]e. Gloria al Padre, y al Hijo, y al Espíritu [Do#m]Santo.  #p107.04 #v
+Como er[La]a en el principio, a[Si]hora y s[Mi]iempre  #p107.05
+por los siglos de los [La]siglos. Am[Mi]én. Al[Do#m]e lu  #p107.06
+[Si]u [Mi]ya  #p107.07
+#! «Si» cae en el espacio entre «inicio de línea» y «u»
+-- variante: ReM | melodia: Re Re Do# Si Re
+V. D[Re]ios mío, ven en mi aux[Sim]ilio.  #p107.10
+R. [Re]Señor, date [Sol]prisa en soco[Re]rrerme. Gloria al Padre, y al Hijo, y al Espíritu [Sim]Santo.  #p107.11 #v
+Como er[Sol]a en el principio, [La]ahora y s[Re]iempre  #p107.12
+por los siglos de los s[Sol]iglos. Am[Re]én. Al[Sim]elu [La]u [Re]ya  #p107.13
+
+== himno | Himno | de_pie
+rubrica: La primera estrofa está solo en partitura en ambos libros: letra transcrita de las sílabas (sus acordes están sobre el pentagrama y no se cargaron).
+# letra revisada; origen OCR coro: p068, p069
+Oh Creador fecundo de la tierra,
+que contuviste el ímpetu del agua,
+y separándola de este suelo,
+al mundo diste firme consistencia.
+~
+Para hacerlo capaz de dar simientes;
+de producir las flores más variadas;
+de llenarse de frutos generosos
+y de cubrirse de praderas gratas.
+~
+Renueva con la savia de tu gracia
+la sequedad de la higuera estéril
+y mientras dure el sol de este día
+tus siervos no defrauden tu paciencia.
+~
+Que cumplan tus preceptos,
+que dan vida,de toda cosa mala se alejen,
+y al sentir el gozo de tus bienes,
+se aparten de las obras de la muerte.
+~
+Gloria a ti, Padre eterno en los cielos,
+que por tu Verbo hiciste el universo,
+lo vistes con vida por tu Espíritu,
+ahora y en los siglos infinitos.
+-- variante: Fa (sin cejillo)
+[Fa]Para hacerlo capaz de dar sim[Do]ientes;  #p108.01
+de [Sib]producir las [Do]flores más variad[Fa]as;  #p108.02
+de llenarse de frutos gene[Do]rosos  #p108.03
+y [Sib]de cubrirse [(Do)]de praderas [Rem]gratas.  #p108.04 #v
+#! «(Do)» cae en el espacio entre «cubrirse» y «de»
+~
+[Fa]Renueva con la savia de tu g[Do]racia  #p108.05
+la [Sib]sequedad de [Do]la higuera estér[Fa]il,  #p108.06
+y mientras dure el sol de este [Do]día  #p108.07
+tus [Sib]siervos no de[(Do)]frauden tu pa[Rem]ciencia.  #p108.08
+~
+[Fa]Que cumplan tus preceptos, que dan [Do]vida,  #p108.09
+de [Sib]toda cosa [Do]mala se alej[Fa]en,  #p108.10
+y al sentir el gozo de tus b[Do]ienes,  #p108.11
+se a[Sib]parten de las [(Do)]obras de la [Rem]muerte.  #p108.12
+[Fa]Gloria a ti, Padre eterno en los [Do]cielos,  #p108.13 #s
+que [Sib]por tu Verbo hi[Do]ciste el univer[Fa]so,  #p108.14
+lo vistes con vida por tu Es[Do]píritu,  #p108.15
+aho[Sib]ra y en los [(Do)]siglos in[Rem]finitos.  #p108.16
+-- variante: Mi (con cejillo I)
+[Mi]Para hacerlo capaz de dar si[Si]mientes;  #p109.01
+de [La]producir las [Si]flores más variad[Mi]as;  #p109.02
+de llenarse de frutos gene[Si]rosos  #p109.03
+y [La]de cubrirse [(Si)]de praderas [Do#m]gratas.  #p109.04
+~
+[Mi]Renueva con la savia de tu g[Si]racia  #p109.05
+la [La]sequedad de [Si]la higuera estér[Mi]il,  #p109.06
+y mientras dure el sol de este [Si]día  #p109.07
+tus [La]siervos no de[(Si)]frauden tu pa[Do#m]ciencia.  #p109.08
+~
+[Mi]Que cumplan tus preceptos, que dan [Si]vida,  #p109.09
+de [La]toda cosa [Si]mala se alej[Mi]en,  #p109.10
+y al sentir el gozo de tus b[Si]ienes,  #p109.11
+se a[La]parten de las [(Si)]obras de la [Do#m]muerte.  #p109.12
+[Mi]Gloria a ti, Padre eterno en los c[Si]ielos,  #p109.13 #s
+que [La]por tu Verbo hi[Si]ciste el univers[Mi]o,  #p109.14
+lo vistes con vida por tu Espí[Si]ritu,  #p109.15
+aho[La]ra y en los [(Si)]siglos inf[Do#m]initos.  #p109.16
+
+== salmo | Salmo 19 · Oración por la victoria del rey | sentado
+rubrica: Cuando invoquen el nombre del Señor se salvarán. (Hch 2, 21)
+# letra revisada; origen OCR coro: p069, p070
+Ant. El Señor * da la victoria a su Ungido.
+~
+Que te escuche el Señor el día del peligro,
+que te sostenga el nombre del Dios de Jacob;
+que te envíe auxilio desde el santuario,
+que te apoye desde el monte Sión;
+~
+que se acuerde de todas tus ofrendas,
+que le agraden tus sacrificios;
+que cumpla el deseo de tu corazón,
+que dé éxito a todos tus planes.
+1 Que podamos celebrar tu victoria
+2 y en el nombre de nuestro Dios alzar estandartes;
+4 que el Señor te conceda todo lo que pides.
+~
+Ahora reconozco que el Señor
+da la victoria a su Ungido,
+que lo ha escuchado desde su santo cielo,
+con los prodigios de su mano victoriosa.
+~
+Unos confían en sus carros,
+otros en su caballería;
+nosotros invocamos el nombre
+del Señor, Dios nuestro.
+~
+1 Ellos cayeron derribados,
+4 nosotros nos mantenemos en pie.
+1 Señor, da la victoria al rey
+4 y escúchanos cuándo te invocamos.
+~
+# doxología completada desde acordes (el coro dice «Gloria al Padre...»)
+Gloria al Padre y al Hijo,
+y al Espíritu Santo,
+como era en el principio, ahora y siempre,
+por los siglos de los siglos. Amén
+~
+Ant. El Señor * da la victoria a su Ungido.
+-- variante: Do
+Ant. [Do]El S[Lam]eñor * [Mim]da la victoria [Fa]a su Un[Do]gido.  #p110.02
+[Do]Que te escuche el Señor el día del pel[Mim]igro,  #p110.05
+~
+[Fa]que te sostenga el nombre del Dios de Ja[Do]cob;  #p110.06
+~
+[Lam]que te envíe auxilio desde el santu[Fa]ario,  #p110.07
+~
+[Rem]que te apoye desde el m[(Sol)]onte Si[Do]ón;  #p110.08
+~
+[Do]que se acuerde de todas tus of[Mim]rendas,  #p110.09
+1  #p110.10
+[Fa]que le agraden tus sacrif[Do]icios;  #p110.11
+4  #p110.12
+[Lam]que cumpla el deseo de tu coraz[Fa]ón,  #p110.13
+~
+[Rem]que dé éxito a todos tus p[Do]lanes.  #p110.14
+1  #p110.15
+~
+1  #p110.16
+4  #p110.17
+Q[Do]ue podamos celebrar tu [Mim]victoria  #p110.18
+2  #p110.19
+y [Fa]en el nombre de nuestro Dios alzar estand[Do]artes;  #p110.20
+4  #p110.21
+4 [Rem]que el Señor te conceda todo lo que [Do]pides.  #p110.22 #v
+~
+A[Do]hora reconozco que el Se[Mim]ñor  #p110.23
+~
+[Fa]da la victoria a su Un[Do]gido,  #p110.24
+~
+[Lam]que lo ha escuchado desde su santo [Fa]cielo,  #p110.25
+~
+[Rem]con los prodigios de su mano victor[Do]iosa.  #p110.26
+[Do]Unos confían en sus car[Mim]ros,  #p110.27
+~
+[Fa]otros en su caballer[Do]ía;  #p110.28
+~
+[Lam]nosotros invocamos el no[Fa]mbre  #p110.29
+~
+[Rem]del Señor, Dios nu[Do]estro.  #p110.30
+~
+El[Do]los cayeron derr[Mim]ibados,  #p110.31
+~
+no[Rem]sotros nos mantenemos en [Do]pie.  #p110.32
+~
+Se[Do]ñor, da la victoria a[Mim]l rey  #p110.33
+~
+y [Rem]escúchanos cuándo te inv[Do]ocamos.  #p110.34
+~
+G[Do]loria al Padre y a[Mim]l Hijo,  #p110.35
+~
+[Fa]y al Espíritu S[Do]anto,  #p110.36
+~
+[Lam]como era en el principio, ahora y si[Fa]empre,  #p110.37
+~
+[Rem]por los siglos de los siglos. A[Do]mén  #p110.38
+
+== salmo | Salmo 20, 2-8. 14 · Acción de gracias por la victoria del rey | sentado
+rubrica: El Señor resucitado recibió la vida, años que se prolongan sin término. (S. Ireneo)
+# letra revisada; origen OCR coro: p070, p071
+Ant. Al son de instrumentos * cantaremos tu poder.
+~
+Señor, el rey se alegra por tu fuerza,
+¡y cuánto goza con tu victoria!
+Le has concedido el deseo de su corazón,
+no le has negado lo que pedían sus labios.
+~
+Te adelantaste a bendecirlo con el éxito,
+y has puesto en su cabeza una corona de oro fino.
+Te pidió vida, y se la has concedido,
+años que se prolongan sin término.
+~
+Tu victoria ha engrandecido su fama,
+lo has vestido de honor y majestad.
+Le concedes bendiciones incesantes,
+lo colmas de gozo en tu presencia:
+~
+1 porque el rey confía en el Señor
+4 y con la gracia del Altísimo no fracasará.
+1 Levántate, Señor, con tu fuerza,
+4 y al son de instrumentos cantaremos tu poder
+~
+# doxología completada desde acordes (el coro dice «Gloria al Padre...»)
+Gloria al Padre y al Hijo,
+y al Espíritu Santo,
+como era en el principio, ahora y siempre,
+por los siglos de los siglos. Amén.
+~
+Ant. Al son de instrumentos * cantaremos tu poder.
+-- variante: Do
+Ant. [Do]Al son de instru[Lam]mentos * [Fa]cantaremos tu pod[Do]er.  #p111.01
+[Do]Señor, el rey se alegra por tu [Sol]fuerza,  #p111.04
+[Fa]¡y cuánto goza con tu vict[Do]oria!  #p111.05
+[Mim]Le has concedido el deseo de su coraz[Fa]ón,  #p111.06
+[Rem]no le has negado lo que ped[(Fa)]ían sus [Sol]labios.  #p111.07 #v
+~
+[Do]Te adelantaste a bendecirlo con el [Sol]éxito,  #p111.08
+[Fa]y has puesto en su cabeza una corona de oro [Do]fino.  #p111.09 #v
+[Mim]Te pidió vida, y se la has conced[Fa]ido,  #p111.10
+[Rem]años que se prolongan sin [Sol]término.  #p111.11
+~
+[Do]Tu victoria ha engrandecido su [Sol]fama,  #p111.12 #v
+[Fa]lo has vestido de honor y majest[Do]ad.  #p111.13 #v
+[Mim]Le concedes bendiciones inces[Fa]antes,  #p111.14
+[Rem]lo colmas de gozo en tu pres[Sol]encia:  #p111.15 #v
+1  #p111.16
+por[Do]que el rey confía en el Se[Sol]ñor  #p111.17
+4  #p111.18
+y c[Rem]on la gracia del Altísimo no fracas[Sol]ará.  #p111.19
+1  #p111.20
+Lev[Do]ántate, Señor, con tu [Sol]fuerza,  #p111.21
+4  #p111.22
+y al [Rem]son de instrumentos cantaremos tu p[Sol]oder  #p111.23
+[Do]Gloria al Padre y al [Sol]Hijo,  #p111.24
+[Fa]y al Espíritu [Do]Santo,  #p111.25
+[Mim]como era en el principio, ahora y [Fa]siempre,  #p111.26
+[Rem]por los siglos de los [(Fa)]siglos. A[Sol]mén.  #p111.27
+
+== salmo | Cántico Ap 4, 11; 5, 9-10. 12 · Himno a Dios creador | sentado
+rubrica:
+# letra revisada; origen OCR coro: p071
+Ant. Has hecho de nosotros Señor * un reino de sacerdotes para nuestro Dios.
+~
+Eres digno, Señor Dios nuestro, de recibir la gloria,
+el honor y el poder,
+porque tú has creado el universo;
+porque por tu voluntad lo que no existía fue creado.
+~
+Eres digno de tomar el libro y abrir sus sellos,
+porque fuiste degollado
+y por tu sangre compraste para Dios
+hombres de toda raza, lengua, pueblo y nación;
+~
+1 y has hecho de ellos para nuestro Dios
+2 un reino de sacerdotes
+4 y reinan sobre la tierra.
+~
+1 Digno es el Cordero degollado
+2 de recibir el poder, la riqueza y la sabiduría,
+4 la fuerza y el honor, la gloria y la alabanza.
+~
+# doxología completada desde acordes (el coro dice «Gloria al Padre...»)
+Gloria al Padre y al Hijo
+y al Espíritu Santo,
+como era en el principio, ahora y siempre,
+por los siglos de los siglos. Amén
+~
+Ant. Has hecho de nosotros Señor * un reino de sacerdotes para nuestro Dios.
+-- variante: Do
+Ant. [Do]Has hecho de nosotros Se[Sol]ñor * [Rem]un reino de sacerdotes [(Fa)]para nuestro [Sol]Dios.  #p112.01
+#! «Sol» cae en el espacio entre «nuestro» y «Dios.»
+[Do]Eres digno, Señor Dios nuestro, de recibir la gloria,  #p112.04
+2  #p112.05
+[Sol]el honor y el pod[Do]er,  #p112.06
+4  #p112.07
+[Mim]porque tú has creado el uni[Fa]verso;  #p112.08
+~
+[Rem]porque por tu voluntad lo que no exis[(Fa)]tía fue c[Sol]reado.  #p112.09
+~
+[Do]Eres digno de tomar el libro y abrir sus sellos,  #p112.10
+~
+[Sol]porque fuiste degol[Do]lado  #p112.11
+~
+[Mim]y por tu sangre compraste para [Fa]Dios  #p112.12
+~
+[Rem]hombres de toda raza, lengua, [(Fa)]pueblo y na[Sol]ción;  #p112.13
+~
+1  #p112.14
+y [Do]has hecho de ellos para nuestro Dios  #p112.15
+2  #p112.16
+u[Sol]n reino de sacer[Do]dotes  #p112.17
+4  #p112.18
+y [Rem]reinan so[(Fa)]bre la [Sol]tierra.  #p112.19
+Di[Do]gno es el Cordero degollado  #p112.20
+~
+d[Sol]e recibir el poder, la riqueza y la sabidu[Do]ría,  #p112.21
+~
+4 la [Rem]fuerza y el honor, la glori[(Fa)]a y la al[Sol]abanza.  #p112.22 #v
+~
+[Do]Gloria al Padre y al Hijo  #p112.23
+~
+[Sol]y al Espíritu S[Do]anto,  #p112.24
+~
+[Mim]como era en el principio, ahora y [Fa]siempre,  #p112.25 #s
+~
+[Rem]por los siglos de los si[(Fa)]glos. A[Sol]mén  #p112.26
+Ant. [Do]Has hecho de nosotros Se[Sol]ñor [Rem]* un reino de sacerdote[(Fa)]s para nuestro [Sol]Dios.  #p112.27
+
+== lectura | Lectura breve · 1 Jn 3, 1-2 | sentado
+rubrica: De la primera carta de san Juan 3, 1-2
+# letra revisada; origen OCR coro: p071, p072
+Mirad qué amor nos ha tenido el Padre para llamarnos hijos de Dios, pues ¡lo somos! Queridos hermanos, ahora somos hijos de Dios y aún no se ha manifestado lo que seremos. Sabemos que, cuando se manifieste, seremos semejantes a él, porque lo veremos tal cual es.
+
+== responsorio-breve | Responsorio breve | sentado
+rubrica: (Sentados; de pie y con inclinación para el Gloria)
+# letra revisada; origen OCR coro: p072
+V. Tu palabra Señor es eterna, / más estable que el cielo.
+R. Tu palabra Señor es eterna, / más estable que el cielo.
+V. Tu fidelidad de generación en generación
+R. más estable que el cielo.
+V. Gloria al Padre, y al Hijo, / y al Espíritu Santo.
+R. Tu palabra Señor es eterna, / más estable que el cielo.
+-- variante: Mim
+V. [Mim]Tu palabra Señor es eterna, [Do]más estable [Re]que el [Mim]cielo.  #p113.11
+~
+R. [Mim]Tu palabra Señor es eterna, [Do]más estable [Re]que el [Mim]cielo.  #p113.12
+V. [Mim]Tu fidelidad de genera[Sim]ción en genera[Mim]ción  #p113.13
+~
+R. [Do]más estable [Re]que el [Mim]cielo.  #p113.14
+~
+V. [Mim]Gloria al Padre y al Hijo [Do]y al Es[Re]píritu [Mim]Santo.  #p113.15
+R. [Mim]Tu palabra Señor es eterna, [Do]más estable [Re]que el [Mim]cielo.  #p113.16
+#! acorde sin línea debajo: «Do» en (1596,1290)
+#! acorde sin línea debajo: «Re» en (1904,1291)
+#! acorde sin línea debajo: «Re» en (781,1933)
+
+== cantico-evangelico | Cántico evangélico · Magníficat (Lc 1, 46-55) | de_pie
+rubrica: (De pie, vueltos hacia el altar; señal de la cruz al comenzar). La antífona se toma del domingo de la semana del año correspondiente; en caso de no contar con ella, se sugiere la de aquí (solo en partitura: letra transcrita).
+# letra revisada; origen OCR coro: p008, p072
+Ant. Se alegra mi espíritu en Dios mi salvador.
+~
+Proclama mi alma la grandeza del Señor,
+se alegra mi espíritu en Dios mi salvador;
+porque ha mirado la humillación de su esclava.
+~
+1 Desde ahora me felicitarán todas las generaciones
+3 porque el Poderoso ha hecho obras grandes por mí:
+Su nombre es santo
+y su misericordia llega a sus fieles
+de generación en generación.
+~
+Él hace proezas con su brazo:
+dispersa a los soberbios de corazón,
+derriba del trono a los poderosos
+~
+enaltece a los humildes,
+a los hambrientos los colma de bienes
+y a los ricos los despide vacíos.
+~
+1 Auxilia a Israel su siervo,
+3 acordándose de su misericordia
+1 -como lo había prometido a nuestros padres-
+3 en favor de Abraham y su descendencia por siempre.
+~
+# doxología completada desde acordes (el coro dice «Gloria al Padre...»)
+Gloria al Padre y al Hijo, y al Espíritu Santo,
+Como era en el principio, ahora y siempre,
+por los siglos de los siglos. Amén
+~
+Ant. Se alegra mi espíritu en Dios mi salvador.
+-- variante: Mim
+[Mim]Proclama mi alma la grandeza del Señor,  #p114.03
+[Do]se alegra mi espíritu en Dios mi salva[Sol]dor;  #p114.04
+[Re]porque ha mirado la humillación de su esc[Mim]lava.  #p114.05
+~
+[Mim]Desde ahora me felicitarán todas las generac[Sim]iones,  #p114.06
+[Re]porque el Poderoso ha hecho obras grandes p[Mim]or mí:  #p114.07 #v
+~
+[Mim]Su nombre es santo  #p114.08
+[Do]y su misericordia llega a sus fi[Sol]eles  #p114.09
+[Re]de generación en generac[Mim]ión.  #p114.10
+~
+[Mim]El hace proezas con su brazo:  #p114.11
+[Do]dispersa a los soberbios de cora[Sol]zón,  #p114.12
+[Re]derriba del trono a los poder[Mim]osos  #p114.13
+~
+[Mim]enaltece a los humildes,  #p114.14
+[Do]a los hambrientos los colma de b[Sol]ienes  #p114.15
+[Re]y a los ricos los despide va[Mim]cíos.  #p114.16
+[Mim]Auxilia a Israel su s[Sim]iervo,  #p114.17 #s
+[Re]acordándose de su miseric[Mim]ordia  #p114.18
+~
+[Mim]-como lo había prometido a nuestros [Sim]padres-  #p114.19
+[Re]en favor de Abraham y su descendencia por s[Mim]iempre.  #p114.20
+[Mim]Gloria al Padre y al Hijo, y al Espíritu Santo,  #p114.21
+[Do]Como era en el principio, ahora y s[Sol]iempre,  #p114.22
+[Re]por los siglos de los siglos. A[Mim]mén  #p114.23
+
+== preces | Preces | de_pie
+rubrica: Respuesta cantada (solo en partitura): «Señor, escúchanos».
+# letra revisada; origen OCR coro: p072, p073
+Alabemos a Cristo, que mora en medio de nosotros, su pueblo adquirido, y supliquémosle diciendo:
+Por el honor de tu nombre, escúchanos, Señor.
+~
+Dueño y Señor de los pueblos, acude en ayuda de todas las naciones y de los que las gobiernan:
+—que todos los hombres sean fieles a tu voluntad y trabajen por el bien y la paz.
+~
+Tú que al subir al cielo llevaste contigo una gran multitud de cautivos,
+—devuelve la libertad de los hijos de Dios a nuestros hermanos que sufren esclavitud en el cuerpo o en el espíritu.
+~
+Concede, Señor, a los jóvenes la realización de sus esperanzas
+—y que sepan responder a tus llamadas en el transcurso de su vida.
+~
+Que los niños imiten tu ejemplo
+—y crezcan siempre en sabiduría y gracia.
+~
+Por el Papa N., por nuestro obispo N. y sus intenciones. (Si no hay otra petición por ellos)
+~
+Bendice y santifica al Movimiento Manquehue, a los monasterios de la Congregación Benedictina Inglesa y a todos los que en el mundo sirven según la Regla de san Benito.
+~
+(Se pueden añadir algunas intenciones libres.)
+~
+Acoge a los difuntos en tu reino,
+—donde también nosotros esperamos reinar contigo.
+~
+Con el gozo de sabernos hijos de Dios, acudamos a nuestro Padre:
+
+== padre-nuestro | Padre Nuestro | de_pie
+rubrica: Solo en partitura en ambos libros: letra transcrita de las sílabas. En el libro de acordes hay dos versiones (MIM y REM) cuyos acordes están sobre el pentagrama y no se cargaron.
+# letra revisada; origen OCR coro: p073
+Padre nuestro que estás en el cielo, santificado sea tu nombre, venga a nosotros tu reino,
+hágase tu voluntad en la tierra como en el cielo. Danos hoy nuestro pan de cada día,
+perdona nuestras ofensas, como también nosotros perdonamos a los que nos ofenden;
+no nos dejes caer en la tentación, y líbranos del mal.
+
+== oracion-final | Oración final | de_pie
+rubrica: «Oremos» y «Amén» se cantan (solo en partitura).
+# letra revisada; origen OCR coro: p073
+Oremos.
+Te damos gracias, Señor Dios todopoderoso, porque has permitido que lleguemos a esta noche; te pedimos aceptes con agrado el alzar de nuestras manos como ofrenda de la tarde. Por nuestro Señor Jesucristo tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo y es Dios, por los siglos de los siglos. Amén
+~
+V. Bendigamos al Señor.
+R. Demos gracias a Dios.
+~
+V. El Señor está con nosotros.
+R. Y con nuestros hermanos ausentes.

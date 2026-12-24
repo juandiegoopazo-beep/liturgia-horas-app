@@ -1,0 +1,292 @@
+# Hora Intermedia · Martes · Semana I
+# Fuente: coro: PDF pp. 64–67 · acordes: PDF pp. 99–106
+# Formato: ver scripts/importar/LEEME.md
+
+== invocacion | Invocación inicial | de_pie
+rubrica: (Señal de la cruz)
+# letra revisada; origen OCR coro: p064
+V. Dios mío, ven en mi auxilio.
+R. Señor, date prisa en socorrerme.
+Gloria al Padre, y al Hijo, y al Espíritu Santo.
+Como era en el principio, ahora y siempre
+por los siglos de los siglos. Amén. (Aleluya)
+-- variante: MiM | melodia: Mi Mi Re# Do# Mi
+V. [Mi]Dios mío, ven en mi [Do#m]auxilio.  #p099.02
+R. Señ[Mi]or, date pri[La]sa en socorr[Mi]erme. Gloria al Padre, y al Hijo, y al Espíritu [Do#m]Santo.  #p099.03
+Como [La]era en el principio, a[Si]hora y [Mi]siempre por los siglos de los [La]siglos. A[Mi]mén.  #p099.04 #s
+Al[Do#m]e lu  #p099.05
+[Si]U [Mi]ya.  #p099.06
+-- variante: ReM | melodia: Re Re Do# Si Re
+V. [Re]Dios mío, ven en mi au x[Sim]i lio.  #p099.08 #v
+R. [Re]Señor, date p[Sol]risa en socorre[Re]rme. Gloria al Padre, y al Hijo, y al Espíritu [Sim]Santo.  #p099.09 #v
+[Sol]Como era en el principio, [La]ahora y [Re]siempre por los siglos de los [Sol]siglos. A[Re]mén.  #p099.10 #s
+Ale[Sim]lu [La]u [Re]ya.  #p099.11
+#! acorde ilegible «L_» / «ee» en (1017,1309)
+
+== himno | Himno | de_pie
+rubrica: La primera estrofa está solo en partitura en ambos libros: letra transcrita de las sílabas (sus acordes están sobre el pentagrama y no se cargaron).
+# letra revisada; origen OCR coro: p064
+Tú que riges potente el universo,
+la alternancia de tiempos y sucesos;
+de ti viene el fulgor de la mañana
+y tú das plenitud al mediodía.
+~
+Líbranos del ardor de la discordia,
+del calor de este fuego pernicioso,
+da salud a los cuerpos fatigados
+y la paz verdadera a nuestras almas
+~
+Gloria a ti, Padre Santo Omnipotente,
+y a Jesús, Redentor del Universo,
+al Espíritu, vida de los hombres,
+que en todo lugar reináis y tiempo.
+-- variante: Sim (cejillo I o II sugerido, más bajo)
+[Sim]Líbranos del a[Mim]rdor de la disc[Sim]ordia,  #p100.02
+del cal[Mi]or de este fuego pern[Sim]icioso,  #p100.03
+da sa[Sol]lud a los cuerpos fatig[La]ados  #p100.04
+y la p[Sol]az verda[Fa#m]dera a nuestras [Sim]almas  #p100.05
+[Sim]Gloria a ti, Padr[Mim]e Santo Omnipote[Sim]nte,  #p100.13
+y a Jesú[Mi]s, Redentor del Univ[Sim]erso,  #p100.14
+al Esp[Sol]íritu, vida de los [La]hombres,  #p100.15
+que en [Sol]todo l[Fa#m]ugar reináis y [Sim]tiempo.  #p100.16
+-- variante: Rem (más alto)
+[Rem]Líbranos del a[Solm]rdor de la discord[Rem]ia,  #p100.08
+del ca[Sol]lor de este fuego pernic[Rem]ioso,  #p100.09
+da s[Sib]alud a los cuerpos fatigad[Do]os  #p100.10
+y la [Sib]paz verdad[Lam]era a nuestras a[Rem]lmas.  #p100.11
+[Rem]Gloria a ti, Padr[Solm]e Santo Omni[Rem]potente,  #p100.17
+y a Je[Sol]sús, Redentor del [Rem]Universo,  #p100.18
+al Es[Sib]píritu, vida de los [Do]hombres,  #p100.19
+que e[Sib]n todo [Lam]lugar reiná[Rem]is y tiempo.  #p100.20
+
+== salmo | Salmo 118, 1-8 · Himno a la revelación de la ley | sentado
+rubrica: El amor de Dios consiste en guardar sus mandamientos. (1 Jn 5, 3). No se repite la antífona (primer y segundo salmo de la Hora Intermedia).
+# letra revisada; origen OCR coro: p064, p065
+Ant. Dichoso el que anda * por los senderos del Señor.
+~
+Dichoso el que, con vida intachable,
+camina en la voluntad del Señor;
+dichoso el que, guardando sus preceptos,
+lo busca de todo corazón;
+~
+el que, sin cometer iniquidad,
+anda por sus senderos.
+~
+Tú promulgas tus decretos
+para que se observen exactamente.
+~
+Ojalá esté firme mi camino,
+para cumplir tus consignas;
+entonces no sentiré vergüenza
+al mirar tus mandatos.
+~
+Te alabaré con sincero corazón
+cuando aprenda tus justos mandamientos.
+Quiero guardar tus leyes exactamente,
+tú no me abandones.
+~
+# doxología completada desde acordes (el coro dice «Gloria al Padre...»)
+Gloria al Padre y al Hijo
+y al Espíritu Santo,
+como era en el principio, ahora y siempre,
+por los siglos de los siglos. Amén.
+-- variante: La (con cejillo I)
+Ant. [Re]Dichoso el que [La]anda * [Mim]por los sendero[(Sol)]s del Se[Re]ñor.  #p101.02 #v
+[La]Dichoso el que, con vida intachable,  #p101.08
+[Mim]camina en la voluntad del Señor;  #p101.09
+[Re]dichoso el que, guardando sus prec[La]eptos,  #p101.10 #v
+[Mim]lo busca de todo coraz[La]ón;  #p101.11
+~
+[La]el que, sin cometer iniquidad,  #p101.12
+[Mim]anda por sus sende[La]ros.  #p101.13
+~
+[La]Tú promulgas tus decretos  #p101.14 #v
+[Mim]para que se observen exactam[La]ente.  #p101.15 #v
+[La]Ojalá esté firme mi camino,  #p101.16
+[Mim]para cumplir tus consignas;  #p101.17
+[Re]entonces no sentiré verg[La]üenza  #p101.18 #v
+[Mim]al mirar tus mand[La]atos.  #p101.19
+~
+[La]Te alabaré con sincero corazón  #p101.20
+[Mim]cuando aprenda tus justos mandamientos.  #p101.21 #v
+[Re]Quiero guardar tus leyes exactam[La]ente,  #p101.22
+[Mim]tú no me abando[La]nes.  #p101.23
+~
+[La]Gloria al Padre y al Hijo  #p101.24
+[Mim]y al Espíritu Santo,  #p101.25
+[Re]como era en el principio, ahora y si[La]empre,  #p101.26
+[Mim]por los siglos de los siglos. A[La]mén.  #p101.27
+
+== salmo | Salmo 12 · Súplica del justo en sus dificultades cotidianas | sentado
+rubrica: El Dios de la esperanza os colme de todo gozo. (Rm 15, 13). No se repite la antífona.
+# letra revisada; origen OCR coro: p065, p066
+1 ¿Hasta cuándo, Señor, seguirás olvidándome?
+2 ¿Hasta cuándo me esconderás tu rostro?
++ ¿Hasta cuándo he de estar preocupado, +
+3 con el corazón apenado todo el día?
+4 ¿Hasta cuándo va a triunfar mi enemigo?
+~
++ Atiende y respóndeme, Señor, Dios mío; +
+1 da luz a mis ojos
+2 para que no me duerma en la muerte,
+3 para que no diga mi enemigo: “Lo he vencido”,
+4 ni se alegre mi adversario de mi fracaso.
+~
+1 Porque yo confío en tu misericordia:
+2 alegra mi corazón con tu auxilio,
+4 y cantaré al Señor por el bien que me ha hecho.
+~
+# doxología completada desde acordes (el coro dice «Gloria al Padre...»)
+Gloria al Padre y al Hijo
+y al Espíritu Santo,
+como era en el principio, ahora y siempre,
+por los siglos de los siglos. Amén.
+-- variante: Fam (sin cejillo)
+[Fam]1 ¿Hasta cuándo, Señor, seguirás ol[Dom]vidándome?  #p102.03
+[Fam]2 ¿Hasta cuándo me esconderás tu [Dom]rostro?  #p102.04
++ ¿Hasta cuándo he de estar preocupado, +  #p102.05
+3 con el corazón apenado todo e[Fam]l día?  #p102.06
+4 ¿Hasta cuándo va a triunfar mi en[Sib]emigo?  #p102.07
+~
+[Fam]+ Atiende y respóndeme, Señor, Dios mío; +  #p102.08
+1 da luz a mi[Dom]s ojos  #p102.09
+[Fam]2 para que no me duerma en la [Dom]muerte,  #p102.10
+3 para que no diga mi enemigo: “Lo he ven[Fam]cido”,  #p102.11 #v
+4 ni se alegre mi adversario de mi frac[Sib]aso.  #p102.12
+~
+[Fam]1 Porque yo confío en tu miser[Dom]icordia:  #p102.13
+[Fam]2 alegra mi corazón con tu a[Dom]uxilio,  #p102.14
+[Fam]4 y cantaré al Señor por el bien que me ha [Sib]hecho.  #p102.15
+~
+[Fam]Gloria al Padre y al [Dom]Hijo  #p102.16
+[Fam]y al Espíritu S[Dom]anto,  #p102.17
+como era en el principio, ahora y si[Fam]empre,  #p102.18
+por los siglos de los siglos. Am[Sib]én.  #p102.19
+-- variante: Mim (con cejillo I)
+1 [Mim]¿Hasta cuándo, Señor, seguirás olvidán[Sim]dome?  #p103.03
+2 [Mim]¿Hasta cuándo me esconderás tu [Sim]rostro?  #p103.04
++ ¿Hasta cuándo he de estar preocupado, +  #p103.05
+3 con el corazón apenado todo e[Mim]l día?  #p103.06
+4 ¿Hasta cuándo va a triunfar mi en[La]emigo?  #p103.07
+~
++ [Mim]Atiende y respóndeme, Señor, Dios mío; +  #p103.08 #v
+1 da luz a mis [Sim]ojos  #p103.09
+2 [Mim]para que no me duerma en la [Sim]muerte,  #p103.10
+3 para que no diga mi enemigo: “Lo he ve[Mim]ncido”,  #p103.11
+4 ni se alegre mi adversario de mi fra[La]caso.  #p103.12
+~
+1 [Mim]Porque yo confío en tu miseri[Sim]cordia:  #p103.13
+2 [Mim]alegra mi corazón con tu au[Sim]xilio,  #p103.14
+4 [Mim]y cantaré al Señor por el bien que me ha [La]hecho.  #p103.15
+~
+[Mim]Gloria al Padre y al [Sim]Hijo  #p103.16
+[Mim]y al Espíritu Sa[Sim]nto,  #p103.17
+como era en el principio, ahora y si[Mim]empre,  #p103.18
+por los siglos de los siglos. Am[La]én.  #p103.19
+
+== salmo | Salmo 13 · Corrupción y necedad del impío | sentado
+rubrica: Donde abundó el pecado, sobreabundó la gracia. (Rm 5, 20)
+# letra revisada; origen OCR coro: p066, p067
+Dice el necio para sí:
+“No hay Dios”.
+Se han corrompido cometiendo abominaciones,
+no hay quien obre bien.
+~
+El Señor observa desde el cielo
+a los hijos de Adán,
+para ver si hay alguno sensato
+que busque a Dios.
+~
+Todos se extravían
+igualmente obstinados,
+no hay uno que obre bien,
+ni uno sólo.
+~
+Pero ¿no aprenderán los malhechores
+que devoran a mi pueblo como pan
+es, y no invocan al Señor?
+~
+Pues temblarán de espanto,
+porque Dios está con los justos.
+Podéis burlaros de los planes del desvalido,
+pero el Señor es su refugio.
+~
+¡Ojalá venga desde Sión
+la salvación de Israel!
+Cuando el Señor cambie la suerte de su pueblo,
+se alegrará Jacob y gozará Israel.
+~
+# doxología completada desde acordes (el coro dice «Gloria al Padre...»)
+Gloria al Padre y al Hijo
+y al Espíritu Santo,
+como era en el principio, ahora y siempre,
+por los siglos de los siglos. Amén.
+~
+Ant. Dichoso el que anda * por los senderos del Señor.
+-- variante: Rem
+[Rem]Dice el necio para sí:  #p104.02
+[Solm]“No hay [Rem]Dios”.  #p104.03
+Se han corrompido cometiendo abominac[Lam]iones,  #p104.04 #v
+[Rem]no hay quien obre [Lam]bien.  #p104.05
+~
+[Rem]El Señor observa desde el cielo  #p104.06
+[Solm]a los hijos de A[Rem]dán,  #p104.07
+para ver si hay alguno sen[Lam]sato  #p104.08
+[Rem]que busque a [Lam]Dios.  #p104.09
+~
+[Rem]Todos se extravían  #p104.10
+[Solm]igualmente obsti[Rem]nados,  #p104.11
+no hay uno que obre [Lam]bien,  #p104.12 #v
+[Rem]ni uno s[Lam]ólo.  #p104.13
+[Rem]Pero ¿no aprenderán los malhechores  #p104.14
+[Solm]que devoran a mi pueblo como [Rem]pan  #p104.15
+y no invocan al Se[Lam]ñor?  #p104.16
+~
+[Rem]Pues temblarán de espanto,  #p104.17
+[Solm]porque Dios está con los ju[Rem]stos.  #p104.18
+Podéis burlaros de los planes del desvali[Lam]do,  #p104.19
+[Rem]pero el Señor es su ref[Lam]ugio.  #p104.20
+~
+[Rem]¡Ojalá venga desde Sión  #p104.21
+[Solm]la salvación de Is[Rem]rael!  #p104.22
+Cuando el Señor cambie la suerte de su pu[Lam]eblo,  #p104.23 #v
+[Rem]se alegrará Jacob y gozará Is[Lam]rael.  #p104.24
+~
+[Rem]Gloria al Padre y al Hijo  #p104.25
+[Solm]y al Espíritu S[Rem]anto,  #p104.26
+como era en el principio, ahora y s[Lam]iempre,  #p104.27
+[Rem]por los siglos de los siglos. A[Lam]mén.  #p104.28
+
+== lectura | Lectura breve · Pr 3, 13-15 | sentado
+rubrica: Del libro de los Proverbios 3, 13-15
+# letra revisada; origen OCR coro: p067
+Dichoso el que encuentra sabiduría, el que alcanza inteligencia: adquirirla vale más que la plata y su renta más que el oro, es más valiosa que las perlas, ni se le comparan las joyas.
+
+== responsorio-breve | Responsorio breve | sentado
+rubrica: (Sentados; de pie para el Gloria)
+# letra revisada; origen OCR coro: p067
+V. Te gusta un corazón sincero.
+R. En mi interior me inculcas sabiduría.
+-- variante: Fa
+V. [Fa]Te gusta un corazón since[Do]ro.  #p105.05
+R. [Solm]En mi interior me inculcas s[(Sib)]abidu[Fa]ría.  #p105.06 #v
+
+== padre-nuestro | Padre Nuestro | de_pie
+rubrica: Solo en partitura en ambos libros: letra transcrita de las sílabas. En el libro de acordes hay dos versiones (MIM y REM) cuyos acordes están sobre el pentagrama y no se cargaron.
+# letra revisada; origen OCR coro: p067
+Padre nuestro que estás en el cielo, santificado sea tu nombre, venga a nosotros tu reino,
+hágase tu voluntad en la tierra como en el cielo. Danos hoy nuestro pan de cada día,
+perdona nuestras ofensas, como también nosotros perdonamos a los que nos ofenden;
+no nos dejes caer en la tentación, y líbranos del mal.
+
+== oracion-final | Oración final | de_pie
+rubrica: «Oremos» y «Amén» se cantan (solo en partitura).
+# letra revisada; origen OCR coro: p067
+Oremos.
+Dios nuestro, que revelaste a Pedro tu plan de salvar a todas las naciones, danos tu gracia para que todas nuestras acciones sean agradables a tus ojos y útiles a tu designio de amor y salvación universal. Por Cristo nuestro Señor. Amén.
+~
+V. Bendigamos al Señor.
+R. Demos gracias a Dios.
+~
+V. El Señor esté con nosotros.
+R. Y con nuestros hermanos ausentes.
