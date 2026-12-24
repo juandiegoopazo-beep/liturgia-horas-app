@@ -144,3 +144,16 @@ HORAS = {
         (ORACION_FINAL_RUB, ["Oremos.", J("p054.25-p054.28"), "~", *DESPEDIDA]),
     ],
 }
+
+# Cortes de estrofa que el borrador no detectó (renglón normal después de uno ancho, o inicio
+# de página: el libro no parte estrofas entre páginas). Verificados en la imagen.
+CORTES = {
+    # Invitatorio (mismos cortes que el de Domingo)
+    "p037.18", "p037.22", "p038.00", "p038.02", "p038.04",
+    # Salmo 5, Cántico 1 Cro 29, Salmo 28
+    "p039.22", "p040.00", "p040.23", "p040.27", "p040.29", "p041.00", "p041.17", "p042.00",
+    # Hora Intermedia: Salmo 18 B, Salmo 7
+    "p045.10", "p046.00", "p046.19", "p046.26", "p046.30", "p047.08",
+    # Vísperas: Salmo 10, Salmo 14, Cántico de Efesios
+    "p050.14", "p050.18", "p051.16", "p052.22", "p052.25",
+}
