@@ -10,9 +10,9 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['favicon.svg', 'favicon.ico', 'apple-touch-icon-180x180.png'],
       manifest: {
-        name: 'Liturgia de las Horas · Misión País',
+        name: 'Liturgia de las Horas · Movimiento Apostólico Manquehue',
         short_name: 'Liturgia',
-        description: 'Liturgia de las Horas (ed. Movimiento Apostólico Manquehue) para Verano de Misión País',
+        description: 'Liturgia de las Horas (edición del Movimiento Apostólico Manquehue)',
         lang: 'es',
         start_url: '/',
         display: 'standalone',

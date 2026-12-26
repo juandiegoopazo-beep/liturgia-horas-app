@@ -1,7 +1,7 @@
-# Liturgia de las Horas · Verano de Misión País
+# Liturgia de las Horas · Movimiento Apostólico Manquehue
 
-PWA para organizar y mostrar la Liturgia de las Horas (edición Movimiento
-Apostólico Manquehue) en las actividades de Verano de Misión País.
+PWA para organizar y mostrar la Liturgia de las Horas (edición del Movimiento
+Apostólico Manquehue).
 
 **Stack:** React + Vite · Supabase · Netlify · PWA (vite-plugin-pwa)
 

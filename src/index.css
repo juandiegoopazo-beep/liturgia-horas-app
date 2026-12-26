@@ -242,3 +242,40 @@ ul.lista, ul.grilla, ol.partes { list-style: none; margin: 0; padding: 0; }
   padding: 8px 18px;
   cursor: pointer;
 }
+
+/* Partitura por frase ---------------------------------------------------- */
+.partitura { margin: 2px 0 10px; font-family: var(--sans); }
+.partitura-boton {
+  font: inherit; font-size: 0.78rem; color: var(--tenue);
+  background: transparent; border: 1px solid var(--borde); border-radius: 999px;
+  padding: 3px 10px; cursor: pointer;
+}
+.partitura-boton:hover, .partitura-boton[aria-expanded='true'] { color: var(--acento); border-color: var(--acento); }
+.partitura-panel {
+  margin-top: 6px; padding: 8px 10px; border: 1px solid var(--borde); border-radius: 10px;
+  background: var(--superficie); color: var(--tinta);
+}
+.partitura-fila { display: flex; align-items: center; gap: 10px; }
+.partitura-play {
+  flex: none; width: 40px; height: 40px; border-radius: 50%;
+  border: 1px solid var(--acento); background: var(--acento-suave); color: var(--acento);
+  font-size: 1rem; cursor: pointer;
+}
+.partitura-play:disabled { opacity: 0.4; cursor: default; }
+.partitura-pentagrama { flex: 1; min-width: 0; overflow-x: auto; }
+.partitura-pentagrama svg { max-width: 100%; height: auto; }
+.partitura-pentagrama .abcjs-note.sonando, .partitura-pentagrama .abcjs-note.sonando * { fill: var(--acento); stroke: var(--acento); }
+.partitura-nota { margin: 6px 0 0; font-size: 0.78rem; color: var(--tenue); }
+
+/* Hoja de comparación de partituras (solo desarrollo) */
+.comparar { list-style: none; padding: 0; display: grid; gap: 18px; }
+.comparar-item { background: var(--superficie); border: 1px solid var(--borde); border-radius: var(--radio); padding: 12px; }
+.comparar-item h2 { font-size: 1rem; margin: 0 0 2px; }
+.comparar-item img { display: block; width: 100%; height: auto; background: #fff; border-radius: 6px; margin: 8px 0; }
+.partitura-pentagrama .abcjs-tempo { display: none; }
+.partitura-fila { align-items: flex-start; }
+.partitura-pentagrama svg { max-width: none; }
+/* los elementos de la grilla no deben crecer con el pentagrama: este se desplaza dentro de su panel */
+.partes > .parte { min-width: 0; }
+.partitura-pentagrama { max-width: 100%; }
+.comparar > .comparar-item { min-width: 0; }

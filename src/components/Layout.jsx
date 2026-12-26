@@ -39,7 +39,7 @@ export default function Layout() {
           <span className="cruz" aria-hidden="true">✠</span>
           <span>
             <strong>Liturgia de las Horas</strong>
-            <small>Verano de Misión País</small>
+            <small>Movimiento Apostólico Manquehue</small>
           </span>
         </Link>
       </header>

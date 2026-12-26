@@ -1,0 +1,1741 @@
+{
+  "_formato": "melodias: frases en notación ABC (transcritas del libro de coro y revisadas contra la imagen). enlaces: hora, parte (orden 1..n), líneas desde/hasta (orden 1..n dentro de la parte), modo literal|tono|estrofa. estrofas: el himno se canta con las frases de la estrofa escrita; se ligan verso a verso en las demás estrofas. transposiciones: semitonos de cada variante de cifrado respecto del tono del coro.",
+  "melodias": {
+    "invocacion-v": {
+      "descripcion": "Invocación · V. Dios mío, ven en mi auxilio",
+      "fuente": "coro p009, pentagrama 1",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:E\nE2 | E D C !tenuto!E !tenuto!E |]\nw: Dios~mío, ven en mi~aux-i-lio.",
+      "revisado": true
+    },
+    "invocacion-r": {
+      "descripcion": "Invocación · R. Señor, date prisa en socorrerme",
+      "fuente": "coro p009, pentagrama 2",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:E\nG2 A A | A A A !tenuto!G !tenuto!G |]\nw: Señor,~date pri-sa en so-co-rrer-me.",
+      "revisado": true
+    },
+    "invocacion-gloria": {
+      "descripcion": "Invocación · Gloria al Padre",
+      "fuente": "coro p009, pentagrama 3",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:E\nE4 | E2 D C E E |]\nw: Gloria~al~Padre~y~al~Hijo, y~al~Es~pí-ri-tu San-to.",
+      "revisado": true
+    },
+    "invocacion-como-era": {
+      "descripcion": "Invocación · Como era en el principio",
+      "fuente": "coro p009, pentagrama 4",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:E\nE4 F F F E E |\nw: Como~era~en~el~principio~a-ho-ra y siem-pre.",
+      "revisado": true
+    },
+    "invocacion-siglos": {
+      "descripcion": "Invocación · por los siglos… Amén. Aleluya",
+      "fuente": "coro p009, pentagrama 5",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:E\nG4 A A A G | G A (!tenuto!G !tenuto!F) !tenuto!E |]\nw: por~los~siglos~de~los si-glos A-mén. A-le-lu_ ya.",
+      "revisado": true
+    },
+    "himno-iv-1": {
+      "descripcion": "Himno «Oh Creador de todo cuanto existe» · verso 1",
+      "fuente": "coro p010, pentagrama 1",
+      "abc": "X:1\nL:1/8\nM:none\nQ:1/4=76\nK:Em\nB, EF | G3 G | FF EF | ^D2 B,2 |\nw: Oh Cre-a-dor de to-do cuan-to~ex-is-te,",
+      "revisado": true
+    },
+    "himno-iv-2": {
+      "descripcion": "Himno «Oh Creador de todo cuanto existe» · verso 2",
+      "fuente": "coro p010, pentagramas 1–2",
+      "abc": "X:1\nL:1/8\nM:none\nQ:1/4=76\nK:Em\nDC | B,2 EE | EE E^D | E2 E2 |\nw: Tú que guí-as los tiem-pos y sus sig-nos:",
+      "revisado": true
+    },
+    "himno-iv-3": {
+      "descripcion": "Himno «Oh Creador de todo cuanto existe» · verso 3",
+      "fuente": "coro p010, pentagrama 2",
+      "abc": "X:1\nL:1/8\nM:none\nQ:1/4=76\nK:Em\nGA | B2 BB | AA cc | B2 B2 |\nw: la se-ma-na que hoy su cur-so~a-ca-ba",
+      "revisado": true
+    },
+    "himno-iv-4": {
+      "descripcion": "Himno «Oh Creador de todo cuanto existe» · verso 4",
+      "fuente": "coro p010, pentagrama 3",
+      "abc": "X:1\nL:1/8\nM:none\nQ:1/4=76\nK:Em\nE | GG FE | A2 A2 ED | E2 E2 ||\nw: vuel-ve~a la~e-ter-ni-dad de don-de vi-no.",
+      "revisado": true
+    },
+    "himno-iv-amen": {
+      "descripcion": "Himno «Oh Creador de todo cuanto existe» · Amén",
+      "fuente": "coro p010, pentagrama 3 (final)",
+      "abc": "X:1\nL:1/8\nM:none\nQ:1/4=76\nK:Em\n!tenuto!D2 !tenuto!E2 ||\nw: A-mén.",
+      "revisado": true
+    },
+    "antifona-iv-fam": {
+      "descripcion": "Entonación de la antífona «iv)» (// corresponde al * de la antífona)",
+      "fuente": "coro p011, pentagrama 1 (igual en p012)",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:Fm\nF2 A G \"^//\"y F2 E F ||",
+      "revisado": true
+    },
+    "tono-c3": {
+      "descripcion": "Tono de salmo «c3»",
+      "fuente": "coro p011, pentagrama 2 (igual en p012)",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:Fm\nF2 G | A2 G | \"^-1\"C2 F | F2 =D ||",
+      "revisado": true
+    },
+    "antifona-v-la": {
+      "descripcion": "Entonación de la antífona «v)» (// corresponde al * de la antífona)",
+      "fuente": "coro p013, pentagrama 1",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:A\nC2 E D \"^//\"y D2 F E ||",
+      "revisado": true
+    },
+    "tono-flp": {
+      "descripcion": "Tono del Cántico de Filipenses (los números 1–4 del texto indican el tramo del tono)",
+      "fuente": "coro p013, pentagrama 2",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:A\nC2 D B, E | E2 F A | A2 G F G | E2 D E F | \"^-2\"F2 G ||",
+      "revisado": true
+    },
+    "responsorio-cuantas": {
+      "descripcion": "Responsorio · Cuántas son tus obras, Señor (y Gloria al Padre)",
+      "fuente": "coro p014, pentagrama 1",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:G\nE E !tenuto!D E (EG) G A !tenuto!G |]\nw: Cuán-tas son tus o_ bras Se-ñor.\nw: Gloria~al~Padre~y~al~Hijo y~al Es-pí-ri_ tu Santo_",
+      "revisado": true
+    },
+    "responsorio-todas": {
+      "descripcion": "Responsorio · Y todas las hiciste con sabiduría, tus obras, Señor",
+      "fuente": "coro p014, pentagrama 2",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:G\nG A A G F !tenuto!E !tenuto!E D D E G !tenuto!A !tenuto!A | E (EG) G A !tenuto!G |]\nw: Y to-das las hi-cis-te con sa-bi-du-rí-a, tus o_ bras, Se-ñor.",
+      "revisado": true
+    },
+    "preces-respuesta": {
+      "descripcion": "Respuesta a las preces (el libro pone esta letra bajo el pentagrama)",
+      "fuente": "coro p014, pentagrama 3 (igual en p022 y p034)",
+      "abc": "X:1\nL:1/8\nM:none\nQ:1/4=76\nK:F\n(FE) DE | F2 D2 | AA =BG | A2 z2 |]\nw: Por_ tu vic-to-ria, sál-va-nos, Se-ñor.",
+      "revisado": true
+    },
+    "magnificat-antifona-domingo": {
+      "descripcion": "Antífona del Magníficat (sugerida) · Donde están dos o tres reunidos",
+      "fuente": "coro p006 (pág. 4), pentagramas 1–2",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:G\nE2 G F \"^//\"y [|]\nw: Donde~están~dos~o~tres~reunidos~en~mi nom-bre,\nE2 D E || D F E3/2 E3/2 |]\nw: allí~estoy~yo~en~medio~de e-llos. A-le-lu-ya.",
+      "revisado": true
+    },
+    "magnificat-tono": {
+      "descripcion": "Tono del Magníficat",
+      "fuente": "coro p008, pentagrama 1",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:G\n\"^-1\"E2 G | E2 F B, | F2 A G E |]",
+      "revisado": true
+    },
+    "padre-nuestro-1": {
+      "descripcion": "Padre Nuestro · frase 1",
+      "fuente": "coro p015, renglón 1 (igual en p023 y p035)",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:E\nE F | G4 F G F E | F4 E F G F | G4 F G !tenuto!F !tenuto!E |\nw: Pa-dre nuestro~que~estás en el cie-lo, santificado~se-a tu nom-bre, venga~a~noso-tros tu rei-no,",
+      "revisado": true
+    },
+    "padre-nuestro-2": {
+      "descripcion": "Padre Nuestro · frase 2",
+      "fuente": "coro p015, renglón 2 (igual en p023 y p035)",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:E\nG4 | G4 F E F F | E F | G4 F G F E |\nw: hágase~tu~voluntad en~la~tierra~co-mo~en el cie-lo. Da-nos hoy~nuestro~pan~de ca-da dí-a,",
+      "revisado": true
+    },
+    "padre-nuestro-3": {
+      "descripcion": "Padre Nuestro · frase 3",
+      "fuente": "coro p015, renglón 3 (igual en p023 y p035)",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:E\nG4 | G4 | G2 F E F F |\nw: perdona~nuestras~ofensas, como~también~nosotros~perdonamos a~los~que nos o-fen-den;",
+      "revisado": true
+    },
+    "padre-nuestro-4": {
+      "descripcion": "Padre Nuestro · frase 4",
+      "fuente": "coro p015, renglones 3–4 (igual en p023 y p035)",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:E\nC E | F2 G F2 E F2 | E F2 G E |]\nw: no nos dejes~ca-er en~la~ten-ta-ción, y líbranos del mal.",
+      "revisado": true
+    },
+    "conclusion-oremos": {
+      "descripcion": "Conclusión · Oremos",
+      "fuente": "coro p015, conclusión (igual en p023, p027 y p035)",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:G\nF E F ||\nw: O-re-mos",
+      "revisado": true
+    },
+    "conclusion-amen": {
+      "descripcion": "Conclusión · Amén",
+      "fuente": "coro p015, conclusión (igual en p023, p027 y p035)",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:G\nE E F ||\nw: A-me-en",
+      "revisado": true
+    },
+    "antifona-i-do": {
+      "descripcion": "Entonación de la antífona «i)» con Aleluya (// corresponde al * de la antífona)",
+      "fuente": "coro p016, pentagrama 1 (igual en p017 y p018)",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:C\nC2 D G \"^//\"y F2 E D || C E D3/2 D3/2 |]\nw: * * * * * * * A-le-lu-ya.",
+      "revisado": true
+    },
+    "tono-d1": {
+      "descripcion": "Tono del invitatorio «d1»",
+      "fuente": "coro p016, pentagrama 2",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:C\nC2 E D E | E2 G ^F G | G2 \"^-1\"A G =F | E2 D C D ||",
+      "revisado": true
+    },
+    "himno-aurora-1": {
+      "descripcion": "Himno «Ya la aurora del día resplandece» · verso 1",
+      "fuente": "coro p017, pentagrama 2",
+      "abc": "X:1\nL:1/8\nM:none\nQ:1/4=76\nK:G\nz2 B,C | D2 DD | EE GG | D2 D2 |\nw: Ya la~au-ro-ra del dí-a res-plan-de-ce,",
+      "revisado": true
+    },
+    "himno-aurora-2": {
+      "descripcion": "Himno «Ya la aurora del día resplandece» · verso 2",
+      "fuente": "coro p017, pentagramas 2 y 3",
+      "abc": "X:1\nL:1/8\nM:none\nQ:1/4=76\nK:G\nz2 GF | E2 EG | AA BB | A4 |\nw: la luz san-ta del dí-a del Se-ñor,",
+      "revisado": true
+    },
+    "himno-aurora-3": {
+      "descripcion": "Himno «Ya la aurora del día resplandece» · verso 3",
+      "fuente": "coro p017, pentagrama 3",
+      "abc": "X:1\nL:1/8\nM:none\nQ:1/4=76\nK:G\nz2 GA | B2 BA | GG AB | A2 D2 |\nw: con-sa-gra-do, Je-sús, por el mis-te-rio",
+      "revisado": true
+    },
+    "himno-aurora-4": {
+      "descripcion": "Himno «Ya la aurora del día resplandece» · verso 4",
+      "fuente": "coro p017, pentagrama 4",
+      "abc": "X:1\nL:1/8\nM:none\nQ:1/4=76\nK:G\nz2 ED | C2 CB, | A,A, B,C | D4 ||\nw: de la glo-ria de tu Re-su-rrec-ción.",
+      "revisado": true
+    },
+    "himno-aurora-amen": {
+      "descripcion": "Himno «Ya la aurora del día resplandece» · Amén",
+      "fuente": "coro p017, pentagrama 4 (final)",
+      "abc": "X:1\nL:1/8\nM:none\nQ:1/4=76\nK:G\n(3(DED) (C2 | D2) z2 |]\nw: A__ mén_",
+      "revisado": true
+    },
+    "tono-c1": {
+      "descripcion": "Tono de salmo «c1»",
+      "fuente": "coro p018, pentagrama 2",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:C\nC2 D E | E2 G D | G2 \"^-1\"c A | D2 F G ||",
+      "revisado": true
+    },
+    "antifona-iii-rem": {
+      "descripcion": "Entonación de la antífona «iii)» en Re menor (// corresponde al * de la antífona)",
+      "fuente": "coro p019, pentagrama 1",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:Dm\nD2 A \"^//\"y E2 C D ||",
+      "revisado": true
+    },
+    "tono-dn3": {
+      "descripcion": "Tono del cántico de Daniel 3",
+      "fuente": "coro p019, pentagrama 2",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:Dm\nD2 !breath!F F E2 D | F2 !breath!A A F2 G ||",
+      "revisado": true
+    },
+    "antifona-iii-dom": {
+      "descripcion": "Entonación de la antífona «iii)» en Do menor, con Aleluya (// corresponde al * de la antífona)",
+      "fuente": "coro p021, pentagrama 1",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:Cm\nC2 G \"^//\"y D2 B, C || B, D C3/2 C3/2 |]\nw: * * * * * * A-le-lu-ya.",
+      "revisado": true
+    },
+    "tono-a5": {
+      "descripcion": "Tono de salmo «a5»",
+      "fuente": "coro p021, pentagrama 2",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:Cm\nC2 D F G | B2 \"^-1\"=A F G | G2 F E F | E2 D B, C ||",
+      "revisado": true
+    },
+    "responsorio-cristo": {
+      "descripcion": "Responsorio breve «Cristo, Hijo de Dios vivo» (y el Gloria, segunda línea de letra)",
+      "fuente": "coro p022, pentagrama 1",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:F\n(CD) F2 (FG) !tenuto!F A2 (FE) D !tenuto!C !tenuto!C |]\nw: Cris-to, Hijo~de~Dios vi_ vo, ten~piedad de_ no-so-tros.\nw: Gloria~al Padre y~al~Hi- jo_ y~al Espí- ri_ tu San-to.",
+      "revisado": true
+    },
+    "responsorio-tu-que": {
+      "descripcion": "Responsorio breve «Tú que estás sentado a la derecha del Padre»",
+      "fuente": "coro p022, pentagrama 2",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:F\nF2 D2 G2 F2 | A2 (FE) D !tenuto!C !tenuto!C |]\nw: Tú~que~estás sentado a~la~derecha del~Padre. Ten~piedad de_ no-so-tros.",
+      "revisado": true
+    },
+    "kyrie": {
+      "descripcion": "Kyrie eleison",
+      "fuente": "coro p022, pentagramas 3 y 5",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:E\nE E !tenuto!F (E | F) A G E3/2 |]\nw: Ky-ri-e e_ le-i-son.",
+      "revisado": true
+    },
+    "christe": {
+      "descripcion": "Christe eleison",
+      "fuente": "coro p022, pentagrama 4",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:E\n!tenuto!E !tenuto!F (E | F) A G E3/2 |]\nw: Chris-te e_ le-i-son.",
+      "revisado": true
+    },
+    "benedictus-antifona-domingo": {
+      "descripcion": "Antífona del Benedictus · Domingo (sugerida)",
+      "fuente": "coro p003, pentagramas 1 y 2",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:G\nG2 A \"^//\"y [|]\nw: Señor,~¿a~quién~vamos~a~acu- dir?\nE2 F G || F A G3/2 G3/2 |]\nw: Tú~tienes~palabras~de~vida~e- ter-na. A-le-lu-ya.",
+      "revisado": true
+    },
+    "benedictus-tono": {
+      "descripcion": "Tono del Benedictus",
+      "fuente": "coro p005, pentagrama 1",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:G\nG2 E D G | G2 (E F G D) |]",
+      "revisado": true
+    },
+    "himno-riges-1": {
+      "descripcion": "Himno «Tú que riges potente el universo» · verso 1",
+      "fuente": "coro p024, pentagrama 1",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:Ddor\nA A !tenuto!A A A G G F G !tenuto!A !breath!!tenuto!A\nw: Tú que ri-ges po-ten-te~el u-ni-ver-so,",
+      "revisado": true
+    },
+    "himno-riges-2": {
+      "descripcion": "Himno «Tú que riges potente el universo» · verso 2",
+      "fuente": "coro p024, pentagrama 1",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:Ddor\nD D !tenuto!G G A B B A G !tenuto!A !tenuto!A\nw: la~al-ter-nan-cia de tiem-pos y su-ce-sos;",
+      "revisado": true
+    },
+    "himno-riges-3": {
+      "descripcion": "Himno «Tú que riges potente el universo» · verso 3",
+      "fuente": "coro p024, pentagrama 2",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:Ddor\nA A !tenuto!F F F F F G A !tenuto!G !breath!!tenuto!G\nw: de ti vie-ne~el ful-gor de la ma-ña-na",
+      "revisado": true
+    },
+    "himno-riges-4": {
+      "descripcion": "Himno «Tú que riges potente el universo» · verso 4",
+      "fuente": "coro p024, pentagrama 2",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:Ddor\nC C !tenuto!F F F E E A, A, !tenuto!D !tenuto!D ||\nw: y tú das ple-ni-tud al me-dio-dí-a.",
+      "revisado": true
+    },
+    "antifona-viii-do": {
+      "descripcion": "Entonación de la antífona «viii)» con Aleluya (// corresponde al * de la antífona)",
+      "fuente": "coro p024, pentagrama 3 (igual en p027)",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:C\nG2 C \"^//\"y G2 F A G || F A G3/2 G3/2 |]\nw: * * * * * * * A-le-lu-ya.",
+      "revisado": true
+    },
+    "tono-d4": {
+      "descripcion": "Tono de salmo «d4»",
+      "fuente": "coro p025, pentagramas 1 y 2 (igual en p026)",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:C\nG2 E F G | F2 G E | A2 \"^-1\"F G A | A2 G E ||",
+      "revisado": true
+    },
+    "tono-d7": {
+      "descripcion": "Tono «d7» del responsorio breve (con flexa)",
+      "fuente": "coro p027, pentagrama 2",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:C\nG2 A E | F2 D E || \"^flexa\"G2 E ||",
+      "revisado": true
+    },
+    "himno-hacedor-1": {
+      "descripcion": "Himno «Hacedor de la luz, Tú que creaste» · verso 1",
+      "fuente": "coro p029, pentagrama 1",
+      "abc": "X:1\nL:1/8\nM:none\nQ:1/4=76\nK:Em\nz2 GF | E2 EG | FF EF | G2 G2 |\nw: Ha-ce-dor de la luz, Tú que cre-as-te",
+      "revisado": true
+    },
+    "himno-hacedor-2": {
+      "descripcion": "Himno «Hacedor de la luz, Tú que creaste» · verso 2",
+      "fuente": "coro p029, pentagramas 1 y 2",
+      "abc": "X:1\nL:1/8\nM:none\nQ:1/4=76\nK:Em\nz2 GB | A2 AF | GF EG | A2 A2 |\nw: la que bri-lla~en los dí-as de~es-te tiem-po,",
+      "revisado": true
+    },
+    "himno-hacedor-3": {
+      "descripcion": "Himno «Hacedor de la luz, Tú que creaste» · verso 3",
+      "fuente": "coro p029, pentagramas 2 y 3",
+      "abc": "X:1\nL:1/8\nM:none\nQ:1/4=76\nK:Em\nz2 AA | G2 GG | GB AG | A2 A2 |\nw: y por me-dio de sus pri-me-ros ra-yos,",
+      "revisado": true
+    },
+    "himno-hacedor-4": {
+      "descripcion": "Himno «Hacedor de la luz, Tú que creaste» · verso 4",
+      "fuente": "coro p029, pentagrama 3",
+      "abc": "X:1\nL:1/8\nM:none\nQ:1/4=76\nK:Em\nz2 AG | F2 FE | DF GF | E2 E2 ||\nw: dis-te~o-ri-gen al u-ni-ver-so~en-te-ro.",
+      "revisado": true
+    },
+    "himno-hacedor-amen": {
+      "descripcion": "Himno «Hacedor de la luz, Tú que creaste» · Amén",
+      "fuente": "coro p029, pentagrama 3 (final)",
+      "abc": "X:1\nL:1/8\nM:none\nQ:1/4=76\nK:Em\n!tenuto!D2 !tenuto!E2 ||\nw: A-mén.",
+      "revisado": true
+    },
+    "antifona-ii-mi": {
+      "descripcion": "Entonación de la antífona «ii)» en Mi, con Aleluya (// corresponde al * de la antífona)",
+      "fuente": "coro p030, pentagrama 1",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:E\nE2 F \"^//\"y C2 D E || D F E3/2 E3/2 |]\nw: * * * * * * A-le-lu-ya.",
+      "revisado": true
+    },
+    "s109-oraculo": {
+      "descripcion": "Salmo 109 · Salmista I: Oráculo del Señor a mi Señor",
+      "fuente": "coro p030, pentagrama 2 (primera mitad)",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:E\n\"^Salmista I\"E G2 F D !tenuto!E |\nw: O-ráculo~del~Señor~a mi Se-ñor:",
+      "revisado": true
+    },
+    "s109-sientate": {
+      "descripcion": "Salmo 109 · Salmista II: Siéntate a mi derecha",
+      "fuente": "coro p030, pentagrama 2 (segunda mitad)",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:E\n\"^Salmista II\"E2 C F !tenuto!F\nw: Siéntate~a~mi de-re-cha,",
+      "revisado": true
+    },
+    "s109-desde-sion": {
+      "descripcion": "Salmo 109 · Todos: Desde Sión extenderá el Señor el poder de tu cetro",
+      "fuente": "coro p030, pentagramas 3 y 4",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:E\n\"^Todos\"E E E B B B A G F !tenuto!E [|]\nw: Des-de Si-ón ex-ten-de-rá~el Se-ñor\nF G (AG) F E (DE) !tenuto!F\nw: el po-der_ de tu ce_ tro:",
+      "revisado": true
+    },
+    "s109-somete": {
+      "descripcion": "Salmo 109 · somete en la batalla a tus enemigos",
+      "fuente": "coro p030, pentagrama 5",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:E\nB, C C C C F F F G F (EC) !tenuto!E\nw: so-me-te~en la ba-ta-lla~a tus e-ne-mi_ gos.",
+      "revisado": true
+    },
+    "s109-eres": {
+      "descripcion": "Salmo 109 · Salmista II: Eres príncipe desde el día de tu nacimiento",
+      "fuente": "coro p030, pentagrama 6",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:E\n\"^Salmista II\"E E G2 G F G !tenuto!G\nw: “E-res príncipe~desde~el~día~de~tu na-ci-mien-to,",
+      "revisado": true
+    },
+    "s109-entre": {
+      "descripcion": "Salmo 109 · entre esplendores sagrados",
+      "fuente": "coro p030, pentagrama 7",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:E\nG2 F E C !tenuto!F\nw: entre~esplendores sa-gra_ dos;",
+      "revisado": true
+    },
+    "s109-yo": {
+      "descripcion": "Salmo 109 · yo mismo te engendré como rocío",
+      "fuente": "coro p030, pentagrama 8",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:E\nE G2 (B^A) !tenuto!G\nw: yo mismo~te~engendré~como~ro- cí_ o,",
+      "revisado": true
+    },
+    "s109-antes": {
+      "descripcion": "Salmo 109 · antes de la aurora",
+      "fuente": "coro p031, pentagrama 1 (primera mitad)",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:E\nG G =A G (FE) !tenuto!F |\nw: an-tes de la~au-ro_ ra.”",
+      "revisado": true
+    },
+    "s109-jurado": {
+      "descripcion": "Salmo 109 · Salmista I: El Señor lo ha jurado y no se arrepiente",
+      "fuente": "coro p031, pentagrama 1 (segunda mitad)",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:E\n\"^Salmista I\"E E G2 F E D !tenuto!D\nw: El Se-ñor~lo~ha~jurado~y~no se~a-rre-pien-te:",
+      "revisado": true
+    },
+    "s109-tu-eres": {
+      "descripcion": "Salmo 109 · Salmista II: Tú eres sacerdote eterno",
+      "fuente": "coro p031, pentagrama 2",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:E\n\"^Salmista II\"D E2 C F !tenuto!F\nw: “Tú eres~sacerdote e-ter-no",
+      "revisado": true
+    },
+    "s109-segun": {
+      "descripcion": "Salmo 109 · según el rito de Melquisedec",
+      "fuente": "coro p031, pentagrama 3",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:E\nG G G (B^A) !tenuto!G G G (=AG) (FE) !tenuto!F\nw: se-gún el ri_ to de Mel-qui_ se_ dec.”",
+      "revisado": true
+    },
+    "s109-el-senor": {
+      "descripcion": "Salmo 109 · Todos: El Señor a tu derecha, el día de su ira",
+      "fuente": "coro p031, pentagrama 4",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:E\n\"^Todos\"E E B2 B B A G F E !tenuto!E\nw: El Se-ñor~a~tu~derecha, el dí-a de su i-ra,",
+      "revisado": true
+    },
+    "s109-quebrantara": {
+      "descripcion": "Salmo 109 · quebrantará a los reyes",
+      "fuente": "coro p031, pentagrama 5",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:E\nE F G A G (FE) !tenuto!F\nw: que-bran-ta-rá~a los re_ yes.",
+      "revisado": true
+    },
+    "s109-camino": {
+      "descripcion": "Salmo 109 · Salmista I: En su camino beberá del torrente",
+      "fuente": "coro p031, pentagrama 6",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:E\n\"^Salmista I\"E E E G !tenuto!G G G G F E (DE) !tenuto!F\nw: En su ca-mi-no be-be-rá del to-rren_ te,",
+      "revisado": true
+    },
+    "s109-por-eso": {
+      "descripcion": "Salmo 109 · por eso levantará la cabeza",
+      "fuente": "coro p031, pentagrama 7",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:E\nB, C2 F G F (EC) !tenuto!E\nw: por eso~levanta- rá la ca-be_ za.",
+      "revisado": true
+    },
+    "antifona-i-re": {
+      "descripcion": "Entonación de la antífona «i)» en Re, con Aleluya (// corresponde al * de la antífona)",
+      "fuente": "coro p031, pentagrama 8",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:D\nD2 E A \"^//\"y G2 F E || D F E3/2 E3/2 |]\nw: * * * * * * * A-le-lu-ya.",
+      "revisado": true
+    },
+    "tono-d5": {
+      "descripcion": "Tono de salmo «d5»",
+      "fuente": "coro p031, pentagrama 9",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:D\nD2 F E A | F2 D E F | F2 \"^-1\"E D F | A2 E G F ||",
+      "revisado": true
+    },
+    "antifona-ii-sol": {
+      "descripcion": "Entonación de la antífona «ii)» en Sol, con Aleluya (// corresponde al * de la antífona)",
+      "fuente": "coro p032, pentagrama 1",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:G\nG2 A \"^//\"y E2 F G || F A G3/2 G3/2 |]\nw: * * * * * * A-le-lu-ya.",
+      "revisado": true
+    },
+    "ap19-aleluya": {
+      "descripcion": "Cántico Ap 19 · Aleluya, aleluya (lo repiten todos)",
+      "fuente": "coro p033, pentagrama 1",
+      "abc": "X:1\nL:1/8\nM:none\nQ:1/4=76\nK:G\nDD | G2 E2 | EE | (BAG) | \"^repiten todos\"(FGE) | D3 :|\nw: A-le-lu-ya, a-le-lu_____ ya.",
+      "revisado": true
+    },
+    "ap19-salvacion": {
+      "descripcion": "Cántico Ap 19 · Solista: La salvación y la gloria y el poder son de nuestro Dios",
+      "fuente": "coro p033, pentagramas 2 y 3",
+      "abc": "X:1\nL:1/8\nM:none\nQ:1/4=76\nK:G\n\"^solista\"B,B,B, | CCC | E2 E2 | EE | D3 | D2 E | (GF)E | F3 ||\nw: La sal-va-ción y la glo-ria y~el po-der son de nues_ tro Dios.",
+      "revisado": true
+    },
+    "ap19-juicios": {
+      "descripcion": "Cántico Ap 19 · Todos: Aleluya. Porque sus juicios son verdaderos y justos. Aleluya",
+      "fuente": "coro p033, pentagramas 3 y 4",
+      "abc": "X:1\nL:1/8\nM:none\nQ:1/4=76\nK:G\n\"^todos\"DD | G2 E2 | EEE | F2 F | FFF | FED | G2 G2 | z EE | (BAG) | (FGE) | D3 ||\nw: A-le-lu-ya. Por-que sus jui-cios son ver-da-de-ros y jus-tos. A-le-lu_____ ya.",
+      "revisado": true
+    },
+    "ap19-alabad": {
+      "descripcion": "Cántico Ap 19 · Solista: Alabad al Señor, sus siervos todos",
+      "fuente": "coro p033, pentagrama 5",
+      "abc": "X:1\nL:1/8\nM:none\nQ:1/4=76\nK:G\n\"^solista\"B,B, | CCC | E2 E | D2 E | (GFE) | F3 ||\nw: A-la-bad al Se-ñor, sus sier-vos to__ dos.",
+      "revisado": true
+    },
+    "ap19-temeis": {
+      "descripcion": "Cántico Ap 19 · Todos: Aleluya. Los que le teméis, pequeños y grandes. Aleluya",
+      "fuente": "coro p033, pentagramas 6 y 7",
+      "abc": "X:1\nL:1/8\nM:none\nQ:1/4=76\nK:G\n\"^todos\"DD | G2 E2 | EE EE | F2 F | FED | G2 G2 | z EE | (BAG) | (FGE) | D3 ||\nw: A-le-lu-ya. Los que le te-méis, pe-que-ños y gran-des. A-le-lu_____ ya.",
+      "revisado": true
+    },
+    "ap19-reina": {
+      "descripcion": "Cántico Ap 19 · Solista: Porque reina el Señor, nuestro Dios, dueño de todo",
+      "fuente": "coro p033, pentagramas 7 y 8",
+      "abc": "X:1\nL:1/8\nM:none\nQ:1/4=76\nK:G\n\"^solista\"B,B, | CCC | EEE | D3 | DDE | (GFE) | F3 ||\nw: Por-que rei-na~el Se-ñor, nues-tro Dios, due-ño de to__ do.",
+      "revisado": true
+    },
+    "ap19-gocemos": {
+      "descripcion": "Cántico Ap 19 · Todos: Aleluya. Alegrémonos y gocemos y démosle gracias. Aleluya",
+      "fuente": "coro p033, pentagramas 9 y 10",
+      "abc": "X:1\nL:1/8\nM:none\nQ:1/4=76\nK:G\n\"^todos\"DD | G2 E2 | z EE | EE E2 | EE | FFF | FED | G2 G2 | z EE | (BAG) | (FGE) | D3 ||\nw: A-le-lu-ya. A-le-gré-mo-nos y go-ce-mos y dé-mos-le gra-cias. A-le-lu_____ ya.",
+      "revisado": true
+    },
+    "ap19-cordero": {
+      "descripcion": "Cántico Ap 19 · Solista: Llegó la boda del Cordero",
+      "fuente": "coro p033, pentagrama 11",
+      "abc": "X:1\nL:1/8\nM:none\nQ:1/4=76\nK:G\n\"^solista\"z B, | C2 C | E3 | DDE | (GFE) | F3 ||\nw: Lle-gó la bo-da del Cor-de__ ro.",
+      "revisado": true
+    },
+    "ap19-esposa": {
+      "descripcion": "Cántico Ap 19 · Todos: Aleluya. Su esposa se ha embellecido. Aleluya",
+      "fuente": "coro p033, pentagrama 12, y p034, pentagrama 1",
+      "abc": "X:1\nL:1/8\nM:none\nQ:1/4=76\nK:G\n\"^todos\"DD | G2 E2 | z E | F2 F | FED | G2 G2 | z EE | (BAG) | (FGE) | D3 |]\nw: A-le-lu-ya. Su~es-po-sa se~ha~em-be-lle-ci-do. A-le-lu_____ ya.",
+      "revisado": true
+    },
+    "ap19-final": {
+      "descripcion": "Cántico Ap 19 · Todos: Aleluya. Aleluya (final)",
+      "fuente": "coro p034, pentagrama 2",
+      "abc": "X:1\nL:1/8\nM:none\nQ:1/4=76\nK:G\n\"^todos\"DD | G2 E2 | EE | (BAG) | (FGE) | D3 |]\nw: A-le-lu-ya. A-le-lu_____ ya.",
+      "revisado": true
+    },
+    "responsorio-bendito": {
+      "descripcion": "Responsorio breve «Bendito eres, Señor, en la bóveda del cielo» (y el Gloria, segunda línea de letra)",
+      "fuente": "coro p034, pentagrama del responsorio 1",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:G\nE2 (GF) !breath!!tenuto!E E G (AA) A G E3/2 E3/2 :|\nw: Bendito~eres, Se_ ñor, en la bó-ve-da del cie-lo.\nw: Gloria~al~Padre~y~al Hi_ jo, y~al Es-pí_ ri-tu San-to.",
+      "revisado": true
+    },
+    "responsorio-digno": {
+      "descripcion": "Responsorio breve «Digno de gloria y alabanza por los siglos. En la bóveda del cielo»",
+      "fuente": "coro p034, pentagrama del responsorio 2",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:G\nE2 G2 F2 E D E3/2 E3/2 | E G A A A G E3/2 E3/2 :|\nw: Digno~de gloria~y~ala- banza por los sig-los. En la bó-ve-da del cie-lo.",
+      "revisado": true
+    },
+    "antifona-xiv-cuaresma": {
+      "descripcion": "Entonación «XIV» de las antífonas de Cuaresma",
+      "fuente": "coro p036, pentagrama 1",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:Fm\nF2 G A | A2 G F | G2 E F ||",
+      "revisado": true
+    },
+    "tono-cuaresma": {
+      "descripcion": "Tono del cántico de Cuaresma (1 Pe 2)",
+      "fuente": "coro p036, pentagrama 2",
+      "abc": "X:1\nL:1/4\nM:none\nQ:1/4=100\nK:Fm\nF2 E C | F2 \"^-1\"G A | G2 F E | E2 F (G E D C) ||",
+      "revisado": true
+    }
+  },
+  "transposiciones": [
+    {
+      "hora": "primeras-visperas",
+      "parte": 1,
+      "variante": "MiM",
+      "semitonos": 0
+    },
+    {
+      "hora": "primeras-visperas",
+      "parte": 1,
+      "variante": "ReM",
+      "semitonos": -2
+    },
+    {
+      "hora": "primeras-visperas",
+      "parte": 3,
+      "variante": "Fam (sin cejillo)",
+      "semitonos": 0
+    },
+    {
+      "hora": "primeras-visperas",
+      "parte": 3,
+      "variante": "Mim (con cejillo I)",
+      "semitonos": -1
+    },
+    {
+      "hora": "primeras-visperas",
+      "parte": 4,
+      "variante": "Fam (sin cejillo)",
+      "semitonos": 0
+    },
+    {
+      "hora": "primeras-visperas",
+      "parte": 4,
+      "variante": "Mim (con cejillo I)",
+      "semitonos": -1
+    },
+    {
+      "hora": "primeras-visperas",
+      "parte": 7,
+      "variante": "Sol (más alto)",
+      "semitonos": 0
+    },
+    {
+      "hora": "primeras-visperas",
+      "parte": 7,
+      "variante": "Fa (más bajo)",
+      "semitonos": -2
+    },
+    {
+      "hora": "laudes",
+      "parte": 3,
+      "variante": "MiM",
+      "semitonos": 0
+    },
+    {
+      "hora": "laudes",
+      "parte": 3,
+      "variante": "ReM",
+      "semitonos": -2
+    },
+    {
+      "hora": "laudes",
+      "parte": 7,
+      "variante": "Dom (sin cejillo)",
+      "semitonos": 0
+    },
+    {
+      "hora": "laudes",
+      "parte": 7,
+      "variante": "Sim (con cejillo I)",
+      "semitonos": -1
+    },
+    {
+      "hora": "hora-intermedia",
+      "parte": 1,
+      "variante": "MiM",
+      "semitonos": 0
+    },
+    {
+      "hora": "hora-intermedia",
+      "parte": 1,
+      "variante": "ReM",
+      "semitonos": -2
+    },
+    {
+      "hora": "hora-intermedia",
+      "parte": 2,
+      "variante": "Rem (tono más alto)",
+      "semitonos": 0
+    },
+    {
+      "hora": "hora-intermedia",
+      "parte": 2,
+      "variante": "Sim (tono más bajo, cejillo I o II)",
+      "semitonos": -3
+    },
+    {
+      "hora": "visperas",
+      "parte": 1,
+      "variante": "MiM",
+      "semitonos": 0
+    },
+    {
+      "hora": "visperas",
+      "parte": 1,
+      "variante": "ReM",
+      "semitonos": -2
+    },
+    {
+      "hora": "visperas",
+      "parte": 3,
+      "variante": "Mi (más alto)",
+      "semitonos": 0
+    },
+    {
+      "hora": "visperas",
+      "parte": 3,
+      "variante": "Re (con cejillo I o II, más bajo)",
+      "semitonos": -2
+    },
+    {
+      "hora": "visperas",
+      "parte": 6,
+      "variante": "Fam (sin cejillo)",
+      "semitonos": 0
+    },
+    {
+      "hora": "visperas",
+      "parte": 6,
+      "variante": "Mim (con cejillo I)",
+      "semitonos": -1
+    }
+  ],
+  "enlaces": [
+    {
+      "hora": "primeras-visperas",
+      "parte": 1,
+      "melodia": "invocacion-v",
+      "modo": "literal",
+      "desde": 1,
+      "hasta": 1
+    },
+    {
+      "hora": "primeras-visperas",
+      "parte": 1,
+      "melodia": "invocacion-r",
+      "modo": "literal",
+      "desde": 2,
+      "hasta": 2
+    },
+    {
+      "hora": "primeras-visperas",
+      "parte": 1,
+      "melodia": "invocacion-gloria",
+      "modo": "literal",
+      "desde": 3,
+      "hasta": 3
+    },
+    {
+      "hora": "primeras-visperas",
+      "parte": 1,
+      "melodia": "invocacion-como-era",
+      "modo": "literal",
+      "desde": 4,
+      "hasta": 4
+    },
+    {
+      "hora": "primeras-visperas",
+      "parte": 1,
+      "melodia": "invocacion-siglos",
+      "modo": "literal",
+      "desde": 5,
+      "hasta": 5
+    },
+    {
+      "hora": "primeras-visperas",
+      "parte": 2,
+      "estrofas": [
+        "himno-iv-1",
+        "himno-iv-2",
+        "himno-iv-3",
+        "himno-iv-4"
+      ],
+      "escrita": 1
+    },
+    {
+      "hora": "primeras-visperas",
+      "parte": 2,
+      "melodia": "himno-iv-amen",
+      "modo": "literal",
+      "desde": 40,
+      "hasta": 40
+    },
+    {
+      "hora": "primeras-visperas",
+      "parte": 3,
+      "melodia": "antifona-iv-fam",
+      "modo": "tono",
+      "desde": 1,
+      "hasta": 1,
+      "nota": "Entonación de la antífona: la doble barra corresponde al *."
+    },
+    {
+      "hora": "primeras-visperas",
+      "parte": 3,
+      "melodia": "tono-c3",
+      "modo": "tono",
+      "desde": 3,
+      "hasta": 3,
+      "nota": "Tono del salmo: se canta en cada verso."
+    },
+    {
+      "hora": "primeras-visperas",
+      "parte": 4,
+      "melodia": "antifona-iv-fam",
+      "modo": "tono",
+      "desde": 1,
+      "hasta": 1,
+      "nota": "Entonación de la antífona: la doble barra corresponde al *."
+    },
+    {
+      "hora": "primeras-visperas",
+      "parte": 4,
+      "melodia": "tono-c3",
+      "modo": "tono",
+      "desde": 3,
+      "hasta": 3,
+      "nota": "Tono del salmo: se canta en cada verso."
+    },
+    {
+      "hora": "primeras-visperas",
+      "parte": 5,
+      "melodia": "antifona-v-la",
+      "modo": "tono",
+      "desde": 1,
+      "hasta": 1,
+      "nota": "Entonación de la antífona: la doble barra corresponde al *."
+    },
+    {
+      "hora": "primeras-visperas",
+      "parte": 5,
+      "melodia": "tono-flp",
+      "modo": "tono",
+      "desde": 3,
+      "hasta": 3,
+      "nota": "Tono del cántico: se canta en cada verso; los números 1–4 del texto indican el tramo."
+    },
+    {
+      "hora": "primeras-visperas",
+      "parte": 7,
+      "melodia": "responsorio-cuantas",
+      "modo": "literal",
+      "desde": 1,
+      "hasta": 2
+    },
+    {
+      "hora": "primeras-visperas",
+      "parte": 7,
+      "melodia": "responsorio-todas",
+      "modo": "literal",
+      "desde": 3,
+      "hasta": 4
+    },
+    {
+      "hora": "primeras-visperas",
+      "parte": 7,
+      "melodia": "responsorio-cuantas",
+      "modo": "literal",
+      "desde": 5,
+      "hasta": 6,
+      "nota": "El Gloria se canta con la misma melodía (segunda línea de letra)."
+    },
+    {
+      "hora": "primeras-visperas",
+      "parte": 8,
+      "melodia": "magnificat-antifona-domingo",
+      "modo": "literal",
+      "desde": 1,
+      "hasta": 1
+    },
+    {
+      "hora": "primeras-visperas",
+      "parte": 8,
+      "melodia": "magnificat-tono",
+      "modo": "tono",
+      "desde": 3,
+      "hasta": 3,
+      "nota": "Tono del Magníficat: se canta en cada verso."
+    },
+    {
+      "hora": "primeras-visperas",
+      "parte": 8,
+      "melodia": "magnificat-antifona-domingo",
+      "modo": "literal",
+      "desde": 30,
+      "hasta": 30
+    },
+    {
+      "hora": "primeras-visperas",
+      "parte": 9,
+      "melodia": "preces-respuesta",
+      "modo": "literal",
+      "desde": 2,
+      "hasta": 2,
+      "nota": "En el libro, bajo el pentagrama la letra es «Por tu victoria, sálvanos, Señor»."
+    },
+    {
+      "hora": "primeras-visperas",
+      "parte": 10,
+      "melodia": "padre-nuestro-1",
+      "modo": "literal",
+      "desde": 1,
+      "hasta": 1
+    },
+    {
+      "hora": "primeras-visperas",
+      "parte": 10,
+      "melodia": "padre-nuestro-2",
+      "modo": "literal",
+      "desde": 2,
+      "hasta": 2
+    },
+    {
+      "hora": "primeras-visperas",
+      "parte": 10,
+      "melodia": "padre-nuestro-3",
+      "modo": "literal",
+      "desde": 3,
+      "hasta": 3
+    },
+    {
+      "hora": "primeras-visperas",
+      "parte": 10,
+      "melodia": "padre-nuestro-4",
+      "modo": "literal",
+      "desde": 4,
+      "hasta": 4
+    },
+    {
+      "hora": "primeras-visperas",
+      "parte": 11,
+      "melodia": "conclusion-oremos",
+      "modo": "literal",
+      "desde": 1,
+      "hasta": 1
+    },
+    {
+      "hora": "primeras-visperas",
+      "parte": 11,
+      "melodia": "conclusion-amen",
+      "modo": "literal",
+      "desde": 3,
+      "hasta": 3
+    },
+    {
+      "hora": "laudes",
+      "parte": 2,
+      "melodia": "antifona-i-do",
+      "modo": "tono",
+      "desde": 1,
+      "hasta": 1,
+      "nota": "Entonación de la antífona: la doble barra corresponde al *."
+    },
+    {
+      "hora": "laudes",
+      "parte": 2,
+      "melodia": "tono-d1",
+      "modo": "tono",
+      "desde": 3,
+      "hasta": 3,
+      "nota": "Tono del invitatorio: se canta en cada verso."
+    },
+    {
+      "hora": "laudes",
+      "parte": 2,
+      "melodia": "antifona-i-do",
+      "modo": "tono",
+      "desde": 41,
+      "hasta": 41,
+      "nota": "Entonación de la antífona: la doble barra corresponde al *."
+    },
+    {
+      "hora": "laudes",
+      "parte": 3,
+      "melodia": "invocacion-v",
+      "modo": "literal",
+      "desde": 1,
+      "hasta": 1
+    },
+    {
+      "hora": "laudes",
+      "parte": 3,
+      "melodia": "invocacion-r",
+      "modo": "literal",
+      "desde": 2,
+      "hasta": 2
+    },
+    {
+      "hora": "laudes",
+      "parte": 3,
+      "melodia": "invocacion-gloria",
+      "modo": "literal",
+      "desde": 3,
+      "hasta": 3
+    },
+    {
+      "hora": "laudes",
+      "parte": 3,
+      "melodia": "invocacion-como-era",
+      "modo": "literal",
+      "desde": 4,
+      "hasta": 4
+    },
+    {
+      "hora": "laudes",
+      "parte": 3,
+      "melodia": "invocacion-siglos",
+      "modo": "literal",
+      "desde": 5,
+      "hasta": 5
+    },
+    {
+      "hora": "laudes",
+      "parte": 4,
+      "estrofas": [
+        "himno-aurora-1",
+        "himno-aurora-2",
+        "himno-aurora-3",
+        "himno-aurora-4"
+      ],
+      "escrita": 1
+    },
+    {
+      "hora": "laudes",
+      "parte": 4,
+      "melodia": "himno-aurora-amen",
+      "modo": "literal",
+      "desde": 35,
+      "hasta": 35
+    },
+    {
+      "hora": "laudes",
+      "parte": 5,
+      "melodia": "antifona-i-do",
+      "modo": "tono",
+      "desde": 1,
+      "hasta": 1,
+      "nota": "Entonación de la antífona: la doble barra corresponde al *."
+    },
+    {
+      "hora": "laudes",
+      "parte": 5,
+      "melodia": "tono-c1",
+      "modo": "tono",
+      "desde": 3,
+      "hasta": 3,
+      "nota": "Tono del salmo: se canta en cada verso."
+    },
+    {
+      "hora": "laudes",
+      "parte": 6,
+      "melodia": "antifona-iii-rem",
+      "modo": "tono",
+      "desde": 1,
+      "hasta": 1,
+      "nota": "Entonación de la antífona: la doble barra corresponde al *."
+    },
+    {
+      "hora": "laudes",
+      "parte": 6,
+      "melodia": "tono-dn3",
+      "modo": "tono",
+      "desde": 3,
+      "hasta": 3,
+      "nota": "Tono del cántico: se canta en cada verso."
+    },
+    {
+      "hora": "laudes",
+      "parte": 7,
+      "melodia": "antifona-iii-dom",
+      "modo": "tono",
+      "desde": 1,
+      "hasta": 1,
+      "nota": "Entonación de la antífona: la doble barra corresponde al *."
+    },
+    {
+      "hora": "laudes",
+      "parte": 7,
+      "melodia": "tono-a5",
+      "modo": "tono",
+      "desde": 3,
+      "hasta": 3,
+      "nota": "Tono del salmo: se canta en cada verso; los números 1–4 del texto indican el tramo."
+    },
+    {
+      "hora": "laudes",
+      "parte": 9,
+      "melodia": "responsorio-cristo",
+      "modo": "literal",
+      "desde": 1,
+      "hasta": 2
+    },
+    {
+      "hora": "laudes",
+      "parte": 9,
+      "melodia": "responsorio-tu-que",
+      "modo": "literal",
+      "desde": 3,
+      "hasta": 4,
+      "nota": "Reparto de sílabas estimado por la posición del texto impreso: el libro escribe la frase seguida bajo las cuatro blancas, sin separar sílabas."
+    },
+    {
+      "hora": "laudes",
+      "parte": 9,
+      "melodia": "responsorio-cristo",
+      "modo": "literal",
+      "desde": 5,
+      "hasta": 6,
+      "nota": "El Gloria se canta con la misma melodía (segunda línea de letra)."
+    },
+    {
+      "hora": "laudes",
+      "parte": 10,
+      "melodia": "benedictus-antifona-domingo",
+      "modo": "literal",
+      "desde": 1,
+      "hasta": 1
+    },
+    {
+      "hora": "laudes",
+      "parte": 10,
+      "melodia": "benedictus-tono",
+      "modo": "tono",
+      "desde": 3,
+      "hasta": 3,
+      "nota": "Tono del Benedictus: se canta en cada verso."
+    },
+    {
+      "hora": "laudes",
+      "parte": 10,
+      "melodia": "benedictus-antifona-domingo",
+      "modo": "literal",
+      "desde": 40,
+      "hasta": 40
+    },
+    {
+      "hora": "laudes",
+      "parte": 11,
+      "melodia": "kyrie",
+      "modo": "literal",
+      "desde": 1,
+      "hasta": 1
+    },
+    {
+      "hora": "laudes",
+      "parte": 11,
+      "melodia": "christe",
+      "modo": "literal",
+      "desde": 2,
+      "hasta": 2
+    },
+    {
+      "hora": "laudes",
+      "parte": 11,
+      "melodia": "kyrie",
+      "modo": "literal",
+      "desde": 3,
+      "hasta": 3
+    },
+    {
+      "hora": "laudes",
+      "parte": 11,
+      "melodia": "preces-respuesta",
+      "modo": "literal",
+      "desde": 5,
+      "hasta": 5
+    },
+    {
+      "hora": "laudes",
+      "parte": 12,
+      "melodia": "padre-nuestro-1",
+      "modo": "literal",
+      "desde": 1,
+      "hasta": 1
+    },
+    {
+      "hora": "laudes",
+      "parte": 12,
+      "melodia": "padre-nuestro-2",
+      "modo": "literal",
+      "desde": 2,
+      "hasta": 2
+    },
+    {
+      "hora": "laudes",
+      "parte": 12,
+      "melodia": "padre-nuestro-3",
+      "modo": "literal",
+      "desde": 3,
+      "hasta": 3
+    },
+    {
+      "hora": "laudes",
+      "parte": 12,
+      "melodia": "padre-nuestro-4",
+      "modo": "literal",
+      "desde": 4,
+      "hasta": 4
+    },
+    {
+      "hora": "laudes",
+      "parte": 13,
+      "melodia": "conclusion-oremos",
+      "modo": "literal",
+      "desde": 1,
+      "hasta": 1
+    },
+    {
+      "hora": "laudes",
+      "parte": 13,
+      "melodia": "conclusion-amen",
+      "modo": "literal",
+      "desde": 3,
+      "hasta": 3
+    },
+    {
+      "hora": "hora-intermedia",
+      "parte": 1,
+      "melodia": "invocacion-v",
+      "modo": "literal",
+      "desde": 1,
+      "hasta": 1
+    },
+    {
+      "hora": "hora-intermedia",
+      "parte": 1,
+      "melodia": "invocacion-r",
+      "modo": "literal",
+      "desde": 2,
+      "hasta": 2
+    },
+    {
+      "hora": "hora-intermedia",
+      "parte": 1,
+      "melodia": "invocacion-gloria",
+      "modo": "literal",
+      "desde": 3,
+      "hasta": 3
+    },
+    {
+      "hora": "hora-intermedia",
+      "parte": 1,
+      "melodia": "invocacion-como-era",
+      "modo": "literal",
+      "desde": 4,
+      "hasta": 4
+    },
+    {
+      "hora": "hora-intermedia",
+      "parte": 1,
+      "melodia": "invocacion-siglos",
+      "modo": "literal",
+      "desde": 5,
+      "hasta": 5
+    },
+    {
+      "hora": "hora-intermedia",
+      "parte": 2,
+      "estrofas": [
+        "himno-riges-1",
+        "himno-riges-2",
+        "himno-riges-3",
+        "himno-riges-4"
+      ],
+      "escrita": 1
+    },
+    {
+      "hora": "hora-intermedia",
+      "parte": 3,
+      "melodia": "antifona-viii-do",
+      "modo": "tono",
+      "desde": 1,
+      "hasta": 1,
+      "nota": "Entonación de la antífona: la doble barra corresponde al *."
+    },
+    {
+      "hora": "hora-intermedia",
+      "parte": 3,
+      "melodia": "tono-d4",
+      "modo": "tono",
+      "desde": 3,
+      "hasta": 3,
+      "nota": "Tono del salmo: se canta en cada verso."
+    },
+    {
+      "hora": "hora-intermedia",
+      "parte": 4,
+      "melodia": "tono-d4",
+      "modo": "tono",
+      "desde": 1,
+      "hasta": 1,
+      "nota": "Tono del salmo: se canta en cada verso."
+    },
+    {
+      "hora": "hora-intermedia",
+      "parte": 5,
+      "melodia": "tono-d4",
+      "modo": "tono",
+      "desde": 1,
+      "hasta": 1,
+      "nota": "Tono del salmo: se canta en cada verso."
+    },
+    {
+      "hora": "hora-intermedia",
+      "parte": 5,
+      "melodia": "antifona-viii-do",
+      "modo": "tono",
+      "desde": 37,
+      "hasta": 37,
+      "nota": "Entonación de la antífona: la doble barra corresponde al *."
+    },
+    {
+      "hora": "hora-intermedia",
+      "parte": 7,
+      "melodia": "tono-d7",
+      "modo": "tono",
+      "desde": 1,
+      "hasta": 2,
+      "nota": "Tono «d7» del responsorio (el libro lo pone sobre el V. y el R.); «flexa» marca el último tramo."
+    },
+    {
+      "hora": "hora-intermedia",
+      "parte": 8,
+      "melodia": "padre-nuestro-1",
+      "modo": "literal",
+      "desde": 1,
+      "hasta": 1
+    },
+    {
+      "hora": "hora-intermedia",
+      "parte": 8,
+      "melodia": "padre-nuestro-2",
+      "modo": "literal",
+      "desde": 2,
+      "hasta": 2
+    },
+    {
+      "hora": "hora-intermedia",
+      "parte": 8,
+      "melodia": "padre-nuestro-3",
+      "modo": "literal",
+      "desde": 3,
+      "hasta": 3
+    },
+    {
+      "hora": "hora-intermedia",
+      "parte": 8,
+      "melodia": "padre-nuestro-4",
+      "modo": "literal",
+      "desde": 4,
+      "hasta": 4
+    },
+    {
+      "hora": "hora-intermedia",
+      "parte": 9,
+      "melodia": "conclusion-oremos",
+      "modo": "literal",
+      "desde": 1,
+      "hasta": 1
+    },
+    {
+      "hora": "hora-intermedia",
+      "parte": 9,
+      "melodia": "conclusion-amen",
+      "modo": "literal",
+      "desde": 3,
+      "hasta": 3
+    },
+    {
+      "hora": "visperas",
+      "parte": 1,
+      "melodia": "invocacion-v",
+      "modo": "literal",
+      "desde": 1,
+      "hasta": 1
+    },
+    {
+      "hora": "visperas",
+      "parte": 1,
+      "melodia": "invocacion-r",
+      "modo": "literal",
+      "desde": 2,
+      "hasta": 2
+    },
+    {
+      "hora": "visperas",
+      "parte": 1,
+      "melodia": "invocacion-gloria",
+      "modo": "literal",
+      "desde": 3,
+      "hasta": 3
+    },
+    {
+      "hora": "visperas",
+      "parte": 1,
+      "melodia": "invocacion-como-era",
+      "modo": "literal",
+      "desde": 4,
+      "hasta": 4
+    },
+    {
+      "hora": "visperas",
+      "parte": 1,
+      "melodia": "invocacion-siglos",
+      "modo": "literal",
+      "desde": 5,
+      "hasta": 5
+    },
+    {
+      "hora": "visperas",
+      "parte": 2,
+      "estrofas": [
+        "himno-hacedor-1",
+        "himno-hacedor-2",
+        "himno-hacedor-3",
+        "himno-hacedor-4"
+      ],
+      "escrita": 1
+    },
+    {
+      "hora": "visperas",
+      "parte": 2,
+      "melodia": "himno-hacedor-amen",
+      "modo": "literal",
+      "desde": 24,
+      "hasta": 24,
+      "nota": "Amén final del himno."
+    },
+    {
+      "hora": "visperas",
+      "parte": 3,
+      "melodia": "antifona-ii-mi",
+      "modo": "tono",
+      "desde": 1,
+      "hasta": 1,
+      "nota": "Entonación de la antífona: la doble barra corresponde al *."
+    },
+    {
+      "hora": "visperas",
+      "parte": 3,
+      "melodia": "s109-oraculo",
+      "modo": "literal",
+      "desde": 3,
+      "hasta": 3,
+      "nota": "El libro imprime el texto corrido respecto de las notas; las sílabas se reparten por conteo (entonación, recitación en la blanca y cadena final)."
+    },
+    {
+      "hora": "visperas",
+      "parte": 3,
+      "melodia": "s109-sientate",
+      "modo": "literal",
+      "desde": 4,
+      "hasta": 4,
+      "nota": "El libro imprime el texto corrido respecto de las notas; las sílabas se reparten por conteo (entonación, recitación en la blanca y cadena final)."
+    },
+    {
+      "hora": "visperas",
+      "parte": 3,
+      "melodia": "s109-desde-sion",
+      "modo": "literal",
+      "desde": 5,
+      "hasta": 5
+    },
+    {
+      "hora": "visperas",
+      "parte": 3,
+      "melodia": "s109-somete",
+      "modo": "literal",
+      "desde": 6,
+      "hasta": 6
+    },
+    {
+      "hora": "visperas",
+      "parte": 3,
+      "melodia": "s109-eres",
+      "modo": "literal",
+      "desde": 8,
+      "hasta": 8,
+      "nota": "El libro imprime el texto corrido respecto de las notas; las sílabas se reparten por conteo (entonación, recitación en la blanca y cadena final)."
+    },
+    {
+      "hora": "visperas",
+      "parte": 3,
+      "melodia": "s109-entre",
+      "modo": "literal",
+      "desde": 9,
+      "hasta": 9
+    },
+    {
+      "hora": "visperas",
+      "parte": 3,
+      "melodia": "s109-yo",
+      "modo": "literal",
+      "desde": 10,
+      "hasta": 10
+    },
+    {
+      "hora": "visperas",
+      "parte": 3,
+      "melodia": "s109-antes",
+      "modo": "literal",
+      "desde": 11,
+      "hasta": 11
+    },
+    {
+      "hora": "visperas",
+      "parte": 3,
+      "melodia": "s109-jurado",
+      "modo": "literal",
+      "desde": 13,
+      "hasta": 13,
+      "nota": "El libro imprime el texto corrido respecto de las notas; las sílabas se reparten por conteo (entonación, recitación en la blanca y cadena final)."
+    },
+    {
+      "hora": "visperas",
+      "parte": 3,
+      "melodia": "s109-tu-eres",
+      "modo": "literal",
+      "desde": 14,
+      "hasta": 14,
+      "nota": "El libro imprime el texto corrido respecto de las notas; las sílabas se reparten por conteo (entonación, recitación en la blanca y cadena final)."
+    },
+    {
+      "hora": "visperas",
+      "parte": 3,
+      "melodia": "s109-segun",
+      "modo": "literal",
+      "desde": 15,
+      "hasta": 15
+    },
+    {
+      "hora": "visperas",
+      "parte": 3,
+      "melodia": "s109-el-senor",
+      "modo": "literal",
+      "desde": 17,
+      "hasta": 17
+    },
+    {
+      "hora": "visperas",
+      "parte": 3,
+      "melodia": "s109-quebrantara",
+      "modo": "literal",
+      "desde": 18,
+      "hasta": 18
+    },
+    {
+      "hora": "visperas",
+      "parte": 3,
+      "melodia": "s109-camino",
+      "modo": "literal",
+      "desde": 20,
+      "hasta": 20
+    },
+    {
+      "hora": "visperas",
+      "parte": 3,
+      "melodia": "s109-por-eso",
+      "modo": "literal",
+      "desde": 21,
+      "hasta": 21,
+      "nota": "El libro imprime el texto corrido respecto de las notas; las sílabas se reparten por conteo (entonación, recitación en la blanca y cadena final)."
+    },
+    {
+      "hora": "visperas",
+      "parte": 4,
+      "melodia": "antifona-i-re",
+      "modo": "tono",
+      "desde": 1,
+      "hasta": 1,
+      "nota": "Entonación de la antífona: la doble barra corresponde al *."
+    },
+    {
+      "hora": "visperas",
+      "parte": 4,
+      "melodia": "tono-d5",
+      "modo": "tono",
+      "desde": 3,
+      "hasta": 3,
+      "nota": "Tono del salmo: se canta en cada verso."
+    },
+    {
+      "hora": "visperas",
+      "parte": 5,
+      "melodia": "antifona-ii-sol",
+      "modo": "tono",
+      "desde": 1,
+      "hasta": 1,
+      "nota": "Entonación de la antífona: la doble barra corresponde al *."
+    },
+    {
+      "hora": "visperas",
+      "parte": 5,
+      "melodia": "ap19-aleluya",
+      "modo": "literal",
+      "desde": 3,
+      "hasta": 3
+    },
+    {
+      "hora": "visperas",
+      "parte": 5,
+      "melodia": "ap19-salvacion",
+      "modo": "literal",
+      "desde": 5,
+      "hasta": 5
+    },
+    {
+      "hora": "visperas",
+      "parte": 5,
+      "melodia": "ap19-juicios",
+      "modo": "literal",
+      "desde": 6,
+      "hasta": 6
+    },
+    {
+      "hora": "visperas",
+      "parte": 5,
+      "melodia": "ap19-alabad",
+      "modo": "literal",
+      "desde": 8,
+      "hasta": 8
+    },
+    {
+      "hora": "visperas",
+      "parte": 5,
+      "melodia": "ap19-temeis",
+      "modo": "literal",
+      "desde": 9,
+      "hasta": 9
+    },
+    {
+      "hora": "visperas",
+      "parte": 5,
+      "melodia": "ap19-reina",
+      "modo": "literal",
+      "desde": 11,
+      "hasta": 11
+    },
+    {
+      "hora": "visperas",
+      "parte": 5,
+      "melodia": "ap19-gocemos",
+      "modo": "literal",
+      "desde": 12,
+      "hasta": 12
+    },
+    {
+      "hora": "visperas",
+      "parte": 5,
+      "melodia": "ap19-cordero",
+      "modo": "literal",
+      "desde": 14,
+      "hasta": 14
+    },
+    {
+      "hora": "visperas",
+      "parte": 5,
+      "melodia": "ap19-esposa",
+      "modo": "literal",
+      "desde": 15,
+      "hasta": 15
+    },
+    {
+      "hora": "visperas",
+      "parte": 5,
+      "melodia": "ap19-final",
+      "modo": "literal",
+      "desde": 17,
+      "hasta": 17
+    },
+    {
+      "hora": "visperas",
+      "parte": 6,
+      "melodia": "antifona-xiv-cuaresma",
+      "modo": "tono",
+      "desde": 1,
+      "hasta": 2,
+      "nota": "Entonación «XIV» de las antífonas de Cuaresma."
+    },
+    {
+      "hora": "visperas",
+      "parte": 6,
+      "melodia": "tono-cuaresma",
+      "modo": "tono",
+      "desde": 4,
+      "hasta": 4,
+      "nota": "Tono del cántico: se canta en cada verso; los números 1–4 del texto indican el tramo."
+    },
+    {
+      "hora": "visperas",
+      "parte": 8,
+      "melodia": "responsorio-bendito",
+      "modo": "literal",
+      "desde": 1,
+      "hasta": 2
+    },
+    {
+      "hora": "visperas",
+      "parte": 8,
+      "melodia": "responsorio-digno",
+      "modo": "literal",
+      "desde": 3,
+      "hasta": 4,
+      "nota": "Reparto de sílabas en las tres blancas estimado por la posición del texto impreso (el libro escribe «Digno de gloria y alabanza» seguido)."
+    },
+    {
+      "hora": "visperas",
+      "parte": 8,
+      "melodia": "responsorio-bendito",
+      "modo": "literal",
+      "desde": 5,
+      "hasta": 6,
+      "nota": "El Gloria se canta con la misma melodía (segunda línea de letra)."
+    },
+    {
+      "hora": "visperas",
+      "parte": 9,
+      "melodia": "magnificat-antifona-domingo",
+      "modo": "literal",
+      "desde": 1,
+      "hasta": 1
+    },
+    {
+      "hora": "visperas",
+      "parte": 9,
+      "melodia": "magnificat-tono",
+      "modo": "tono",
+      "desde": 3,
+      "hasta": 3,
+      "nota": "Tono del Magníficat: se canta en cada verso."
+    },
+    {
+      "hora": "visperas",
+      "parte": 9,
+      "melodia": "magnificat-antifona-domingo",
+      "modo": "literal",
+      "desde": 30,
+      "hasta": 30
+    },
+    {
+      "hora": "visperas",
+      "parte": 10,
+      "melodia": "preces-respuesta",
+      "modo": "literal",
+      "desde": 2,
+      "hasta": 2,
+      "nota": "En el libro, bajo el pentagrama la letra es «Por tu victoria, sálvanos, Señor»."
+    },
+    {
+      "hora": "visperas",
+      "parte": 11,
+      "melodia": "padre-nuestro-1",
+      "modo": "literal",
+      "desde": 1,
+      "hasta": 1
+    },
+    {
+      "hora": "visperas",
+      "parte": 11,
+      "melodia": "padre-nuestro-2",
+      "modo": "literal",
+      "desde": 2,
+      "hasta": 2
+    },
+    {
+      "hora": "visperas",
+      "parte": 11,
+      "melodia": "padre-nuestro-3",
+      "modo": "literal",
+      "desde": 3,
+      "hasta": 3
+    },
+    {
+      "hora": "visperas",
+      "parte": 11,
+      "melodia": "padre-nuestro-4",
+      "modo": "literal",
+      "desde": 4,
+      "hasta": 4
+    },
+    {
+      "hora": "visperas",
+      "parte": 12,
+      "melodia": "conclusion-oremos",
+      "modo": "literal",
+      "desde": 1,
+      "hasta": 1
+    },
+    {
+      "hora": "visperas",
+      "parte": 12,
+      "melodia": "conclusion-amen",
+      "modo": "literal",
+      "desde": 3,
+      "hasta": 3
+    }
+  ]
+}

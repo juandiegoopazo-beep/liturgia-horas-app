@@ -47,17 +47,22 @@ export async function obtenerOficio({ semana, dia, hora }) {
   if (e1) throw e1
   const ids = partes.map((p) => p.id)
 
-  const [{ data: lineas, error: e2 }, { data: variantes, error: e3 }] = await Promise.all([
+  const [{ data: lineas, error: e2 }, { data: variantes, error: e3 }, { data: frases, error: e4 }] = await Promise.all([
     supabase
       .from('contenido_linea')
       .select(
         'id, oficio_parte_id, orden, texto, contenido_linea_acorde ( contenido_linea_id, variante_id, posicion, desplazamiento, orden, opcional, acorde_id, acorde ( * ) )',
       )
       .in('oficio_parte_id', ids),
-    supabase.from('variante_cifrado').select('id, oficio_parte_id, orden, nombre, melodia, nota').in('oficio_parte_id', ids),
+    supabase.from('variante_cifrado').select('id, oficio_parte_id, orden, nombre, melodia, nota, transposicion').in('oficio_parte_id', ids),
+    supabase
+      .from('oficio_parte_melodia')
+      .select('id, oficio_parte_id, orden, modo, nota, linea_desde_id, linea_hasta_id, melodia_id, melodia ( id, clave, abc, descripcion )')
+      .in('oficio_parte_id', ids),
   ])
   if (e2) throw e2
   if (e3) throw e3
+  if (e4) throw e4
 
   // Aplana la respuesta anidada en filas de tablas y arma igual que el ejemplo
   const ubicaciones = lineas.flatMap((l) => l.contenido_linea_acorde)
@@ -72,6 +77,8 @@ export async function obtenerOficio({ semana, dia, hora }) {
       contenido_linea_acorde: ubicaciones,
       acorde: acordes,
       variante_cifrado: variantes,
+      oficio_parte_melodia: frases,
+      melodia: [...new Map(frases.map((f) => [f.melodia.id, f.melodia])).values()],
     }),
   }
 }

@@ -4,10 +4,16 @@
 // Resultado por parte:
 //   { ...oficio_parte, variantes: Variante[], lineas: Linea[] }
 //   Variante = { id, orden, nombre, melodia, nota }
-//   Linea    = { id, orden, texto, acordes: { [variante_id]: Acorde[] } }   (la letra es la misma para coro y acordes)
+//   Linea    = { id, orden, texto, acordes: { [variante_id]: Acorde[] }, melodias: Frase[] }   (la letra es la misma para coro y acordes)
+//   Frase    = { id, orden, modo, nota, melodia: { id, clave, abc, descripcion } }   (va bajo su línea final)
 //   Acorde   = { posicion, desplazamiento, orden, opcional, acorde: { id, nombre, ... } }
 
-export function armarContenido({ oficio_parte, contenido_linea, contenido_linea_acorde, acorde, variante_cifrado = [] }) {
+export function armarContenido({
+  oficio_parte, contenido_linea, contenido_linea_acorde, acorde, variante_cifrado = [],
+  oficio_parte_melodia = [], melodia = [],
+}) {
+  const melodiaPorId = new Map(melodia.map((m) => [m.id, m]))
+  const frasesPorLinea = agrupar(oficio_parte_melodia, 'linea_hasta_id')
   const acordePorId = new Map(acorde.map((a) => [a.id, a]))
   const acordesPorLinea = agrupar(contenido_linea_acorde, 'contenido_linea_id')
   const lineasPorParte = agrupar(contenido_linea, 'oficio_parte_id')
@@ -27,7 +33,11 @@ export function armarContenido({ oficio_parte, contenido_linea, contenido_linea_
     for (const lista of Object.values(porVariante)) {
       lista.sort((a, b) => a.posicion - b.posicion || a.desplazamiento - b.desplazamiento || a.orden - b.orden)
     }
-    return { id: l.id, orden: l.orden, texto: l.texto, acordes: porVariante }
+    const melodias = (frasesPorLinea.get(l.id) ?? [])
+      .filter((f) => melodiaPorId.has(f.melodia_id))
+      .sort((a, b) => a.orden - b.orden)
+      .map((f) => ({ id: f.id, orden: f.orden, modo: f.modo, nota: f.nota, melodia: melodiaPorId.get(f.melodia_id) }))
+    return { id: l.id, orden: l.orden, texto: l.texto, acordes: porVariante, melodias }
   }
 
   return [...oficio_parte]

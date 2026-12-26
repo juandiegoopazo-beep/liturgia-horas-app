@@ -1,13 +1,17 @@
+import { Fragment } from 'react'
 import { agruparPorPalabra } from '../lib/cifrado'
+import Partitura from './Partitura'
 
 /**
  * Muestra las líneas de una parte (las mismas para ambas vistas).
  * - vista "coro":    solo contenido_linea.texto
  * - vista "acordes": texto + acordes de contenido_linea_acorde sobre su palabra
  *
- * @param {{ lineas: object[], conAcordes: boolean, onAcorde?: (acorde) => void }} props
+ * - bajo la línea final de cada frase musical: botón «♪ ver partitura»
+ *
+ * @param {{ lineas: object[], conAcordes: boolean, onAcorde?: (acorde) => void, transposicion?: number }} props
  */
-export default function VisorLetra({ lineas, conAcordes, onAcorde }) {
+export default function VisorLetra({ lineas, conAcordes, onAcorde, transposicion = 0 }) {
   if (!lineas?.length) return <p className="tenue chico">Sin contenido todavía.</p>
 
   return (
@@ -15,14 +19,15 @@ export default function VisorLetra({ lineas, conAcordes, onAcorde }) {
       {lineas.map((l) => {
         const cifrada = conAcordes && l.acordes.length > 0
         if (!l.texto && !cifrada) return <div key={l.id} className="linea-blanco" aria-hidden="true" />
-        if (!cifrada) {
-          return (
-            <p key={l.id} className="linea">
-              {l.texto}
-            </p>
-          )
-        }
-        return <LineaConAcordes key={l.id} linea={l} onAcorde={onAcorde} />
+        const linea = cifrada ? <LineaConAcordes linea={l} onAcorde={onAcorde} /> : <p className="linea">{l.texto}</p>
+        return (
+          <Fragment key={l.id}>
+            {linea}
+            {l.melodias?.map((f) => (
+              <Partitura key={f.id} melodia={f.melodia} nota={f.nota} transposicion={transposicion} />
+            ))}
+          </Fragment>
+        )
       })}
     </div>
   )

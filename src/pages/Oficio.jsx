@@ -138,7 +138,12 @@ function Parte({ parte: p, conAcordes, onAcorde }) {
       )}
       {conAcordes && variante?.melodia && <p className="melodia">Melodía: {variante.melodia}</p>}
       {conAcordes && p.variantes.length === 1 && variante && <p className="melodia">Tonalidad: {variante.nombre}</p>}
-      <VisorLetra lineas={lineas} conAcordes={conAcordes} onAcorde={onAcorde} />
+      <VisorLetra
+        lineas={lineas}
+        conAcordes={conAcordes}
+        onAcorde={onAcorde}
+        transposicion={conAcordes ? variante?.transposicion ?? 0 : 0}
+      />
     </li>
   )
 }
